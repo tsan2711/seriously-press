@@ -6,7 +6,7 @@ HERE="$(cd "$(dirname "$0")" && pwd)"
 mkdir -p "$OUT"
 cd "$HERE"
 git ls-tree -r --name-only HEAD . |   # từ HEAD (không phụ thuộc index — phiên khác có thể đang giữ index.lock)
-   grep -v -e '^launchd/' -e '^public/' -e '^store/journals/' -e '^store/feeds/' -e '^store/commons/' -e '^topics.toml$' | while read -r f; do
-  mkdir -p "$OUT/$(dirname "$f")"; cp "$f" "$OUT/$f"
+   grep -v -e '^launchd/' -e '^public/' -e '^web2/' -e '^store/journals/' -e '^store/feeds/' -e '^store/commons/' -e '^topics.toml$' | while read -r f; do
+  mkdir -p "$OUT/$(dirname "$f")"; cp -P "$f" "$OUT/$f"
 done
 ln -sf config/topics.toml "$OUT/topics.toml"

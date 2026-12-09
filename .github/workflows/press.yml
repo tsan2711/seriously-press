@@ -7,7 +7,7 @@ on:
   schedule: [{ cron: "30 0 * * *" }]   # 00:30 UTC = 07:30 giờ VN
   workflow_dispatch: {}
   push: { branches: [main], paths: ["config/**", "web/**", "*.py", "tests/**", "requirements.txt"] }
-permissions: { contents: read, pages: write, id-token: write }
+permissions: { contents: write, pages: write, id-token: write }
 concurrency: { group: pages, cancel-in-progress: true }
 jobs:
   build:
@@ -21,11 +21,29 @@ jobs:
       - run: python3 -m pip install -r requirements.txt   # Pillow tuỳ chọn: lỗi cài → vẫn build, ảnh giữ hotlink
         continue-on-error: true
       - run: python3 tests/check_publish.py
-      - run: python3 press.py fetch          # nguồn công khai; Reddit có thể 403 → ghi lỗi, không sập
+      - name: Fetch
+        run: |
+          DAY=$(date -u +%Y-%m-%d)
+          echo "PRESS_DAY=$DAY" >> "$GITHUB_ENV"
+          python3 press.py fetch --date "$DAY"          # nguồn công khai; Reddit có thể 403 → ghi lỗi, không sập
       - run: python3 press.py build
       - run: python3 tests/check_site.py && python3 tests/test_share.py && python3 tests/test_run.py && python3 tests/sim_personalize.py && python3 tests/test_engagement.py
       - uses: actions/upload-pages-artifact@v3
         with: { path: public }
+      - name: Lưu số báo vào store/
+        if: github.ref == 'refs/heads/main'
+        run: |
+          FILES="store/${PRESS_DAY}.json"
+          [ -f store/feeds.json ] && FILES="$FILES store/feeds.json"
+          python3 tests/check_publish.py --files $FILES
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- $FILES
+          if ! git diff --cached --quiet; then
+            git commit -m "Bản Tin: lưu số ${PRESS_DAY}"
+            git pull --rebase --autostash origin main
+            git push origin HEAD:main
+          fi
   deploy:
     needs: build
     runs-on: ubuntu-latest

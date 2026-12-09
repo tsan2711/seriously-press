@@ -14,7 +14,7 @@ orig = press.hn_month
 press.hn_month = lambda q, c: [dict(title=t, url=f'https://x/{i}', source='Hacker News', source_id='hn', points=p, comments=cm, published='') for i, (k, t, p, cm) in enumerate(mock['gamedev']) if k == 'hn']
 press.github_items = lambda q, c: [dict(title=t, url=f'https://g/{i}', source='GitHub', source_id='github', points=p, comments=0, published='') for i, (k, t, p, cm) in enumerate(mock['gamedev']) if k == 'github']
 press.reddit_items = lambda s, c: (_ for _ in ()).throw(RuntimeError('HTTP 403'))
-out, errs = press.trending({'gamedev': desks['gamedev']}, topics, cfg)
+out, errs = press.trending({'gamedev': desks['gamedev']}, topics, dict(cfg, reddit={'gamedev': ['gamedev']}))
 rows = out.get('gamedev', [])
 ok.append(('có 1..5 chủ đề nóng', 1 <= len(rows) <= cfg['trending']['per_desk']))
 ok.append(('mỗi mục có link + câu mô tả', all(r['url'].startswith('http') and r['blurb'] for r in rows)))

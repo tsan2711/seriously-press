@@ -11,11 +11,11 @@ window_days = 30
 per_desk = 5          # 3–5 chủ đề nóng mỗi ban
 min_items = 2
 github_per_query = 10
-# subreddit theo ban (Reddit có thể chặn client không đăng nhập: lỗi ghi vào store, không vượt rào)
+# subreddit theo ban (Reddit chặn client không đăng nhập 403 trên CI — tắt mặc định để tránh lỗi giả mỗi ngày; giữ khung để bật lại khi có nguồn thay thế)
 [reddit]
-gamedev = ["gamedev", "indiegaming"]
-design = ["userexperience", "web_design"]
-ai = ["LocalLLaMA", "ClaudeAI"]
+gamedev = []
+design = []
+ai = []
 # truy vấn GitHub theo ban: repo tạo mới trong cửa sổ, xếp theo sao
 [github]
 gamedev = ["topic:game-development", "topic:godot", "topic:unity"]

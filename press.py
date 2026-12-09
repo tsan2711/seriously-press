@@ -18,11 +18,12 @@ HN_PER_Q = 8
 MIN_POINTS = 15
 
 try:
-    sys.path.insert(0, os.path.expanduser('~/Documents/GitHub/Unity/Seriously/tools/company'))
+    sys.path.append(os.path.expanduser('~/Documents/GitHub/Unity/Seriously/tools/company'))
     from security import injection_hits
 except Exception:
     def injection_hits(t):
         return [m for m in ('ignore previous', 'ignore all previous', 'disregard the above', 'system prompt') if m in t.lower()]
+if sys.path[0] != ROOT: sys.path.insert(0, ROOT)
 
 IMG_MAX = 250   # trước 90: bài engagement thấp (sej, mobilegamer…) bị cắt khỏi og → thiếu ảnh
 
@@ -324,6 +325,24 @@ def canon(url):
     q = [p for p in urllib.parse.parse_qsl(u.query) if not p[0].startswith('utm_')]
     return urllib.parse.urlunsplit((u.scheme, u.netloc.lower().removeprefix('www.'), u.path.rstrip('/'), urllib.parse.urlencode(q), ''))
 
+_PII_PATTERNS = [
+    (re.compile(r'[\w.+-]+@(?:gmail|outlook|yahoo|icloud|hotmail)\.com', re.I), '[email]'),
+    (re.compile(r'/Users/[\w.-]+'), '[path]'),
+    (re.compile(r'sk-ant-[\w-]{16,}|sk-[A-Za-z0-9]{32,}|gh[pousr]_[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}'), '[redacted]'),
+    (re.compile(r'-----BEGIN [A-Z ]*PRIVATE KEY'), '[redacted]'),
+    (re.compile(r'ADMIN_TOKEN\s*[:=]\s*["\'][^"\']+'), 'ADMIN_TOKEN=[redacted]'),
+    (re.compile(r'(?i)(secret|password|passwd)\s*[:=]\s*["\'][^"\']{6,}'), r'\1=[redacted]'),
+]
+
+def redact_pii(v):
+    """Che email/bí mật trong nội dung bên thứ ba trước khi ghi store/<ngày>.json để không chặn cổng check_publish ở run sau."""
+    if isinstance(v, str):
+        for rx, rep in _PII_PATTERNS: v = rx.sub(rep, v)
+        return v
+    if isinstance(v, list): return [redact_pii(x) for x in v]
+    if isinstance(v, dict): return {k: redact_pii(x) for k, x in v.items()}
+    return v
+
 def fetch(date):
     topics, desks = load_cfg(); cfg = load_eng()
     jobs = []
@@ -388,11 +407,12 @@ def fetch(date):
     print('ảnh cục bộ:', img_step('cục bộ', lambda: imgcache.localize(arts, ROOT, budget=img_budget(imgcache.LOCAL_BUDGET))))   # tải về + thu 640×360 webp (cần Pillow; không có → giữ hotlink)
     import metrics; print(metrics.img_line(metrics.img_coverage(arts)))
     import kb as KB   # K2/K3: gắn new/update/repeat theo các ngày TRƯỚC + ghi KB (idempotent theo ngày)
-    kbs = KB.load(); dstat = KB.ingest(kbs, arts, date); KB.save(kbs)
+    kbs = KB.load(); KB.seed_from_store(kbs, date); dstat = KB.ingest(kbs, arts, date)
+    if os.path.isdir(os.path.dirname(KB.KBDIR)): KB.save(kbs)
     PHASES['ảnh'] = time.monotonic() - t_img
     os.makedirs(f'{ROOT}/store', exist_ok=True)
-    json.dump(dict(date=date, generated=datetime.datetime.now().isoformat(timespec='seconds'), articles=arts, trending=trend, errors=errs, blocked_injection=blocked, dedup=dstat),
-              open(f'{ROOT}/store/{date}.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+    payload = redact_pii(dict(date=date, generated=datetime.datetime.now().isoformat(timespec='seconds'), articles=arts, trending=trend, errors=errs, blocked_injection=blocked, dedup=dstat))
+    json.dump(payload, open(f'{ROOT}/store/{date}.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     print(f'fetch {date}: {len(arts)} bài ({dstat["new"]} mới, {dstat["update"]} cập nhật, {dstat["repeat"]} lặp), {len(errs)} nguồn lỗi, {blocked} bị chặn injection')
     for e in errs: print('  !', e)
     if net_left() <= 0: warn(f'trần mạng {NET_BUDGET}s đã hết — phần chưa xong đã bỏ')

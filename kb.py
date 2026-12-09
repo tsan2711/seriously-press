@@ -185,6 +185,24 @@ def query(kb, text, n=5):
         if sc > 0.1: out.append((sc, s))
     out.sort(key=lambda x: (-x[0], x[1]['last'])); return [dict(sid=s['sid'], title=s['title'], first=s['first'], last=s['last'], rev=s['rev'], days=len({e['d'] for e in s['entries']})) for _, s in out[:n]]
 
+def seed_from_store(kb, before_date, store_dir=None, c=None):
+    """Nạp story từ store/<ngày>.json (< before_date, trong cửa sổ ttl_days) khi KB trống (vd. CI không có knowledge/kb/)
+    hoặc thiếu các ngày gần hơn so với KB trên đĩa. Không sửa file store/."""
+    c = c or cfg(); sd = store_dir or f'{ROOT}/store'
+    if not os.path.isdir(sd): return 0
+    cut = (datetime.date.fromisoformat(before_date) - datetime.timedelta(days=c['kb']['ttl_days'])).isoformat()
+    latest = max((s['last'] for s in kb['stories'].values()), default='')
+    fs = sorted(f for f in os.listdir(sd) if re.fullmatch(r'\d{4}-\d\d-\d\d\.json', f))
+    n = 0
+    for f in fs:
+        d = f[:-5]
+        if d >= before_date or d < cut or (latest and d <= latest): continue
+        try: day = json.load(open(f'{sd}/{f}', encoding='utf8'))
+        except Exception: continue
+        ingest(kb, [dict(a) for a in day.get('articles', [])], day.get('date') or d, c)
+        n += 1
+    return n
+
 def backfill():
     kb = dict(stories={}, sources={}); fs = sorted(f for f in os.listdir(f'{ROOT}/store') if re.fullmatch(r'\d{4}-\d\d-\d\d\.json', f))
     for f in fs:
