@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "generated": "2026-12-09T03:19:34",
+ "generated": "2026-12-09T11:45:34",
  "articles": [
   {
    "title": "LLM UI smells and how to avoid them",
@@ -9,8 +9,8 @@
    "published": "2026-12-06T13:36:11Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 1134,
-   "comments": 363,
+   "points": 1141,
+   "comments": 364,
    "engagement": 1.0,
    "topic_by": "keyword",
    "id": "ee15c5b8f7",
@@ -54,8 +54,8 @@
    "published": "2026-12-08T11:43:29Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 267,
-   "comments": 289,
+   "points": 393,
+   "comments": 344,
    "engagement": 1.0,
    "topic_by": "keyword",
    "id": "1df6603832",
@@ -94,8 +94,8 @@
    "published": "2026-12-08T14:25:02Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 687,
-   "comments": 380,
+   "points": 927,
+   "comments": 512,
    "engagement": 1.0,
    "topic_by": "none",
    "id": "c76ae3362f",
@@ -150,8 +150,8 @@
    "published": "2026-12-08T14:48:53Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 708,
-   "comments": 498,
+   "points": 905,
+   "comments": 590,
    "engagement": 1.0,
    "topic_by": "keyword",
    "id": "9381283c90",
@@ -275,61 +275,14 @@
    ]
   },
   {
-   "title": "Your Attention Costs $100k",
-   "url": "https://tornikeo.com/your-attention-costs-100k/",
-   "summary": "How AI startups buy viral launches on X through agencies like Doomers AI, with screenshots of the launches, Hacker News threads, and published pricing.",
-   "published": "2026-12-05T10:41:53Z",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "points": 1282,
-   "comments": 504,
-   "engagement": 1.0,
-   "topic_by": "none",
-   "id": "3b87dde724",
-   "topics": [],
-   "desks": [
-    "design"
-   ],
-   "summary_by": "meta",
-   "img": "img/f975ce2e6393bcd5.webp",
-   "img_via": "og",
-   "img_remote": "https://tornikeo.com/assets/media/your-attention-costs-100k/share-card.png",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "3b87dde724",
-   "status": "new",
-   "rev": 0
-  },
-  {
-   "title": "California to require businesses to provide customers with human support",
-   "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
-   "summary": "",
-   "published": "2026-12-05T08:00:58Z",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "points": 723,
-   "comments": 431,
-   "engagement": 1.0,
-   "topic_by": "none",
-   "id": "4664779bd9",
-   "topics": [],
-   "desks": [
-    "design"
-   ],
-   "summary_by": "none",
-   "sid": "4664779bd9",
-   "status": "new",
-   "rev": 0
-  },
-  {
    "title": "Ask HN: Is learning a waste of time?",
    "url": "https://news.ycombinator.com/item?id=50797973",
    "summary": "",
    "published": "2026-12-07T17:37:36Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 966,
-   "comments": 860,
+   "points": 996,
+   "comments": 881,
    "engagement": 1.0,
    "topic_by": "none",
    "id": "86eb71a1d8",
@@ -338,6 +291,11 @@
     "gamedev"
    ],
    "summary_by": "none",
+   "img": "img/996a92076a28bc9c.webp",
+   "img_credit": "Unknown authorUnknown author or not provided · Public domain · Wikimedia Commons",
+   "img_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Food_Administration_-_Anti-Waste_Campaign_-_Food_conservation._Girl_Scouts_of_Washington_in_Food_Conservation_uniform_learning_to_use_perishable_foods._September_1917_-_NARA_-_31482384.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_w": 640,
+   "img_h": 360,
    "sid": "86eb71a1d8",
    "status": "new",
    "rev": 0
@@ -350,7 +308,7 @@
    "source": "Hacker News",
    "source_id": "hn",
    "points": 977,
-   "comments": 347,
+   "comments": 348,
    "engagement": 1.0,
    "topic_by": "keyword",
    "id": "f2d94beae2",
@@ -367,13 +325,37 @@
    "rev": 0
   },
   {
+   "title": "Security Update Regarding HashiCorp CI Systems",
+   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+   "summary": "Bulletin ID: HCSEC-2026-64 Publication Date: December 7, 2026 Updated Date: December 8, 2026 We are providing an update to our December 7, 2026 security bulletin regarding the ongoing investigation…",
+   "published": "2026-12-08T12:57:15Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 787,
+   "comments": 337,
+   "engagement": 1.0,
+   "topic_by": "none",
+   "id": "984b97d61b",
+   "topics": [],
+   "desks": [
+    "marketing"
+   ],
+   "summary_by": "meta",
+   "img_bad": [
+    "https://global.discourse-cdn.com/hashicorp/original/1X/154331ed085112b536f7a0c4c5355c17a57e53c1.png"
+   ],
+   "sid": "984b97d61b",
+   "status": "new",
+   "rev": 0
+  },
+  {
    "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
    "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
    "summary": "Commerce Secretary Howard Lutnick reportedly interfered in multiple investigations into Nvidia chip smuggling.",
    "published": "2026-12-06T20:21:36Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 761,
+   "points": 762,
    "comments": 425,
    "engagement": 1.0,
    "topic_by": "none",
@@ -393,38 +375,14 @@
    "rev": 0
   },
   {
-   "title": "Security Update Regarding HashiCorp CI Systems",
-   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-   "summary": "Bulletin ID: HCSEC-2026-64 Publication Date: December 7, 2026 Updated Date: December 8, 2026 We are providing an update to our December 7, 2026 security bulletin regarding the ongoing investigation…",
-   "published": "2026-12-08T12:57:15Z",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "points": 758,
-   "comments": 329,
-   "engagement": 1.0,
-   "topic_by": "none",
-   "id": "984b97d61b",
-   "topics": [],
-   "desks": [
-    "marketing"
-   ],
-   "summary_by": "meta",
-   "img_bad": [
-    "https://global.discourse-cdn.com/hashicorp/original/1X/154331ed085112b536f7a0c4c5355c17a57e53c1.png"
-   ],
-   "sid": "984b97d61b",
-   "status": "new",
-   "rev": 0
-  },
-  {
    "title": "So all software is free as in money now?",
    "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
    "summary": "A few weeks ago I was up late in my kitchen. I've always been a bad sleeper, starting from when I was 10 and would spend whole nights reading books and watching the clock slowly wind it way to when…",
    "published": "2026-12-07T08:43:46Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 655,
-   "comments": 502,
+   "points": 671,
+   "comments": 513,
    "engagement": 1.0,
    "topic_by": "none",
    "id": "1c6b9ce27f",
@@ -449,8 +407,8 @@
    "published": "2026-12-08T18:09:27Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 551,
-   "comments": 286,
+   "points": 565,
+   "comments": 302,
    "engagement": 1.0,
    "topic_by": "keyword",
    "id": "2b3c72b7ce",
@@ -485,7 +443,7 @@
    "published": "2026-12-07T19:11:24Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 523,
+   "points": 528,
    "comments": 105,
    "engagement": 1.0,
    "topic_by": "none",
@@ -505,76 +463,15 @@
    "rev": 0
   },
   {
-   "title": "Finding a zero-day RCE in Zoom's custom video codec",
-   "url": "https://mrbruh.com/zoom/",
-   "summary": "How I found a still-unpatched buffer overflow in Zoom's in-house H.264 video decoder, and how Zoom closed the report as Informative.",
-   "published": "2026-12-08T01:32:55Z",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "points": 316,
-   "comments": 57,
-   "engagement": 0.976,
-   "topic_by": "none",
-   "id": "8727ab5949",
-   "topics": [],
-   "desks": [
-    "design"
-   ],
-   "summary_by": "meta",
-   "sid": "8727ab5949",
-   "status": "new",
-   "rev": 0
-  },
-  {
-   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-   "summary": "",
-   "published": "2026-12-08T19:57:30Z",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "points": 241,
-   "comments": 81,
-   "engagement": 0.965,
-   "topic_by": "keyword",
-   "id": "c4d12c020c",
-   "topics": [
-    "llm"
-   ],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "none",
-   "sid": "c4d12c020c",
-   "status": "new",
-   "rev": 0,
-   "related": [
-    {
-     "sid": "ef8096d74f",
-     "title": "LLM agents work for their parent companies, not for you",
-     "d": "2026-11-24"
-    },
-    {
-     "sid": "b1b9880b61",
-     "title": "How should an LLM see a computer?",
-     "d": "2026-11-24"
-    },
-    {
-     "sid": "6ff348e652",
-     "title": "Three LLM inflection points in twelve months",
-     "d": "2026-11-25"
-    }
-   ]
-  },
-  {
    "title": "Copilot Fusion",
    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
    "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent…",
    "published": "2026-12-08T17:50:55Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 167,
-   "comments": 102,
-   "engagement": 0.952,
+   "points": 204,
+   "comments": 123,
+   "engagement": 0.983,
    "topic_by": "keyword",
    "id": "2f9ccdae5d",
    "topics": [
@@ -591,6 +488,53 @@
    "img_w": 640,
    "img_h": 360,
    "sid": "2f9ccdae5d",
+   "status": "new",
+   "rev": 0
+  },
+  {
+   "title": "Finding a zero-day RCE in Zoom's custom video codec",
+   "url": "https://mrbruh.com/zoom/",
+   "summary": "How I found a still-unpatched buffer overflow in Zoom's in-house H.264 video decoder, and how Zoom closed the report as Informative.",
+   "published": "2026-12-08T01:32:55Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 322,
+   "comments": 60,
+   "engagement": 0.98,
+   "topic_by": "none",
+   "id": "8727ab5949",
+   "topics": [],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "meta",
+   "sid": "8727ab5949",
+   "status": "new",
+   "rev": 0
+  },
+  {
+   "title": "Australia Post hacked, data of 5M customers accessed",
+   "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+   "summary": "Australia Post says the data of about 5 million customers and hundreds of thousands of staff has been accessed in a cybersecurity incident.",
+   "published": "2026-12-08T15:15:31Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 169,
+   "comments": 84,
+   "engagement": 0.937,
+   "topic_by": "none",
+   "id": "9032d87079",
+   "topics": [],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "meta",
+   "img": "img/b8030b53c2591683.webp",
+   "img_via": "og",
+   "img_remote": "https://static.ffx.io/images/$zoom_0.4997%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_16/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/e609b02763aa2c5e37be8776af712a54ae7c251b6186a73d7b1b03a110abf06d",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "9032d87079",
    "status": "new",
    "rev": 0
   },
@@ -633,32 +577,6 @@
      "d": "2026-11-21"
     }
    ]
-  },
-  {
-   "title": "Australia Post hacked, data of 5M customers accessed",
-   "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
-   "summary": "Australia Post says the data of about 5 million customers and hundreds of thousands of staff has been accessed in a cybersecurity incident.",
-   "published": "2026-12-08T15:15:31Z",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "points": 159,
-   "comments": 80,
-   "engagement": 0.928,
-   "topic_by": "none",
-   "id": "9032d87079",
-   "topics": [],
-   "desks": [
-    "design"
-   ],
-   "summary_by": "meta",
-   "img": "img/b8030b53c2591683.webp",
-   "img_via": "og",
-   "img_remote": "https://static.ffx.io/images/$zoom_0.4997%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_16/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/e609b02763aa2c5e37be8776af712a54ae7c251b6186a73d7b1b03a110abf06d",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "9032d87079",
-   "status": "new",
-   "rev": 0
   },
   {
    "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
@@ -714,9 +632,9 @@
    "published": "2026-12-08T12:29:24Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 298,
+   "points": 299,
    "comments": 6,
-   "engagement": 0.923,
+   "engagement": 0.924,
    "topic_by": "none",
    "id": "7a555a4b81",
    "topics": [],
@@ -740,9 +658,9 @@
    "published": "2026-12-08T12:56:20Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 92,
-   "comments": 99,
-   "engagement": 0.913,
+   "points": 94,
+   "comments": 101,
+   "engagement": 0.916,
    "topic_by": "none",
    "id": "93875f06da",
    "topics": [],
@@ -801,9 +719,9 @@
    "published": "2026-12-06T20:02:17Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 117,
+   "points": 119,
    "comments": 21,
-   "engagement": 0.816,
+   "engagement": 0.818,
    "topic_by": "keyword",
    "id": "4b3fac51bd",
    "topics": [
@@ -867,9 +785,9 @@
    "published": "2026-12-07T23:38:36Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 53,
+   "points": 55,
    "comments": 36,
-   "engagement": 0.778,
+   "engagement": 0.78,
    "topic_by": "keyword",
    "id": "67b96ba23f",
    "topics": [
@@ -909,15 +827,41 @@
    ]
   },
   {
+   "title": "Show HN: FiiO Snowsky Disc player custom firmware",
+   "url": "https://github.com/olegantonyan/discfw",
+   "summary": "Open-source firmware for the FiiO Snowsky Disc music player, with better performance and a longer battery life. - olegantonyan/discfw",
+   "published": "2026-12-05T20:37:56Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 50,
+   "comments": 25,
+   "engagement": 0.742,
+   "topic_by": "none",
+   "id": "844ee65d2c",
+   "topics": [],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "meta",
+   "img": "img/555e454fd1bbc99a.webp",
+   "img_via": "host",
+   "img_remote": "https://opengraph.githubassets.com/1/olegantonyan/discfw",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "844ee65d2c",
+   "status": "new",
+   "rev": 0
+  },
+  {
    "title": "Asked coding agents to record the problems while working, they recorded nothing",
    "url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
    "summary": "Learn how AI testing differs from software testing and how golden sets, RAG and agent evaluation, and monitoring help build reliable production AI systems.",
    "published": "2026-12-08T07:52:09Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 49,
-   "comments": 21,
-   "engagement": 0.727,
+   "points": 50,
+   "comments": 22,
+   "engagement": 0.733,
    "topic_by": "keyword",
    "id": "5d8b67a679",
    "topics": [
@@ -938,28 +882,31 @@
    "rev": 0
   },
   {
-   "title": "Show HN: FiiO Snowsky Disc player custom firmware",
-   "url": "https://github.com/olegantonyan/discfw",
-   "summary": "Open-source firmware for the FiiO Snowsky Disc music player, with better performance and a longer battery life. - olegantonyan/discfw",
-   "published": "2026-12-05T20:37:56Z",
+   "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+   "url": "https://github.com/riseandignite/minimail",
+   "summary": "Contribute to riseandignite/minimail development by creating an account on GitHub.",
+   "published": "2026-12-08T12:47:36Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 44,
-   "comments": 19,
-   "engagement": 0.711,
-   "topic_by": "none",
-   "id": "844ee65d2c",
-   "topics": [],
+   "points": 42,
+   "comments": 25,
+   "engagement": 0.729,
+   "topic_by": "keyword",
+   "id": "5f2a21e981",
+   "topics": [
+    "agents"
+   ],
    "desks": [
-    "design"
+    "ai",
+    "gamedev"
    ],
    "summary_by": "meta",
-   "img": "img/5a852c57206eda71.webp",
+   "img": "img/0e3ae7206bc77cd9.webp",
    "img_via": "host",
-   "img_remote": "https://opengraph.githubassets.com/1/olegantonyan/discfw",
+   "img_remote": "https://opengraph.githubassets.com/1/riseandignite/minimail",
    "img_w": 640,
    "img_h": 360,
-   "sid": "844ee65d2c",
+   "sid": "5f2a21e981",
    "status": "new",
    "rev": 0
   },
@@ -989,46 +936,43 @@
    "rev": 0
   },
   {
-   "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
-   "url": "https://github.com/riseandignite/minimail",
-   "summary": "Contribute to riseandignite/minimail development by creating an account on GitHub.",
-   "published": "2026-12-08T12:47:36Z",
+   "title": "Show HN: Free Bank Money – how I earned $8300 opening US bank accounts",
+   "url": "https://freebankmoney.com/",
+   "summary": "Compare verified US checking direct-deposit bonuses and savings deposit bonuses ranked fastest payout first, with a free built-in offer tracker and projected payout dates.",
+   "published": "2026-12-07T14:14:01Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 34,
-   "comments": 14,
-   "engagement": 0.666,
-   "topic_by": "keyword",
-   "id": "5f2a21e981",
-   "topics": [
-    "agents"
-   ],
+   "points": 32,
+   "comments": 18,
+   "engagement": 0.681,
+   "topic_by": "none",
+   "id": "3d5e653038",
+   "topics": [],
    "desks": [
-    "ai",
-    "gamedev"
+    "design"
    ],
    "summary_by": "meta",
-   "img": "img/613ec3247e0a75bd.webp",
-   "img_via": "host",
-   "img_remote": "https://opengraph.githubassets.com/1/riseandignite/minimail",
+   "img": "img/ce7b5c34e60b1156.webp",
+   "img_via": "og",
+   "img_remote": "https://freebankmoney.com/og-image.png",
    "img_w": 640,
    "img_h": 360,
-   "sid": "5f2a21e981",
+   "sid": "3d5e653038",
    "status": "new",
    "rev": 0
   },
   {
-   "title": "Anthropic bans cryptography research using Claude",
-   "url": "https://twitter.com/AndrewCurran_/status/2130349842480402538",
-   "summary": "Anthropic has updated their usage policy: 'Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the…",
-   "published": "2026-12-08T20:59:19Z",
+   "title": "Our policy now prohibits using Claude to research ways to break cryptography",
+   "url": "https://www.anthropic.com/legal/aup",
+   "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+   "published": "2026-12-09T06:18:25Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 30,
-   "comments": 9,
-   "engagement": 0.626,
+   "points": 52,
+   "comments": 3,
+   "engagement": 0.656,
    "topic_by": "keyword",
-   "id": "ca4289cfd2",
+   "id": "028d5d7592",
    "topics": [
     "llm"
    ],
@@ -1036,12 +980,10 @@
     "ai"
    ],
    "summary_by": "meta",
-   "img": "img/6b89445573729949.webp",
-   "img_via": "og",
-   "img_remote": "https://pbs.twimg.com/media/HZCF5GhbgAAAJ89?format=webp&name=large",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "ca4289cfd2",
+   "img_bad": [
+    "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
+   ],
+   "sid": "028d5d7592",
    "status": "new",
    "rev": 0,
    "related": [
@@ -1051,14 +993,14 @@
      "d": "2026-11-24"
     },
     {
-     "sid": "da00ccacc5",
-     "title": "Anthropic and OpenAI employees fear unreleased AI models too unsafe to release",
-     "d": "2026-11-25"
-    },
-    {
      "sid": "79c1f4e3be",
      "title": "Show HN: agent-mcts – Monte Carlo tree search on top of Claude Code",
      "d": "2026-11-23"
+    },
+    {
+     "sid": "be373132dc",
+     "title": "Claude solves two open problems in the physics of black holes",
+     "d": "2026-11-21"
     }
    ]
   },
@@ -1127,6 +1069,28 @@
    ],
    "summary_by": "meta",
    "sid": "91eb38beb5",
+   "status": "new",
+   "rev": 0
+  },
+  {
+   "title": "Show HN: Agora – The Project Explorer (2.5D/3D Civ style)",
+   "url": "https://news.ycombinator.com/item?id=50779728",
+   "summary": "",
+   "published": "2026-12-06T00:54:13Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 24,
+   "comments": 7,
+   "engagement": 0.589,
+   "topic_by": "none",
+   "id": "97a7e01576",
+   "topics": [],
+   "desks": [
+    "design",
+    "gamedev"
+   ],
+   "summary_by": "none",
+   "sid": "97a7e01576",
    "status": "new",
    "rev": 0
   },
@@ -1261,52 +1225,45 @@
    ]
   },
   {
-   "title": "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements",
-   "url": "https://gitvolt.com/",
-   "summary": "A fast, native, keyboard-friendly desktop Git client with a commit graph at its heart. Free and MIT licensed; Linux, Windows and macOS.",
-   "published": "2026-12-05T08:17:20Z",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "points": 22,
-   "comments": 2,
-   "engagement": 0.53,
-   "topic_by": "keyword",
-   "id": "a2b1566c78",
-   "topics": [
-    "graphics"
-   ],
+   "title": "datasette 1.0a48",
+   "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+   "summary": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values…",
+   "published": "2026-12-09T05:52:48+00:00",
+   "source": "Simon Willison",
+   "source_id": "simonw",
+   "img": "",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "1a7155e628",
+   "topics": [],
    "desks": [
-    "design",
-    "gamedev"
+    "ai"
    ],
-   "summary_by": "meta",
-   "img": "img/f753cacb1758ae33.webp",
-   "img_via": "og",
-   "img_remote": "https://gitvolt.com/og.jpg",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "a2b1566c78",
+   "summary_by": "excerpt",
+   "sid": "1a7155e628",
    "status": "new",
    "rev": 0
   },
   {
-   "title": "Show HN: Agora – The Project Explorer (2.5D/3D Civ style)",
-   "url": "https://news.ycombinator.com/item?id=50779728",
-   "summary": "",
-   "published": "2026-12-06T00:54:13Z",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "points": 18,
-   "comments": 4,
-   "engagement": 0.53,
+   "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+   "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+   "summary": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images…",
+   "published": "2026-12-09T04:01:29+00:00",
+   "source": "Simon Willison",
+   "source_id": "simonw",
+   "img": "img/a068c9837b816c75.webp",
+   "engagement": 0.0,
    "topic_by": "none",
-   "id": "97a7e01576",
+   "id": "9a633cb62f",
    "topics": [],
    "desks": [
-    "gamedev"
+    "ai"
    ],
-   "summary_by": "none",
-   "sid": "97a7e01576",
+   "summary_by": "excerpt",
+   "img_remote": "https://static.simonwillison.net/static/2026/dbshare-squirrels.webp",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "9a633cb62f",
    "status": "new",
    "rev": 0
   },
@@ -1353,89 +1310,6 @@
    "sid": "ea42761fd1",
    "status": "new",
    "rev": 0
-  },
-  {
-   "title": "Quoting Anthropic",
-   "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
-   "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. —…",
-   "published": "2026-12-08T19:17:25+00:00",
-   "source": "Simon Willison",
-   "source_id": "simonw",
-   "img": "",
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "6c5bc784dd",
-   "topics": [
-    "llm"
-   ],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "sid": "6c5bc784dd",
-   "status": "new",
-   "rev": 0,
-   "related": [
-    {
-     "sid": "da00ccacc5",
-     "title": "Anthropic and OpenAI employees fear unreleased AI models too unsafe to release",
-     "d": "2026-11-25"
-    },
-    {
-     "sid": "fda5004e84",
-     "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
-     "d": "2026-11-22"
-    },
-    {
-     "sid": "b8e1839046",
-     "title": "Quoting Levent Alpöge",
-     "d": "2026-11-21"
-    }
-   ]
-  },
-  {
-   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-   "url": "https://simonwillison.net/2026/Dec/7/llm/",
-   "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider…",
-   "published": "2026-12-07T23:57:32+00:00",
-   "source": "Simon Willison",
-   "source_id": "simonw",
-   "img": "img/12c2a1f685b5ef2e.webp",
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "1087f03a13",
-   "topics": [
-    "llm",
-    "ai-research"
-   ],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://img.youtube.com/vi/Sseapp4W3yk/maxresdefault.jpg",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "1087f03a13",
-   "status": "new",
-   "rev": 0,
-   "related": [
-    {
-     "sid": "ef8096d74f",
-     "title": "LLM agents work for their parent companies, not for you",
-     "d": "2026-11-24"
-    },
-    {
-     "sid": "da00ccacc5",
-     "title": "Anthropic and OpenAI employees fear unreleased AI models too unsafe to release",
-     "d": "2026-11-25"
-    },
-    {
-     "sid": "b1b9880b61",
-     "title": "How should an LLM see a computer?",
-     "d": "2026-11-24"
-    }
-   ]
   },
   {
    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
@@ -1536,6 +1410,45 @@
    "rev": 0
   },
   {
+   "title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
+   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+   "summary": "",
+   "published": "Tue, 08 Dec 2026 21:39:36 -0600",
+   "source": "Lobsters · ai",
+   "source_id": "lobsters-ai",
+   "img": "",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "c4d12c020c",
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "none",
+   "sid": "c4d12c020c",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "ef8096d74f",
+     "title": "LLM agents work for their parent companies, not for you",
+     "d": "2026-11-24"
+    },
+    {
+     "sid": "b1b9880b61",
+     "title": "How should an LLM see a computer?",
+     "d": "2026-11-24"
+    },
+    {
+     "sid": "6ff348e652",
+     "title": "Three LLM inflection points in twelve months",
+     "d": "2026-11-25"
+    }
+   ]
+  },
+  {
    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
    "summary": "",
@@ -1617,26 +1530,6 @@
      "d": "2026-11-23"
     }
    ]
-  },
-  {
-   "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
-   "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
-   "summary": "",
-   "published": "Sun, 06 Dec 2026 05:46:49 -0600",
-   "source": "Lobsters · ai",
-   "source_id": "lobsters-ai",
-   "img": "",
-   "engagement": 0.0,
-   "topic_by": "none",
-   "id": "d308a5ecac",
-   "topics": [],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "none",
-   "sid": "d308a5ecac",
-   "status": "new",
-   "rev": 0
   },
   {
    "title": "v2.1.340",
@@ -3056,6 +2949,33 @@
    "rev": 0
   },
   {
+   "title": "How Should You Teach Your Teenager to Tip?",
+   "url": "https://www.whitecoatinvestor.com/tipping-etiquette-for-teenagers/",
+   "summary": "Teaching your teenagers how to tip appropriately is an important skill. Here's the perspective of one teen who's learned tipping etiquette. The post How Should You Teach Your Teenager to Tip?…",
+   "published": "Wed, 09 Dec 2026 07:30:07 +0000",
+   "source": "White Coat Investor",
+   "source_id": "whitecoat",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "ffe2e398d8",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_bad": [
+    "https://www.whitecoatinvestor.com/wp-content/uploads/2025/11/Roman-Remke.jpg"
+   ],
+   "img": "img/a2b291eb6cb30b82.webp",
+   "img_via": "og",
+   "img_remote": "https://www.whitecoatinvestor.com/wp-content/uploads/2026/11/gratuity.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "ffe2e398d8",
+   "status": "new",
+   "rev": 0
+  },
+  {
    "title": "GLP-1s and Medical Malpractice Insurance: Why Your Hospital Coverage May Not Protect You",
    "url": "https://www.whitecoatinvestor.com/glp-1-and-medical-malpractice/",
    "summary": "Many doctors assume their medical malpractice insurance covers all they do. But they might not be covered if they're prescribing GLP-1s. The post GLP-1s and Medical Malpractice Insurance: Why Your…",
@@ -3128,33 +3048,6 @@
     "https://www.whitecoatinvestor.com/wp-content/uploads/2024/11/James-Dahle-MD-Founder-WCI-250x250-2.jpg"
    ],
    "sid": "d3f6012e07",
-   "status": "new",
-   "rev": 0
-  },
-  {
-   "title": "Solo and Group Practice Cash Balance Plans: Navigating the Dreaded 6% Rule",
-   "url": "https://www.whitecoatinvestor.com/solo-and-group-practice-cash-balance-plans-navigating-the-dreaded-6-rule/",
-   "summary": "Let's discuss how to optimize plan design for solo and group cash balance plans subject to the 6% rule along with utilizing MBR 401(k)s. The post Solo and Group Practice Cash Balance Plans…",
-   "published": "Sat, 05 Dec 2026 07:30:07 +0000",
-   "source": "White Coat Investor",
-   "source_id": "whitecoat",
-   "engagement": 0.0,
-   "topic_by": "none",
-   "id": "f80c3c8f73",
-   "topics": [],
-   "desks": [
-    "finance"
-   ],
-   "summary_by": "excerpt",
-   "img_bad": [
-    "https://www.whitecoatinvestor.com/wp-content/uploads/2017/11/Konstantin-L-e1516990010165.jpg"
-   ],
-   "img": "img/57ff889b85ce9fd0.webp",
-   "img_via": "og",
-   "img_remote": "https://www.whitecoatinvestor.com/wp-content/uploads/2026/11/cash-balance-plans-img.jpg",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "f80c3c8f73",
    "status": "new",
    "rev": 0
   },
@@ -3560,6 +3453,80 @@
    "rev": 0
   },
   {
+   "title": "\"The market hasn't disappeared; it's become more selective\" – the signs of hope in games recruitment",
+   "url": "https://www.gamesindustry.biz/the-market-hasnt-disappeared-its-become-more-selective-the-signs-of-hope-in-games-recruitment-1",
+   "summary": "Launching a recruitment firm into an industry landscape marked by relentless layoffs might seem a risky prospect. \"Some people have said it's a brave moment to launch, given the state of the market,\"…",
+   "published": "Wed, 09 Dec 2026 10:57:30 +0000",
+   "source": "GamesIndustry.biz",
+   "source_id": "gamesindustry",
+   "img": "img/113bb4f78644ecb7.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "d8fa3eafc7",
+   "topics": [
+    "game-marketing"
+   ],
+   "desks": [
+    "gamedev",
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://assetsio.gnwcdn.com/sandisk-udRj4qXyAPs-unsplash.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "d8fa3eafc7",
+   "status": "new",
+   "rev": 0
+  },
+  {
+   "title": "CDPR developing internal AI tools for efficiency, \"everything the player sees and experiences is created by people for people\"",
+   "url": "https://www.gamesindustry.biz/cdpr-developing-internal-ai-tools-for-efficiency-everything-the-player-sees-and-experiences-is-created-by-people-for-people",
+   "summary": "CD Projekt Red is developing internal AI tools to streamline production, but \"everything the player sees and experiences\" will remain created by humans. Read more",
+   "published": "Wed, 09 Dec 2026 09:59:40 +0000",
+   "source": "GamesIndustry.biz",
+   "source_id": "gamesindustry",
+   "img": "img/872a3e62e16fdf55.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "d6773d5546",
+   "topics": [],
+   "desks": [
+    "gamedev",
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://assetsio.gnwcdn.com/witcher-4_h8FtoST.png?width=690&quality=85&format=jpg&auto=webp",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "d6773d5546",
+   "status": "new",
+   "rev": 0
+  },
+  {
+   "title": "South of Midnight to be adapted for TV by the Obama's media company Higher Ground Productions",
+   "url": "https://www.gamesindustry.biz/south-of-midnight-to-be-adapted-for-tv-by-the-obamas-media-company-higher-ground-productions",
+   "summary": "Compulsion Games' South of Midnight is being adapted for television, with Higher Ground Productions, the media company founded by Barack and Michelle Obama, set to produce the series. Read more",
+   "published": "Wed, 09 Dec 2026 08:19:50 +0000",
+   "source": "GamesIndustry.biz",
+   "source_id": "gamesindustry",
+   "img": "img/f2e3666a758c8e08.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "fa849de7b9",
+   "topics": [],
+   "desks": [
+    "gamedev",
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://assetsio.gnwcdn.com/south-of-midnight_p2o96LN.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "fa849de7b9",
+   "status": "new",
+   "rev": 0
+  },
+  {
    "title": "BAFTA Game Awards longlist includes Horses, Mixtape, Big Walk and Galactic Racer alongside GTA 6 and Ocarina of Time",
    "url": "https://www.gamesindustry.biz/bafta-game-awards-longlist-includes-horses-mixtape-big-walk-and-galactic-racer-alongside-gta-6-and-ocarina-of-time",
    "summary": "BAFTA has revealed the longlist of nominees for the 2027 BAFTA Game Awards, which will be held in April 2027. Read more",
@@ -3589,89 +3556,6 @@
      "d": "2026-11-21"
     }
    ]
-  },
-  {
-   "title": "IGN Entertainment launches indie showcase event in February, to run across IGN, Eurogamer and Rock Paper Shotgun",
-   "url": "https://www.gamesindustry.biz/ign-entertainment-launches-indie-showcase-event-in-february-to-run-across-ign-eurogamer-and-rock-paper-shotgun",
-   "summary": "IGN Entertainment, the parent company of GamesIndustry.biz , has announced a new February showcase dedicated to highlighting indie games via a showcase stream paired with coverage on IGN.com…",
-   "published": "Tue, 08 Dec 2026 15:00:20 +0000",
-   "source": "GamesIndustry.biz",
-   "source_id": "gamesindustry",
-   "img": "img/54241aa9c91bf00c.webp",
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "bd96d321ae",
-   "topics": [
-    "indie-games",
-    "game-marketing",
-    "ai-research"
-   ],
-   "desks": [
-    "ai",
-    "gamedev",
-    "marketing"
-   ],
-   "summary_by": "excerpt",
-   "img_remote": "https://assetsio.gnwcdn.com/Copy-of-IGN-Fan-Fest-2027---Sponsorship-Opportunities.png?width=690&quality=85&format=jpg&auto=webp",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "bd96d321ae",
-   "status": "new",
-   "rev": 0,
-   "related": [
-    {
-     "sid": "aecda425ce",
-     "title": "GTA 6 is Officially the Biggest Entertainment Launch in History",
-     "d": "2026-11-23"
-    }
-   ]
-  },
-  {
-   "title": "UK social media ban excludes gaming, but bars YouTube, Twitch and Discord for under-16s",
-   "url": "https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming-but-bars-youtube-twitch-and-discord-for-under-16s",
-   "summary": "The UK's social media ban will take effect on May 26, 2027. While gaming is excluded, under-16s will not be able to access Twitch, Discord, or YouTube. Read more",
-   "published": "Tue, 08 Dec 2026 12:55:50 +0000",
-   "source": "GamesIndustry.biz",
-   "source_id": "gamesindustry",
-   "img": "img/75772fc0fc738a48.webp",
-   "engagement": 0.0,
-   "topic_by": "none",
-   "id": "7cfd99529d",
-   "topics": [],
-   "desks": [
-    "gamedev",
-    "marketing"
-   ],
-   "summary_by": "excerpt",
-   "img_remote": "https://assetsio.gnwcdn.com/jonas-leupe-o0A5BpHxziU-unsplash.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "7cfd99529d",
-   "status": "new",
-   "rev": 0
-  },
-  {
-   "title": "Square Enix Collective returns to \"work with content originating beyond Japan\"",
-   "url": "https://www.gamesindustry.biz/square-enix-collective-returns-to-work-with-content-originating-beyond-japan",
-   "summary": "Square Enix has relaunched Square Enix Collective, its publishing and investment label for A to AA games, to \"work with content originating beyond Japan.\" Read more",
-   "published": "Tue, 08 Dec 2026 11:26:30 +0000",
-   "source": "GamesIndustry.biz",
-   "source_id": "gamesindustry",
-   "engagement": 0.0,
-   "topic_by": "none",
-   "id": "2332ee742b",
-   "topics": [],
-   "desks": [
-    "gamedev",
-    "marketing"
-   ],
-   "summary_by": "excerpt",
-   "img_bad": [
-    "https://assetsio.gnwcdn.com/SECollective_NewLogoandWebsite-g73qlzlev.jpg?width=690&quality=85&format=jpg&auto=webp"
-   ],
-   "sid": "2332ee742b",
-   "status": "new",
-   "rev": 0
   },
   {
    "title": "Egor missed his wife, so he built her a Viking game with Unity Spark",
@@ -4106,24 +3990,34 @@
    "rev": 0
   },
   {
-   "title": "Gas station game: one speech bubble took up 70% of the screen",
-   "url": "https://gamedev.net/forums/topic/720996-gas-station-game-one-speech-bubble-took-up-70-of-the-screen",
-   "summary": "70% of the screen width, for a little bubble that says \"Open, free\" This is in my gas station shop game. The UI scale should have been 1.85 and it came out 3.82, because I measured the window the…",
-   "published": "Wed, 09 Dec 2026 02:10:05 +0000",
+   "title": "[Recruiting] Advance Volleyball — First-Person Multiplayer Volleyball Game using UnityEngine",
+   "url": "https://gamedev.net/forums/topic/720958-recruiting-advance-volleyball-first-person-multiplayer-volleyball-game-using-unityengine",
+   "summary": "We are building Advance Volleyball, a realistic 3D first-person volleyball simulation designed for PC and Steam. Our goal is to deliver an authentic competitive sports experience where each player…",
+   "published": "Wed, 09 Dec 2026 03:18:22 +0000",
    "source": "Gamedev.net",
    "source_id": "gamedev-net",
    "img": "",
    "engagement": 0.0,
-   "topic_by": "none",
-   "id": "8324eff218",
-   "topics": [],
+   "topic_by": "keyword",
+   "id": "278078234b",
+   "topics": [
+    "unity",
+    "indie-games"
+   ],
    "desks": [
     "gamedev"
    ],
    "summary_by": "excerpt",
-   "sid": "8324eff218",
+   "sid": "278078234b",
    "status": "new",
-   "rev": 0
+   "rev": 0,
+   "related": [
+    {
+     "sid": "49846234b7",
+     "title": "\"You are still taking 100% of the risk\" – Why Cairn dev The Game Bakers backs self-publishing for all but the smallest developers",
+     "d": "2026-11-24"
+    }
+   ]
   },
   {
    "title": "Releasing a Game Demo? Legal Steps to Protect It from AI Clones",
@@ -4155,16 +4049,16 @@
    ]
   },
   {
-   "title": "Pixar Releases RenderMan 28, Brings Toy Story 5 Rendering to More VFX Pipelines",
-   "url": "https://80.lv/articles/pixar-releases-renderman-28-brings-toy-story-5-rendering-to-more-vfx-pipelines/",
-   "summary": "After rendering an entire Toy Story 5 sequence with XPU, Pixar is expanding its hybrid renderer with faster volumes, resumable renders, and support for scenes with millions of lights.",
-   "published": "Tue, 08 Dec 2026 21:01:00 +0000",
+   "title": "Learn to Recreate Elreda's Flag VFX from the Zenless Zone Zero Prophecy Music Video",
+   "url": "https://80.lv/articles/learn-to-recreate-elreda-s-flag-vfx-from-the-zenless-zone-zero-prophecy-music-video/",
+   "summary": "Haru Tandhira shared a quick, easy Blender tutorial on creating a glowing, waving flag animation.",
+   "published": "Wed, 09 Dec 2026 11:18:00 +0000",
    "source": "80 Level",
    "source_id": "eighty-lv",
-   "img": "img/35cf90a5b3d0f207.webp",
+   "img": "img/812418b4f7845213.webp",
    "engagement": 0.0,
    "topic_by": "keyword",
-   "id": "0c29cecf0c",
+   "id": "1097c1ada2",
    "topics": [
     "graphics"
    ],
@@ -4173,61 +4067,47 @@
     "gamedev"
    ],
    "summary_by": "excerpt",
-   "img_remote": "https://cdn.80.lv/api/upload/post/42529/images/6b1866aa7e375/cover_800x800.jpg",
+   "img_remote": "https://cdn.80.lv/api/upload/post/42541/images/6b19391896388/cover_800x800.jpg",
    "img_w": 640,
    "img_h": 360,
-   "sid": "0c29cecf0c",
+   "sid": "1097c1ada2",
    "status": "new",
-   "rev": 0,
-   "related": [
-    {
-     "sid": "96d15e21c6",
-     "title": "Optimizing CPU-side Rendering Code",
-     "d": "2026-11-21"
-    }
-   ]
+   "rev": 0
   },
   {
-   "title": "Steal Enemy Attacks In This Zelda & Dark Souls-Inspired Game",
-   "url": "https://80.lv/articles/imagine-zelda-and-dark-souls-had-a-baby-this-game-lets-you-steal-enemy-attacks/",
-   "summary": "False Hero combines challenging boss encounters, interconnected dungeons, and a combat system that lets players learn dozens of attacks from the creatures they defeat.",
-   "published": "Tue, 08 Dec 2026 17:15:00 +0000",
+   "title": "Clip Studio Paint's Latest Update Lets You Paint On 3D Head Models",
+   "url": "https://80.lv/articles/clip-studio-paint-s-latest-update-lets-you-paint-on-3d-head-models/",
+   "summary": "Get the full rundown on this new feature.",
+   "published": "Wed, 09 Dec 2026 10:52:00 +0000",
    "source": "80 Level",
    "source_id": "eighty-lv",
-   "img": "img/e5dff2d1039a172f.webp",
+   "img": "img/16454feff3b24f79.webp",
    "engagement": 0.0,
    "topic_by": "none",
-   "id": "70c6f3f645",
+   "id": "bde823068e",
    "topics": [],
    "desks": [
     "gamedev"
    ],
    "summary_by": "excerpt",
-   "img_remote": "https://cdn.80.lv/api/upload/post/42523/images/6b182d621f99e/cover_800x800.jpg",
+   "img_remote": "https://cdn.80.lv/api/upload/post/42538/images/6b1932e9895f4/cover_800x800.jpg",
    "img_w": 640,
    "img_h": 360,
-   "sid": "70c6f3f645",
+   "sid": "bde823068e",
    "status": "new",
-   "rev": 0,
-   "related": [
-    {
-     "sid": "726202cad4",
-     "title": "Zelda and Grand Theft Auto headline the nominees for the 2027 Game Awards",
-     "d": "2026-11-21"
-    }
-   ]
+   "rev": 0
   },
   {
-   "title": "This Stylized Blender Animation Series About an Unfortunate Dog Just Got a New Episode",
-   "url": "https://80.lv/articles/this-stylized-blender-animation-series-about-an-unfortunate-dog-just-got-a-new-episode/",
-   "summary": "This time, the adorable pup gets robbed by a pigeon with a sugar craving.",
-   "published": "Tue, 08 Dec 2026 14:52:00 +0000",
+   "title": "Grab This Free Spider-Verse-Inspired Comic Shader for Blender",
+   "url": "https://80.lv/articles/grab-this-free-spider-verse-inspired-comic-shader-for-blender/",
+   "summary": "Tawan Sunflower shared the shader to thank the artists behind the films.",
+   "published": "Wed, 09 Dec 2026 10:30:00 +0000",
    "source": "80 Level",
    "source_id": "eighty-lv",
-   "img": "img/697ef7ba148c4293.webp",
+   "img": "img/7176a877ede63346.webp",
    "engagement": 0.0,
    "topic_by": "keyword",
-   "id": "6059ec11c7",
+   "id": "852e6f0e2a",
    "topics": [
     "graphics"
    ],
@@ -4236,10 +4116,10 @@
     "gamedev"
    ],
    "summary_by": "excerpt",
-   "img_remote": "https://cdn.80.lv/api/upload/post/42528/images/6b1819c82aa29/cover_800x800.jpg",
+   "img_remote": "https://cdn.80.lv/api/upload/post/42539/images/6b192dabd843b/cover_800x800.jpg",
    "img_w": 640,
    "img_h": 360,
-   "sid": "6059ec11c7",
+   "sid": "852e6f0e2a",
    "status": "new",
    "rev": 0,
    "related": [
@@ -4251,27 +4131,58 @@
    ]
   },
   {
-   "title": "Photograph Ghosts In This Fatal Frame & Resident Evil-Inspired Survival Horror Game",
-   "url": "https://80.lv/articles/photograph-ghosts-in-this-fatal-frame-resident-evil-inspired-survival-horror-game/",
-   "summary": "Echograph's demo is out now.",
-   "published": "Tue, 08 Dec 2026 13:27:00 +0000",
+   "title": "Obamas' Higher Ground Will Make a South of Midnight-Based TV Series",
+   "url": "https://80.lv/articles/obamas-higher-ground-will-make-a-south-of-midnight-based-tv-series/",
+   "summary": "Barack and Michelle Obama's production studio will adapt the 2025 title from Compulsion Games.",
+   "published": "Wed, 09 Dec 2026 10:21:00 +0000",
    "source": "80 Level",
    "source_id": "eighty-lv",
-   "img": "img/84cb286c8e9a8cab.webp",
+   "img": "img/1ad06e630b7739ad.webp",
    "engagement": 0.0,
    "topic_by": "none",
-   "id": "3c33718c65",
+   "id": "0fba1fb054",
    "topics": [],
    "desks": [
     "gamedev"
    ],
    "summary_by": "excerpt",
-   "img_remote": "https://cdn.80.lv/api/upload/post/42527/images/6b1805b3b507d/cover_800x800.jpg",
+   "img_remote": "https://cdn.80.lv/api/upload/post/42537/images/6b192b9224171/cover_800x800.jpg",
    "img_w": 640,
    "img_h": 360,
-   "sid": "3c33718c65",
+   "sid": "0fba1fb054",
    "status": "new",
    "rev": 0
+  },
+  {
+   "title": "AI Visibility Gaps: How To Turn A Backlog Into Shipped Fixes",
+   "url": "https://www.searchenginejournal.com/fix-ai-visibility-gaps-writesonic-spa/599786/",
+   "summary": "Which AI visibility gap should you fix first? See how to rank missing mentions, uncited pages, and technical issues, then check whether the fixes helped. The post AI Visibility Gaps: How To Turn A…",
+   "published": "Wed, 09 Dec 2026 06:00:43 +0000",
+   "source": "Search Engine Journal",
+   "source_id": "sej",
+   "img": "img/ef6474a5f8ebf76d.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "e1b0bf8816",
+   "topics": [],
+   "desks": [
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/writesonic-partner-stories-december-featured-1600x840-sej.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "e1b0bf8816",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "870093af6c",
+     "title": "Prompt Tracking: How to Find (and Fix) Your AI Visibility Gaps",
+     "d": "2026-11-23"
+    }
+   ]
   },
   {
    "title": "Google Tests Ads For Early Research Questions In Search via @sejournal, @MattGSouthern",
@@ -4315,19 +4226,17 @@
    ]
   },
   {
-   "title": "How Did My 2026 SEO (AEO/GEO) Predictions Age? via @sejournal, @chrisgreenseo",
+   "title": "5 AI Search Predictions For 2026 Revisited – Fewer Clicks Was The Easy One via @sejournal, @chrisgreenseo",
    "url": "https://www.searchenginejournal.com/how-did-my-2026-seo-aeo-geo-predictions-age/600429/",
-   "summary": "Five AI search predictions for 2026, checked against what happened. Fewer clicks was the easy call. Attribution, bots, and feeds proved harder. The post How Did My 2026 SEO (AEO/GEO) Predictions Age?…",
+   "summary": "Five AI search predictions for 2026, checked against what happened. Fewer clicks was the easy call. Attribution, bots, and feeds proved harder. The post 5 AI Search Predictions For 2026 Revisited –…",
    "published": "Tue, 08 Dec 2026 20:00:27 +0000",
    "source": "Search Engine Journal",
    "source_id": "sej",
    "img": "img/1848d282b91a3d7a.webp",
    "engagement": 0.0,
-   "topic_by": "keyword",
+   "topic_by": "none",
    "id": "e9bb84032a",
-   "topics": [
-    "seo"
-   ],
+   "topics": [],
    "desks": [
     "marketing"
    ],
@@ -4341,26 +4250,16 @@
    "rev": 0,
    "related": [
     {
-     "sid": "f3353c09cb",
-     "title": "Barnacle SEO: Spam Risk or Smart Marketing?",
-     "d": "2026-11-23"
-    },
-    {
-     "sid": "d477595b95",
-     "title": "Salesforce CEO Says ‘Goodbye SEO.’ Salesforce’s SEO Guide Disagrees via @sejournal, @MattGSouthern",
-     "d": "2026-11-22"
-    },
-    {
-     "sid": "47e3bcb383",
-     "title": "Why Building Trust Through Real People Stands The Test Of Time In SEO & AI Search via @sejournal, @lilyraynyc",
+     "sid": "72ce035c8d",
+     "title": "Robots.txt Guide – Best Practices For Search & AI Crawlers via @sejournal, @vahandev",
      "d": "2026-11-22"
     }
    ]
   },
   {
-   "title": "The Lead Gen Smart Bidding Spectrum: How To Balance Data Density And Lead Quality",
+   "title": "Smart Bidding For Lead Gen – 3 Steps From Maximize Conversions To Target CPA",
    "url": "https://www.searchenginejournal.com/the-lead-gen-smart-bidding-spectrum-how-to-balance-data-density-and-lead-quality/599337/",
-   "summary": "Use conversion volume and lag to decide when to switch to Target CPA in Google Ads and which lead stages should guide bidding. The post The Lead Gen Smart Bidding Spectrum: How To Balance Data…",
+   "summary": "Use conversion volume and lag to decide when to switch to Target CPA in Google Ads and which lead stages should guide bidding. The post Smart Bidding For Lead Gen – 3 Steps From Maximize Conversions…",
    "published": "Tue, 08 Dec 2026 18:00:40 +0000",
    "source": "Search Engine Journal",
    "source_id": "sej",
@@ -4386,47 +4285,6 @@
     {
      "sid": "133f99d109",
      "title": "Microsoft Rebuilds Its Smart Bidding Prediction Models, Rolling Out Automatically via @sejournal, @brookeosmundson",
-     "d": "2026-11-22"
-    }
-   ]
-  },
-  {
-   "title": "Google Ads Is Getting Nano Banana 3, Google’s New Image Model via @sejournal, @MattGSouthern",
-   "url": "https://www.searchenginejournal.com/google-ads-nano-banana-3/600633/",
-   "summary": "Google says Nano Banana 3 can edit one object or line of text at a time. It's rolling out across products, including Google Ads. The post Google Ads Is Getting Nano Banana 3, Google’s New Image Model…",
-   "published": "Tue, 08 Dec 2026 17:00:22 +0000",
-   "source": "Search Engine Journal",
-   "source_id": "sej",
-   "img": "img/2e9d4edca1610a95.webp",
-   "engagement": 0.0,
-   "topic_by": "none",
-   "id": "b0ff76d970",
-   "topics": [],
-   "desks": [
-    "marketing"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-nano-banana-3-soap-to-soda.jpg",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "b0ff76d970",
-   "status": "new",
-   "rev": 0,
-   "related": [
-    {
-     "sid": "768a3a0eae",
-     "title": "Google Documents Advance Notice For Significant Ranking Updates via @sejournal, @MattGSouthern",
-     "d": "2026-11-25"
-    },
-    {
-     "sid": "4d5d3a7294",
-     "title": "Google Announces December 2026 Core Update Ahead Of Rollout via @sejournal, @MattGSouthern",
-     "d": "2026-11-24"
-    },
-    {
-     "sid": "0e1e633638",
-     "title": "Google’s ‘Top 10’ Line For CMOs Points At Generic Tips Posts via @sejournal, @MattGSouthern",
      "d": "2026-11-22"
     }
    ]
@@ -4645,6 +4503,30 @@
    "rev": 0
   },
   {
+   "title": "Data digest: Drake’s Fortnite gig, Hoyoverse and hybridcasual stats, Meta’s ad window, more",
+   "url": "https://mobilegamer.biz/data-digest-drakes-fortnite-gig-hoyoverse-and-hybridcasual-stats-metas-ad-window-more/",
+   "summary": "We've also got some ad spend stats, M&A data and UA funding news in this week's round-up.",
+   "published": "Wed, 09 Dec 2026 10:51:59 +0000",
+   "source": "MobileGamer.biz",
+   "source_id": "mobilegamer-biz",
+   "img": "img/dc3e5b6e72a30f8c.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "bf936a1e0b",
+   "topics": [],
+   "desks": [
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/12/data-digest.jpg?fit=1200%2C553&ssl=1",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "bf936a1e0b",
+   "status": "new",
+   "rev": 0
+  },
+  {
    "title": "November’s top grossing mobile game chart: Roblox, Monopoly Go, Gossip Harbor, Honor of Kings, more",
    "url": "https://mobilegamer.biz/novembers-top-grossing-mobile-game-chart-roblox-monopoly-go-gossip-harbor-honor-of-kings-more/",
    "summary": "A big dip for Honor of Kings, a spike for Pokémon Go and declines for match 3 contenders Royal Match and Candy Crush are among the headlines in the latest AppMagic charts.",
@@ -4723,18 +4605,40 @@
    "rev": 0
   },
   {
-   "title": "The soft launch games you need to know about from Supercell, EA, Moon Active, Zynga, more",
-   "url": "https://mobilegamer.biz/the-soft-launch-games-you-need-to-know-about/",
-   "summary": "Take a peek at the games in testing from the mobile games industry’s top publishers.",
-   "published": "Mon, 07 Dec 2026 09:30:00 +0000",
-   "source": "MobileGamer.biz",
-   "source_id": "mobilegamer-biz",
-   "img": "img/b3337affcca158ea.webp",
+   "title": "From screen time to play time: How BBC Studios, StoryToys and Nex get families playing together",
+   "url": "https://www.pocketgamer.biz/screen-time-to-play-time-bbc-studios-storytoys-nex-family-play/",
+   "summary": "How do you turn screen time into something a whole family wants to join? That is the question behind \"From Screen Time To Play Time: Reimagining The Future Of Family Entertainment\", a panel at PGC…",
+   "published": "Wed, 09 Dec 2026 11:30:00 +0000",
+   "source": "PocketGamer.biz",
+   "source_id": "pocketgamer-biz",
+   "img": "img/9715ad8046db02a8.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "b87fb1e835",
+   "topics": [],
+   "desks": [
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://media.pocketgamer.biz/images/142585/90445/childrenpgcpanel_l660.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "b87fb1e835",
+   "status": "new",
+   "rev": 0
+  },
+  {
+   "title": "IGDA Foundation marks 20th anniversary with $30,000 fundraising campaign",
+   "url": "https://www.pocketgamer.biz/igda-foundation-marks-20th-anniversary-with-30000-fundraising-campaign/",
+   "summary": "The International Game Developers Association Foundation is celebrating its 20th anniversary by launching a $30,000 fundraising campaign. The organisation has already raised more than half of its…",
+   "published": "Wed, 09 Dec 2026 11:11:00 +0000",
+   "source": "PocketGamer.biz",
+   "source_id": "pocketgamer-biz",
    "engagement": 0.0,
    "topic_by": "keyword",
-   "id": "4b73c2c0d9",
+   "id": "8adb70fee3",
    "topics": [
-    "mobile-games",
+    "indie-games",
     "game-marketing"
    ],
    "desks": [
@@ -4742,109 +4646,55 @@
     "marketing"
    ],
    "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/soft-launch.jpg?fit=1200%2C552&ssl=1",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "4b73c2c0d9",
+   "img_bad": [
+    "https://media.pocketgamer.biz/images/142601/90451/igdalogo_l660.jpg"
+   ],
+   "sid": "8adb70fee3",
    "status": "new",
    "rev": 0
   },
   {
-   "title": "The mobile games market in 2026: Why puzzle is growing while the market declines",
-   "url": "https://www.pocketgamer.biz/the-mobile-games-market-in-2026-why-puzzle-is-growing-while-the-market-declines/",
-   "summary": "Oxana Fomina is founder at Gradient Universe. Between January and November 2026, consumer spending on in-app purchases in mobile games fell by 4.9% year over year, while downloads declined by 10%…",
-   "published": "Tue, 08 Dec 2026 15:45:00 +0000",
+   "title": "Survey: 21% of German games companies expect workforce to grow in 2027",
+   "url": "https://www.pocketgamer.biz/survey-21-of-german-games-companies-expect-workforce-to-grow-in-2027/",
+   "summary": "Games companies in Germany remain confident about their own business prospects for 2027, despite rising costs, industry consolidation and concerns about regulation from Brussels, according to a…",
+   "published": "Wed, 09 Dec 2026 10:45:00 +0000",
    "source": "PocketGamer.biz",
    "source_id": "pocketgamer-biz",
-   "img": "img/abe9c4c727b527f9.webp",
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "1b8d238076",
-   "topics": [
-    "mobile-games"
-   ],
-   "desks": [
-    "gamedev",
-    "marketing"
-   ],
-   "summary_by": "excerpt",
-   "img_remote": "https://media.pocketgamer.biz/images/142565/90438/oxana-fomina_l660.jpg",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "1b8d238076",
-   "status": "new",
-   "rev": 0
-  },
-  {
-   "title": "UK exempts video games from under-16s social media ban dated for May 26th, 2027",
-   "url": "https://www.pocketgamer.biz/uk-exempts-video-games-from-under-16s-social-media-ban/",
-   "summary": "Video games will be exempt from the UK's social media ban for under-16s when it comes into force on May 26th 2027. The UK government is laying regulations to raise the minimum age for social media…",
-   "published": "Tue, 08 Dec 2026 15:40:00 +0000",
-   "source": "PocketGamer.biz",
-   "source_id": "pocketgamer-biz",
-   "img": "img/532a2bcfdb916b4a.webp",
+   "img": "img/6622394d562c0de8.webp",
    "engagement": 0.0,
    "topic_by": "none",
-   "id": "83c978db52",
+   "id": "e241232cbe",
    "topics": [],
    "desks": [
     "marketing"
    ],
    "summary_by": "excerpt",
-   "img_remote": "https://media.pocketgamer.biz/images/134187/90436/uk-flag_l660.jpg",
+   "img_remote": "https://media.pocketgamer.biz/images/142600/90446/game-germany-games-trade-association-logo_l660.jpg",
    "img_w": 640,
    "img_h": 360,
-   "sid": "83c978db52",
+   "sid": "e241232cbe",
    "status": "new",
    "rev": 0
   },
   {
-   "title": "Playrix reportedly cutting staff from 4,500 to under 900",
-   "url": "https://www.pocketgamer.biz/playrix-reportedly-cutting-staff-from-4500-to-under-900/",
-   "summary": "Playrix has reportedly been cutting its workforce from a peak of 4,500 staff to under 900 as the Gardenscapes and Township maker turns to AI tools to automate more of its work. As reported by…",
-   "published": "Tue, 08 Dec 2026 15:35:00 +0000",
+   "title": "MetaMob Studios raises $5.65m to build UGC gaming business in India",
+   "url": "https://www.pocketgamer.biz/metamob-studios-raises-565m-to-build-ugc-gaming-business-in-india/",
+   "summary": "Bengaluru-based MetaMob Studios has raised $5.65 million in a seed funding round to build a global user-generated content gaming company from India. Founded by Saikat Mondal, Ajay Pratap Singh and…",
+   "published": "Wed, 09 Dec 2026 10:40:00 +0000",
    "source": "PocketGamer.biz",
    "source_id": "pocketgamer-biz",
-   "img": "img/8043f679e83765a9.webp",
    "engagement": 0.0,
    "topic_by": "none",
-   "id": "9261fa26e2",
+   "id": "5a8d81e78f",
    "topics": [],
    "desks": [
     "marketing"
    ],
    "summary_by": "excerpt",
-   "img_remote": "https://media.pocketgamer.biz/images/142564/90437/playrix_l660.jpg",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "9261fa26e2",
-   "status": "new",
-   "rev": 0
-  },
-  {
-   "title": "Infinity Nikki nears $70m in player spending in two years on mobile",
-   "url": "https://www.pocketgamer.biz/infinity-nikki-nears-70m-in-player-spending-in-two-years-on-mobile/",
-   "summary": "Infold Games’ open-world fashion RPG Infinity Nikki has generated $67.9 million in net mobile player spending as of its second anniversary. That’s according to AppMagic estimates between Google Play…",
-   "published": "Tue, 08 Dec 2026 12:45:00 +0000",
-   "source": "PocketGamer.biz",
-   "source_id": "pocketgamer-biz",
-   "img": "img/c1aea23adbffc163.webp",
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "ef997811cb",
-   "topics": [
-    "mobile-games"
+   "img_bad": [
+    "https://media.pocketgamer.biz/images/142599/90448/metamob-studios_l660.jpg"
    ],
-   "desks": [
-    "gamedev",
-    "marketing"
-   ],
-   "summary_by": "excerpt",
-   "img_remote": "https://media.pocketgamer.biz/images/142573/90441/infinity-nikki-fragrance-beyond-outfit_l660.jpg",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "ef997811cb",
+   "sid": "5a8d81e78f",
    "status": "new",
    "rev": 0
   },
@@ -4955,16 +4805,16 @@
   "ai": [
    {
     "topic": "llm",
-    "heat": 26.51,
+    "heat": 26.52,
     "count": 27,
     "url": "https://news.ycombinator.com/item?id=50783703",
     "title": "LLM UI smells and how to avoid them",
     "source": "Hacker News",
-    "blurb": "27 cuộc thảo luận về Mô hình ngôn ngữ trong 30 ngày; sôi nhất trên Hacker News (1134 điểm, 363 bình luận)."
+    "blurb": "27 cuộc thảo luận về Mô hình ngôn ngữ trong 30 ngày; sôi nhất trên Hacker News (1141 điểm, 364 bình luận)."
    },
    {
     "topic": "agents",
-    "heat": 18.31,
+    "heat": 18.32,
     "count": 20,
     "url": "https://news.ycombinator.com/item?id=50452455",
     "title": "My AI agents found an unmapped Maya site?",
@@ -4973,12 +4823,12 @@
    },
    {
     "topic": "graphics",
-    "heat": 2.7,
+    "heat": 2.72,
     "count": 3,
     "url": "https://github.com/wrong-nebula/sculta",
     "title": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling…",
     "source": "GitHub",
-    "blurb": "3 cuộc thảo luận về Đồ hoạ & shader trong 30 ngày; sôi nhất trên GitHub (14123 điểm, 0 bình luận)."
+    "blurb": "3 cuộc thảo luận về Đồ hoạ & shader trong 30 ngày; sôi nhất trên GitHub (14699 điểm, 0 bình luận)."
    },
    {
     "topic": "ai-coding",
@@ -5001,33 +4851,6 @@
   ],
   "design": [
    {
-    "topic": "agents",
-    "heat": 4.11,
-    "count": 6,
-    "url": "https://news.ycombinator.com/item?id=50443812",
-    "title": "Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives",
-    "source": "Hacker News",
-    "blurb": "6 cuộc thảo luận về Agent & công cụ trong 30 ngày; sôi nhất trên Hacker News (449 điểm, 146 bình luận)."
-   },
-   {
-    "topic": "game-marketing",
-    "heat": 2.29,
-    "count": 3,
-    "url": "https://news.ycombinator.com/item?id=50562320",
-    "title": "Launch HN: Onlook (YC W25) – An open-source developer tool for designers",
-    "source": "Hacker News",
-    "blurb": "3 cuộc thảo luận về Marketing game trong 30 ngày; sôi nhất trên Hacker News (125 điểm, 88 bình luận)."
-   },
-   {
-    "topic": "ui-design",
-    "heat": 2.17,
-    "count": 3,
-    "url": "https://news.ycombinator.com/item?id=50532385",
-    "title": "Show HN: Alloy CSS, dialogs, menus and tabs that work with JavaScript off",
-    "source": "Hacker News",
-    "blurb": "3 cuộc thảo luận về UI & giao diện trong 30 ngày; sôi nhất trên Hacker News (211 điểm, 42 bình luận)."
-   },
-   {
     "topic": "ux-design",
     "heat": 1.8,
     "count": 2,
@@ -5037,61 +4860,34 @@
     "blurb": "2 cuộc thảo luận về UX trong 30 ngày; sôi nhất trên Hacker News (367 điểm, 266 bình luận)."
    },
    {
-    "topic": "graphics",
-    "heat": 1.55,
+    "topic": "game-marketing",
+    "heat": 1.69,
     "count": 2,
-    "url": "https://news.ycombinator.com/item?id=50441350",
-    "title": "Show HN: Aircad – Professional drafting and 3D modeling in the browser",
+    "url": "https://news.ycombinator.com/item?id=50562320",
+    "title": "Launch HN: Onlook (YC W25) – An open-source developer tool for designers",
     "source": "Hacker News",
-    "blurb": "2 cuộc thảo luận về Đồ hoạ & shader trong 30 ngày; sôi nhất trên Hacker News (97 điểm, 48 bình luận)."
+    "blurb": "2 cuộc thảo luận về Marketing game trong 30 ngày; sôi nhất trên Hacker News (125 điểm, 88 bình luận)."
    }
   ],
   "finance": [],
   "gamedev": [
    {
-    "topic": "agents",
-    "heat": 4.16,
-    "count": 5,
-    "url": "https://github.com/nexu-io/opengame",
-    "title": "nexu-io/opengame: The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex…",
-    "source": "GitHub",
-    "blurb": "5 cuộc thảo luận về Agent & công cụ trong 30 ngày; sôi nhất trên GitHub (6296 điểm, 0 bình luận)."
-   },
-   {
-    "topic": "godot",
-    "heat": 3.71,
-    "count": 5,
-    "url": "https://news.ycombinator.com/item?id=50729675",
-    "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-    "source": "Hacker News",
-    "blurb": "5 cuộc thảo luận về Godot trong 30 ngày; sôi nhất trên Hacker News (243 điểm, 278 bình luận)."
-   },
-   {
     "topic": "llm",
-    "heat": 2.99,
-    "count": 4,
-    "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-    "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning: Biosignal-guided reinforcement learning for LLM agents: offline organoid neural…",
-    "source": "GitHub",
-    "blurb": "4 cuộc thảo luận về Mô hình ngôn ngữ trong 30 ngày; sôi nhất trên GitHub (785 điểm, 0 bình luận)."
-   },
-   {
-    "topic": "unity",
-    "heat": 2.58,
-    "count": 4,
-    "url": "https://github.com/ravimonteiro/unity-hub-6",
-    "title": "ravimonteiro/unity-hub-6: Unity Hub 6: Unity project and editor management tool for Windows 10/11, with editor version installs, project…",
-    "source": "GitHub",
-    "blurb": "4 cuộc thảo luận về Unity trong 30 ngày; sôi nhất trên GitHub (329 điểm, 0 bình luận)."
+    "heat": 1.56,
+    "count": 2,
+    "url": "https://news.ycombinator.com/item?id=50802246",
+    "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+    "source": "Hacker News",
+    "blurb": "2 cuộc thảo luận về Mô hình ngôn ngữ trong 30 ngày; sôi nhất trên Hacker News (55 điểm, 36 bình luận)."
    },
    {
     "topic": "indie-games",
-    "heat": 2.3,
-    "count": 3,
+    "heat": 1.53,
+    "count": 2,
     "url": "https://news.ycombinator.com/item?id=50432523",
     "title": "Indie Game Development with AI",
     "source": "Hacker News",
-    "blurb": "3 cuộc thảo luận về Game indie trong 30 ngày; sôi nhất trên Hacker News (31 điểm, 43 bình luận)."
+    "blurb": "2 cuộc thảo luận về Game indie trong 30 ngày; sôi nhất trên Hacker News (31 điểm, 43 bình luận)."
    }
   ],
   "marketing": []
@@ -5102,12 +4898,17 @@
   "finance/irs-news: HTTPError: HTTP Error 404: Not Found",
   "finance/investor-gov: HTTPError: HTTP Error 403: Forbidden",
   "gamedev/gdc-vault: ParseError: not well-formed (invalid token): line 7, column 107",
-  "marketing/think-with-google: ParseError: syntax error: line 1, column 0"
+  "marketing/think-with-google: ParseError: syntax error: line 1, column 0",
+  "design/github:topic:design-system: HTTPError: HTTP Error 403: rate limit exceeded",
+  "design/github:topic:ui: HTTPError: HTTP Error 403: rate limit exceeded",
+  "gamedev/github:topic:game-development: HTTPError: HTTP Error 403: rate limit exceeded",
+  "gamedev/github:topic:godot: HTTPError: HTTP Error 403: rate limit exceeded",
+  "gamedev/github:topic:unity: HTTPError: HTTP Error 403: rate limit exceeded"
  ],
  "blocked_injection": 0,
  "dedup": {
-  "n": 172,
-  "new": 139,
+  "n": 169,
+  "new": 136,
   "update": 1,
   "repeat": 32
  }
