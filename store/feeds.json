@@ -1,38 +1,38 @@
 {
 "https://80.lv/feed/": {
-"etag": "W/\"28b3-HCOqq/LutcutVeV4nnZMvzRJvZs\"",
+"etag": "W/\"2957-Cqe+mbWK73/3YGyhT55g5QJU/Xg\"",
 "lm": ""
 },
 "https://ahrefs.com/blog/feed/": {
-"etag": "\"1536c74f8bc013aedbe98eea980414a0\"",
-"lm": "Tue, 15 Dec 2026 15:15:26 GMT"
+"etag": "\"56e10923b4fd040cd04cfd9a40fdc3b2\"",
+"lm": "Wed, 16 Dec 2026 14:55:57 GMT"
 },
 "https://alistapart.com/main/feed/": {
 "etag": "",
-"lm": "Tue, 15 Dec 2026 19:31:09 GMT"
+"lm": "Thu, 17 Dec 2026 06:10:22 GMT"
 },
 "https://awealthofcommonsense.com/feed/": {
-"etag": "\"9b71e35c4618b1337d7737dd9734449d\"",
-"lm": "Mon, 14 Dec 2026 13:00:18 GMT"
+"etag": "\"76e8996b8ab29c5ac9dc904514a6d387\"",
+"lm": "Wed, 16 Dec 2026 20:19:46 GMT"
 },
 "https://backlinko.com/feed": {
-"etag": "W/\"d1f3f-1a27b394bc0\"",
-"lm": "Tue, 15 Dec 2026 19:41:22 GMT"
+"etag": "W/\"d1f3f-1a2829fde32\"",
+"lm": "Thu, 17 Dec 2026 06:10:44 GMT"
 },
 "https://bair.berkeley.edu/blog/feed.xml": {
 "etag": "\"a31ef-6629eef66d240\"",
 "lm": "Mon, 14 Dec 2026 21:43:41 GMT"
 },
 "https://css-tricks.com/feed/": {
-"etag": "\"c7398d52a8fd20d7a6ff6b03008596b0\"",
-"lm": "Tue, 15 Dec 2026 18:07:35 GMT"
+"etag": "\"128e1af4b3077f598e4b8b2167821646\"",
+"lm": "Wed, 16 Dec 2026 17:51:19 GMT"
 },
 "https://deepmind.google/blog/rss.xml": {
-"etag": "\"xG4tqg\"",
+"etag": "\"_NOchA\"",
 "lm": ""
 },
 "https://github.com/anthropics/claude-code/releases.atom": {
-"etag": "W/\"8b8d94db06e09a503e81e45175a31e6b\"",
+"etag": "W/\"209dc0585f5782aa286ee68525808619\"",
 "lm": ""
 },
 "https://godotengine.org/rss.xml": {
@@ -40,24 +40,24 @@
 "lm": "Fri, 11 Dec 2026 20:41:25 GMT"
 },
 "https://huggingface.co/blog/feed.xml": {
-"etag": "W/\"43e73-JWirQd3Isi74wmuOG5V0wnYGnJo\"",
+"etag": "W/\"440cd-CHxesj1SMcbmWBbw6ljt1fL4MRE\"",
 "lm": ""
 },
 "https://lobste.rs/t/ai.rss": {
-"etag": "\"dnlk8lsl2dfm-c0u\"",
-"lm": "Tue, 15 Dec 2026 19:40:49 GMT"
+"etag": "\"dnmsc14u26sr-cyr\"",
+"lm": "Thu, 17 Dec 2026 06:14:07 GMT"
 },
 "https://lobste.rs/t/design.rss": {
-"etag": "W/\"74dd18f42ae295bff21ef2225cba2fec\"",
-"lm": ""
+"etag": "\"dnmsb599y9q9-bve\"",
+"lm": "Thu, 17 Dec 2026 06:12:57 GMT"
 },
 "https://lobste.rs/t/games.rss": {
 "etag": "W/\"47b9d53ee4bb4783be7c569e4c9f6d88\"",
 "lm": ""
 },
 "https://mobilegamer.biz/feed/": {
-"etag": "\"e62f20f1c719fb1f3dd8d27597a705bf\"",
-"lm": "Tue, 15 Dec 2026 16:10:16 GMT"
+"etag": "\"8cd88fcfa4e86de25d91f90c5c6c526d\"",
+"lm": "Thu, 17 Dec 2026 01:22:40 GMT"
 },
 "https://moz.com/feed": {
 "etag": "\"6144504e-1e78\"",
@@ -69,7 +69,7 @@
 },
 "https://simonwillison.net/atom/everything/": {
 "etag": "",
-"lm": "Tue, 15 Dec 2026 15:58:40 GMT"
+"lm": "Wed, 16 Dec 2026 23:54:15 GMT"
 },
 "https://web.dev/feed.xml": {
 "etag": "",
@@ -85,15 +85,15 @@
 },
 "https://www.gamedev.net/rss/": {
 "etag": "",
-"lm": "Tue, 15 Dec 2026 18:54:21 GMT"
+"lm": "Thu, 17 Dec 2026 01:31:52 GMT"
 },
 "https://www.gamedeveloper.com/rss.xml": {
 "etag": "",
-"lm": "Tue, 15 Dec 2026 19:42:17 GMT"
+"lm": "Thu, 17 Dec 2026 06:15:14 GMT"
 },
 "https://www.gamesindustry.biz/feed": {
 "etag": "",
-"lm": "Tue, 15 Dec 2026 17:00:30 GMT"
+"lm": "Wed, 16 Dec 2026 20:48:20 GMT"
 },
 "https://www.mrmoneymustache.com/feed/": {
 "etag": "\"bbf685707e6694e3412fa8436122977f\"",
@@ -101,22 +101,22 @@
 },
 "https://www.nngroup.com/feed/rss/": {
 "etag": "",
-"lm": "Tue, 15 Dec 2026 09:43:32 GMT"
+"lm": "Wed, 16 Dec 2026 07:50:15 GMT"
 },
 "https://www.pocketgamer.biz/rss/": {
 "etag": "",
-"lm": "Tue, 15 Dec 2026 16:51:12 GMT"
+"lm": "Thu, 17 Dec 2026 00:40:07 GMT"
 },
 "https://www.searchenginejournal.com/feed/": {
 "etag": "",
-"lm": "Tue, 15 Dec 2026 19:35:12 GMT"
+"lm": "Thu, 17 Dec 2026 05:15:11 GMT"
 },
 "https://www.smashingmagazine.com/feed/": {
-"etag": "\"2ea210ef1b4ea806b86b2f69e83bd0d7-ssl\"",
+"etag": "\"c3fc872e6617743e9976e5edd97ccb62-ssl\"",
 "lm": ""
 },
 "https://www.whitecoatinvestor.com/feed/": {
-"etag": "\"55d47c1b3551f065708451e06e7a6bd1\"",
-"lm": "Tue, 15 Dec 2026 15:22:44 GMT"
+"etag": "\"53d8c5ed3e6e86a48451f0d59d78ecfa\"",
+"lm": "Thu, 17 Dec 2026 01:53:59 GMT"
 }
 }
