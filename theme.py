@@ -1,6 +1,7 @@
 """Theme BẢNG TIN (art theme C v2 = depts/art/out/press/themes/c_v2_review: bảng ghim, thẻ rách, ảnh halftone, dây đỏ), không 3D. Dữ liệu thật qua Ctx(day, topics, desks).
 CSS web/style.css, JS web/app.js. Không ảnh minh hoạ sinh bằng PIL (art có, site thì không)."""
 import math, html, re, random, hashlib, os, json, glob, datetime as dt
+import fresh
 
 NAME = "Bản Tin"
 e = lambda s: html.escape(str(s or ""), quote=True)
@@ -9,8 +10,10 @@ FONTS = "family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Archivo:wdth,
 # Mỗi skin: (Google Fonts query hoặc "" = font hệ thống, theme-color). Thêm skin = thêm 1 dòng + 1 file CSS.
 SKINS = {"": (FONTS, "#a77c4e"),
          # 11-26 Bi chốt hướng C · Sổ tay; casper/tufte/blog/learn/visual bị loại, đã gỡ (lấy lại từ git nếu cần). "" = CSS gốc web/style.css.
-         "notebook": ("family=Patrick+Hand&family=Lora:ital,wght@0,400;0,600;1,400", "#fbf6e9")}
-SKIN_DEFAULT = "notebook"
+         "notebook": ("family=Patrick+Hand&family=Lora:ital,wght@0,400;0,600;1,400", "#fbf6e9"),
+         # 12-22 Bi cho đổi theme, ưu tiên dễ đọc: "sac" thay Sổ tay.
+         "sac": ("family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400", "#ffffff")}
+SKIN_DEFAULT = "sac"
 def skin_name():
     v = os.environ.get("PRESS_SKIN")
     if v is None:
@@ -28,17 +31,14 @@ class Ctx:
         s.ACT = [d for d in act_desks if d in desks][:3]                 # 3 ban lên 3 tầng giữa
         s.DESK_ORDER = s.ACT + [d for d in desks if d not in s.ACT]      # ban còn lại: có trang riêng, link ở tầng V
         s.ARTS = [dict(a) for a in day["articles"]]
-        gen = dt.datetime.fromisoformat(day["generated"]) if day.get("generated") else dt.datetime.now()
+        gen = s.NOW = fresh.parse(day.get("generated")) or dt.datetime.now(fresh.U)
         d = dt.date.fromisoformat(day["date"])
-        s.DAY = day["date"]; s.GEN = (day.get("generated") or "")[:16]
+        s.DAY = day["date"]; s.GEN = fresh.iso(gen)
         s.ISSUE = "Số " + f"{(d - dt.date(2026, 11, 20)).days + 1:04d}" if d >= dt.date(2026, 11, 20) else "Số 0001"
         s.DATE_LONG = f"{WD[d.weekday()]}, {d.day} tháng {d.month}, {d.year}"; s.DATE_SHORT = d.strftime("%d.%m.%Y")
         for a in s.ARTS:
             a["pts"] = a.get("points") or 0
-            try:
-                p = dt.datetime.fromisoformat(a["published"].replace("Z", "+00:00")).replace(tzinfo=None)
-                a["ago_h"] = max(0, int((gen.replace(tzinfo=None) - p).total_seconds() // 3600))
-            except Exception: a["ago_h"] = None
+            s.age(a)
             sm = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", a.get("summary") or "")
             a["summary"] = re.sub(r"\s+", " ", sm).strip()
         s.ARTS.sort(key=lambda a: (a["pts"], -(a["ago_h"] or 9999)), reverse=True)
@@ -59,17 +59,20 @@ class Ctx:
         hist = [dict(x) for h in history for x in h.get("articles", [])]
         for a in hist:   # bài số báo trước: bổ sung trường mà card()/meta() cần
             a["pts"] = a.get("points") or 0; a.setdefault("desks", []); a.setdefault("topics", [])
-            try: a["ago_h"] = max(0, int((gen.replace(tzinfo=None) - dt.datetime.fromisoformat(a["published"].replace("Z", "+00:00")).replace(tzinfo=None)).total_seconds() // 3600))
-            except Exception: a["ago_h"] = None
+            s.age(a)
             a["summary"] = re.sub(r"\s+", " ", re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", a.get("summary") or "")).strip()
         s.TPAGES = topic_pages(s.ARTS, hist, topics)
         s.TBD = {k: sorted([t for t, v in topics.items() if k in v.get("desks", [])], key=lambda t: -cnt.get(t, 0))[:12] for k in desks}
     def tl(s, t): return s.TOP.get(t, {}).get("label", t)
     def topic(s, a): return a["topics"][0] if a["topics"] else "khac"
-    def ago(s, a):
-        h = a["ago_h"]
-        return "" if h is None else "vừa xong" if h < 1 else f"{h} giờ trước" if h < 48 else f"{h // 24} ngày trước"
-    def meta(s, a): return " · ".join(b for b in [a["source"], s.ago(a)] + ([f"{a['pts']} điểm"] if a["pts"] else []) if b)
+    def age(s, a):
+        """Chuẩn hoá giờ đăng/giờ thấy; ago_h chỉ để chọn bài lúc dựng, KHÔNG in ra (trang cũ đi thì chữ "giờ trước" sai)."""
+        a["published"] = fresh.norm(a.get("published")); a["first_seen"] = fresh.norm(a.get("first_seen")) or s.GEN; a["since"] = fresh.norm(a.get("since")) or a["first_seen"]
+        p = fresh.parse(a["published"]); a["ago_h"] = max(0, int((s.NOW - p).total_seconds() // 3600)) if p else None
+    def when(s, a):
+        """Giờ đăng dạng <time>: HTML ghi ngày tuyệt đối, app.js đổi thành "3 giờ trước" theo giờ máy người đọc."""
+        d = fresh.day_vn(a.get("published"))
+        return f'<time datetime="{a["published"]}">{d.day}/{d.month}</time>' if d else '<span class="nd">không rõ ngày</span>'
     def why(s, a):
         t = s.tl(s.topic(a))
         return f"Vì sao bạn thấy bài này: nổi nhất chủ đề “{t}” hôm nay" if a["pts"] else f"Vì sao bạn thấy bài này: nguồn mặc định của ban, chủ đề “{t}”"
@@ -107,7 +110,6 @@ def summ(a, n=260):
 
 
 B = L = None
-FIRSTRUN = '<aside class="frun" data-firstrun role="note" hidden><span>Chọn chủ đề để có bảng tin riêng.</span> <a class="btn pri" href="picker.html">Chọn chủ đề</a> <button class="btn" type="button" data-fr-x aria-label="Đóng gợi ý">Đóng</button></aside>'
 FORYOU = '<section class="fy-sec" data-foryou hidden aria-labelledby="fy"><h2 id="fy" class="sec-h">Dành cho <span data-fy-who>tôi</span> <small data-fy-role></small></h2><p class="sec-s">Chọn theo chủ đề và gu của bạn — chỉ có trên máy này. <a href="picker.html">Đổi chủ đề</a></p><div class="fy-empty" data-fy-empty hidden><p>Chưa có gì ở đây vì bạn chưa chọn chủ đề. Chọn vài chủ đề quan tâm, bảng tin riêng sẽ hiện ở đây.</p><a class="btn pri" href="picker.html">Chọn chủ đề</a></div><div class="grid fyg" data-fy-list></div><template data-fy-sk><div class="card sk-card" aria-hidden="true"><div class="thumb"></div><div class="cb"><span class="sk-bar"></span><span class="sk-bar"></span><span class="sk-bar sk-s"></span></div></div><div class="card sk-card" aria-hidden="true"><div class="thumb"></div><div class="cb"><span class="sk-bar"></span><span class="sk-bar"></span><span class="sk-bar sk-s"></span></div></div><div class="card sk-card" aria-hidden="true"><div class="thumb"></div><div class="cb"><span class="sk-bar"></span><span class="sk-bar"></span><span class="sk-bar sk-s"></span></div></div></template></section>'
 SHAREFEED = '<section class="strip" id="chia-se" data-sharefeed hidden aria-labelledby="sf"><h2 id="sf" class="typed">MỌI NGƯỜI THẤY HAY</h2><ul class="fy" data-sf-list></ul><p class="m" data-sf-msg role="status"></p></section>'
 def hot_section():
@@ -141,10 +143,10 @@ def halftone(a):
     return f'<svg class="photo-svg" viewBox="0 0 {W * 20} {H * 20}" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="{W * 20}" height="{H * 20}" class="ph-bg"/><g class="ph-dots">{paths}</g></svg>'
 
 PAGE_JS = {   # mỗi trang chỉ nạp script nó dùng (đều defer, không chặn); share-core.js chỉ chạy ở Worker/test nên không nạp ở trình duyệt
-    "home": ("boot", "rank", "dedup", "memory", "journal", "profiles", "app", "issues", "fx", "community"),
-    "desk": ("boot", "rank", "dedup", "memory", "journal", "profiles", "app", "fx", "community"),
-    "article": ("boot", "rank", "dedup", "memory", "journal", "profiles", "app", "fx", "community"),
-    "topic": ("boot", "rank", "dedup", "memory", "journal", "profiles", "app", "fx", "community"),
+    "home": ("boot", "rank", "dedup", "memory", "journal", "profiles", "app", "issues", "community"),
+    "desk": ("boot", "rank", "dedup", "memory", "journal", "profiles", "app", "community"),
+    "article": ("boot", "rank", "dedup", "memory", "journal", "profiles", "app", "community"),
+    "topic": ("boot", "rank", "dedup", "memory", "journal", "profiles", "app", "community"),
     "picker": ("boot", "rank", "dedup", "memory", "journal", "profiles", "app"),
     "me": ("boot", "rank", "dedup", "memory", "journal", "profiles", "run-core", "app", "diary", "settings", "mempage"),
 }
@@ -174,15 +176,15 @@ def SHARELINK():
     return '<a href="index.html#chia-se">Chia sẻ</a>' if B is not None and B.SHARE else ""
 
 def mast(cur):
-    nav = f'<a href="index.html"{" aria-current=page" if cur == "home" else ""}>Hôm nay</a>' + "".join(
+    nav = f'<a href="index.html"{" aria-current=page" if cur == "home" else ""}>Tất cả</a>' + "".join(
         f'<a href="{B.dpage(d)}"{" aria-current=page" if cur == d else ""}>{e(B.DN[d])}</a>' for d in B.DESK_ORDER)
     lk = lambda h, n, who="": f'<a href="{h}"{" aria-current=page" if cur == h[:-5] or (cur == "home" and h == "index.html") else ""}>{n}</a>'
-    return f"""<header class="mast"><p class="title"><a href="index.html">Bản Tin</a><small>{e(B.DATE_LONG)}</small></p>
+    return f"""<header class="mast"><p class="title"><a href="index.html">Bản Tin</a></p>
 <div class="navrow"><nav class="desks tags" aria-label="Các ban">{nav}</nav>
-<button class="btn srch" type="button" data-search aria-label="Tìm kiếm (Ctrl/Cmd K)" title="Ctrl/Cmd K hoặc /"><span aria-hidden="true">⌕</span> <span class="mt">Tìm</span></button>
+<button class="btn srch" type="button" data-search aria-label="Tìm kiếm (Ctrl/Cmd K)" title="Ctrl/Cmd K hoặc /"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="mt">Tìm</span></button>
 <details class="menu"><summary aria-label="Menu"><span class="who"><i aria-hidden="true">T</i></span><span class="mt">Menu</span></summary><div class="mp">
-{lk("index.html", "Báo hôm nay")}{lk("topics.html", "Chủ đề")}{lk("repos.html", "Repo hay")}{lk("me.html", "Của tôi")}{SHARELINK()}
-<div class="schemes" role="group" aria-label="Màu nền"><button class="scheme" type="button" data-mode="light" aria-pressed="false" aria-label="Nền sáng" title="Sáng"><span aria-hidden="true">☀</span></button><button class="scheme" type="button" data-mode="dark" aria-pressed="false" aria-label="Nền tối" title="Tối"><span aria-hidden="true">☾</span></button><button class="scheme" type="button" data-mode="auto" aria-pressed="true" aria-label="Nền theo máy" title="Theo máy"><span aria-hidden="true">◐</span></button><span class="lg" role="group" aria-label="Ngôn ngữ"><button class="scheme" type="button" data-lang="vi" aria-pressed="true" aria-label="Tiếng Việt">VI</button><button class="scheme" type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button></span></div></div></details></div></header>"""
+{lk("me.html", "Của tôi")}{lk("picker.html", "Chọn chủ đề")}{lk("topics.html", "Chủ đề")}{lk("repos.html", "Repo hay")}{SHARELINK()}
+{issue_bar() if cur == "home" else ""}<div class="schemes" role="group" aria-label="Màu nền"><button class="scheme" type="button" data-mode="light" aria-pressed="false" aria-label="Nền sáng" title="Sáng"><span aria-hidden="true">☀</span></button><button class="scheme" type="button" data-mode="dark" aria-pressed="false" aria-label="Nền tối" title="Tối"><span aria-hidden="true">☾</span></button><button class="scheme" type="button" data-mode="auto" aria-pressed="true" aria-label="Nền theo máy" title="Theo máy"><span aria-hidden="true">◐</span></button><span class="lg" role="group" aria-label="Ngôn ngữ"><button class="scheme" type="button" data-lang="vi" aria-pressed="true" aria-label="Tiếng Việt">VI</button><button class="scheme" type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button></span></div></div></details></div></header>"""
 
 def foot():
     return f"""<footer class="foot"><p>Tóm tắt trích từ nguồn; mỗi bài ghi nguồn và link gốc. Sở thích lưu trên máy bạn, không tài khoản. <a href="#" data-wipe>Xoá sở thích</a></p></footer>"""
@@ -265,11 +267,11 @@ def ex_of(a):
     return f'<p class="ex">{e(t)}</p>'
 
 def card(a, i=0, photo=None, cls="", lead=False):
-    st = a.get("status", "new"); lab = f'<span class="lab lab-up" title="{e(a.get("update_note") or "Có cập nhật")}">Cập nhật</span>' if st == "update" else ""
-    top = lead_quote(a) if lead and not real_img(a) else thumb(a, lead, i)
-    return f"""<article class="card {cls}"{desk_attr(a, f"--i:{i}")} data-id="{e(a['id'])}" data-sid="{e(a.get('sid', ''))}" data-rev="{a.get('rev', 0)}" data-st="{st}" data-topic="{e(B.topic(a))}">
-{top}<div class="cb">{lab}<h3><a href="{e(a['url'])}" rel="noopener">{e(a['title'])}</a></h3>{ex_of(a)}
-<p class="meta">{e(B.meta(a))} · <span class="rt" data-min="{read_min(a)}">≈ {read_min(a)} phút</span>{(" · " + B.tlink(B.topic(a))) if B.topic(a) in getattr(B, "TPAGES", {}) else ""}</p></div></article>"""
+    """Một hàng tin. Nhãn Mới/Cập nhật/Đã đọc tuỳ NGƯỜI ĐỌC nên app.js gắn từ các data-*, không in sẵn ở đây."""
+    st = a.get("status", "new"); t = B.topic(a); note = f'<p class="upn">{e(a["update_note"])}</p>' if st == "update" and a.get("update_note") else ""
+    return f"""<article class="card {cls}"{desk_attr(a, f"--i:{i}")} data-id="{e(a['id'])}" data-sid="{e(a.get('sid', ''))}" data-rev="{a.get('rev', 0)}" data-st="{st}" data-topic="{e(t)}" data-since="{e(a.get('since', ''))}" data-pts="{a.get('pts', 0)}" data-src="{e(a['source'])}">
+{thumb(a, lead, i)}<div class="cb"><h3><a href="{e(a['url'])}" rel="noopener">{e(a['title'])}</a></h3>{note}{ex_of(a)}
+<p class="meta"><span class="sr-n">{e(a['source'])}</span> · {B.when(a)}{(" " + B.tlink(t)) if t in getattr(B, "TPAGES", {}) else ""}</p></div></article>"""
 
 def hub(t, n, k):
     return f"""<header class="card hub zhead" data-hub="1" data-topic="{e(t)}" style="--r:{(-.4, .3, -.2)[k % 3]}deg">{PIN}
@@ -277,11 +279,11 @@ def hub(t, n, k):
 
 FIRST_CARDS = 12   # thẻ dựng ngay; phần còn lại nằm trong <template> (không vào DOM sống) và thêm bằng nút "Xem thêm"/IntersectionObserver
 
-def board(arts, lead=None, max_hub=3, per=7, rest_n=9, limit=24, mid="", mid_at=6):
+def board(arts, lead=None, max_hub=3, per=7, rest_n=9, limit=24, mid="", mid_at=6, hl=0):
     """v4 tối giản: một lưới thẻ (ảnh + tiêu đề + 1 dòng nguồn), không cụm/hub/chip."""
     rest = [a for a in arts if lead is None or a["id"] != lead["id"]][:limit - (1 if lead else 0)]
     top = card(lead, 0, cls="lead", lead=True) if lead else ""
-    cards = [card(a, k + 1) for k, a in enumerate(rest)]; n0 = FIRST_CARDS - (1 if lead else 0)
+    cards = [card(a, k + 1, cls="hl" if k < hl else "", lead=not lead and k == 0) for k, a in enumerate(rest)]; n0 = FIRST_CARDS - (1 if lead else 0)
     more = f'<template data-more>{"".join(cards[n0:])}</template><p class="more" data-more-box><button class="btn" type="button" data-more-btn>Xem thêm {len(cards) - n0} bài</button></p>' if len(cards) > n0 else ""
     return '<div class="grid">' + top + "".join(cards[:mid_at]) + mid + "".join(cards[mid_at:n0]) + "</div>" + more
 
@@ -308,9 +310,9 @@ def repo_solves(r, n=170):
 def repo_note(r):
     # nguồn Show HN: trường 'stars' là điểm HN, không phải sao GitHub → ghi đúng tên
     st = r.get("stars") or 0; bits = [(f"▲ {st:,} điểm HN" if r.get("via") == "hn" else f"★ {st:,} sao") if st else "chưa rõ số sao"]
-    if r.get("gain"): bits.append(f"+{r['gain']:,} {'hôm nay' if r.get('period') == 'daily' else 'tuần này'}")
+    gain = f"<p class=\"rgain\"><b>+{r['gain']:,}</b> sao {'hôm nay' if r.get('period') == 'daily' else 'tuần này'}</p>" if r.get("gain") else ""
     if r.get("lang"): bits.append(r["lang"])
-    return (f'<article class="rnote"><h3><a href="{e(r["url"])}" rel="noopener" target="_blank"><span>{e(r["name"])}</span></a></h3>'
+    return (f'<article class="rnote">{gain}<h3><a href="{e(r["url"])}" rel="noopener" target="_blank"><span>{e(r["name"])}</span></a></h3>'
             f'<p class="rsolve">{e(repo_solves(r) or "Chưa có mô tả — mở repo để xem.")}</p><p class="rmeta">{e(" · ".join(bits))}</p></article>')
 
 def repo_section(d=None):
@@ -325,33 +327,42 @@ def repo_section(d=None):
             f'<p>GitHub đáng xem{" · lấy ngày " + day if day else ""}</p></div><div class="rgrid">{"".join(repo_note(r) for r in pick)}</div>'
             f'<p class="rall"><a class="btn" href="repos.html">Xem tất cả {len(rs)} repo →</a></p></section>')
 
+HOME_N, HOME_DESK = 24, 3
 def home_arts():
-    """Danh sách bài của số báo (đầu = bài lead), đúng thứ tự lưới trang chủ."""
-    pool = [B.L] + B.BR + [a for d in B.DESK_ORDER for a in B.DESK[d]] + B.ARTS[:60]
-    seen, arts = set(), []
-    for a in pool:
-        if a["id"] not in seen: seen.add(a["id"]); arts.append(a)
-    return arts
+    """24 bài của số báo: mỗi ban ≥3 bài điểm cao nhất (nếu có), còn lại theo điểm; xếp theo điểm, không quá 2 bài liền cùng nguồn."""
+    rank = sorted(B.ARTS, key=lambda a: -fresh.score(a, B.NOW)); pick = {}
+    for d in B.DESK_ORDER:
+        for a in [a for a in rank if d in a["desks"]][:HOME_DESK]: pick.setdefault(a["id"], a)
+    for a in rank:
+        if len(pick) >= HOME_N: break
+        pick.setdefault(a["id"], a)
+    arts = fresh.spread(sorted(pick.values(), key=lambda a: -fresh.score(a, B.NOW))[:HOME_N])
+    return fresh.highlights(arts, desk_of, lambda a: bool(a.get("img")))[0]
 
 def issue_no(d): return "Số " + f"{(d - dt.date(2026, 11, 20)).days + 1:04d}" if d >= dt.date(2026, 11, 20) else "Số 0001"
 
 def issue_bar():
     """Bộ chọn số báo: ◀ ngày ▶ + dòng 'ai chạy lúc nào'. Không JS thì chỉ còn dòng thông tin của số báo hôm nay."""
     n_up = sum(a.get("status") == "update" for a in B.ARTS); n_new = sum(a.get("status", "new") == "new" for a in B.ARTS)
-    line = f"{B.ISSUE} · {B.DATE_SHORT} · tự động · {n_new} mới, {n_up} cập nhật"
+    line = f"{B.ISSUE} · {B.DATE_SHORT} · {n_new} tin mới, {n_up} cập nhật"
     return (f'<div class="isu" data-issues data-today="{e(B.DAY)}"><div class="isu-c" hidden><button class="btn" type="button" data-isu-prev aria-label="Số báo cũ hơn">◀</button>'
             f'<select data-isu-sel aria-label="Chọn ngày hoặc lần chạy"><option>Hôm nay</option></select>'
             f'<button class="btn" type="button" data-isu-next aria-label="Số báo mới hơn">▶</button></div><button class="btn" type="button" data-b60>Tóm 60 giây</button><p class="isu-l" data-isu-line role="status" aria-live="polite">{e(line)}</p></div>')
 
+def rest_line(shown):
+    """Dòng cuối danh sách: còn bao nhiêu tin ngoài trang chủ và xem ở ban nào."""
+    n = len(B.ARTS) - shown
+    return f'<p class="rest" data-rest>Số này còn {n} tin khác: ' + ", ".join(f'<a href="{B.dpage(d)}">{e(B.DN[d])}</a>' for d in B.DESK_ORDER if B.COUNT.get(d)) + "</p>" if n > 0 else ""
+
 def home():
-    arts = home_arts()
-    return f"""<main id="main"><h1 class="vh">Bảng tin hôm nay</h1>{issue_bar()}{FIRSTRUN}<p class="ddnote" data-dd-note role="status" aria-live="polite" hidden></p>{FORYOU}{SHAREFEED}<section class="gen-sec" data-general aria-labelledby="gn"><h2 id="gn" class="sec-h gen-h">TIN CHUNG HÔM NAY <small>— tòa soạn chọn, ai vào cũng thấy như nhau</small></h2><p class="readall"><button class="btn" type="button" data-readall>Đã đọc tất cả</button> <span class="ra-undo" data-readall-undo role="status" aria-live="polite" hidden><span data-readall-msg></span> <button class="btn" type="button" data-readall-undo-btn>Hoàn tác</button></span></p><p class="ddnote" data-fy-note role="status" aria-live="polite" hidden></p>{board(arts, lead=B.LEAD, mid=repo_section()).replace('class="grid"', 'class="grid" data-gen', 1)}</section></main>"""
+    arts = home_arts(); d = dt.date.fromisoformat(B.DAY)
+    return f"""<main id="main"><h1 class="vh">Bảng tin hôm nay</h1><div class="home"><section class="gen-sec" data-general data-ed="{B.GEN}" data-day="{B.DAY}" aria-labelledby="gn"><h2 id="gn" class="sec-h gen-h">Tin mới nhất</h2><p class="readall"><span class="stl" data-stl role="status" aria-live="polite">Số ngày {d.day}/{d.month}, {len(arts)} tin</span> <button class="btn" type="button" data-readall>Đánh dấu đã đọc</button> <span class="ra-undo" data-readall-undo role="status" aria-live="polite" hidden><span data-readall-msg></span> <button class="btn" type="button" data-readall-undo-btn>Hoàn tác</button></span></p><p class="stale" data-stale role="status" hidden></p>{board(arts, hl=5).replace('class="grid"', 'class="grid" data-gen', 1)}{rest_line(len(arts))}</section>{FORYOU}{SHAREFEED}{repo_section()}</div></main>"""
 
 def issue_json(by="tự động"):
     """Số báo của một ngày (cron) dạng gọn cho trình duyệt: ≤24 bài; trả (mục trong issues.json, nội dung)."""
-    arts = home_arts(); top = [B.LEAD] + [a for a in arts if a["id"] != B.LEAD["id"]]; top = top[:24]
+    top = home_arts()
     st = lambda a: a.get("status", "new")
-    row = lambda a: dict(id=a["id"], t=a["title"], u=a["url"], s=a["source"], m=B.meta(a), i=a.get("img") or "", x=(a.get("summary") or "")[:160], h=int(hashlib.md5(B.topic(a).encode()).hexdigest()[:4], 16) % 360, st=st(a))
+    row = lambda a: dict(id=a["id"], t=a["title"], u=a["url"], s=a["source"], p=a["published"], sid=a.get("sid", ""), r=a.get("rev", 0), i=a.get("img") or "", x=(a.get("summary") or "")[:160], h=int(hashlib.md5(B.topic(a).encode()).hexdigest()[:4], 16) % 360, st=st(a))
     head = dict(date=B.DAY, ts=B.GEN, by=by, src="cron", no=B.ISSUE, n=len(top), new=sum(st(a) == "new" for a in B.ARTS), up=sum(st(a) == "update" for a in B.ARTS), srcs=len({a["source"] for a in B.ARTS}), file=f"issues/{B.DAY}.json")
     return head, [row(a) for a in top]
 
@@ -367,20 +378,20 @@ def article():
     n = sum(B.topic(a) == B.topic(F) for a in B.ARTS)
     cards = "".join(card(a, i + 1) for i, a in enumerate(rel))
     return f"""<main id="main" class="art"><div class="art-wrap">
-<article class="card feature"{desk_attr(F)} data-id="{e(F['id'])}" data-topic="{e(B.topic(F))}">
+<article class="card feature"{desk_attr(F)} data-id="{e(F['id'])}" data-sid="{e(F.get('sid', ''))}" data-rev="{F.get('rev', 0)}" data-topic="{e(B.topic(F))}" data-src="{e(F['source'])}">
 <h1>{e(F['title'])}</h1>
-<p class="byline">Nguồn: {e(F['source'])} · {e(B.ago(F))} · tóm tắt trích từ bài gốc</p>
+<p class="byline">Nguồn: {e(F['source'])} · {B.when(F)} · tóm tắt trích từ bài gốc</p>
 {thumb(F, True)}
 <p class="dropcap">{e(summ(F, 2000))}</p>
 {recap(F)}
 <p class="more"><a class="btn pri" href="{e(F['url'])}" rel="noopener">Đọc bài gốc tại {e(F['source'])} →</a></p>
-<p class="acts"><button class="btn" type="button" data-save data-id="{e(F['id'])}" aria-pressed="false">Lưu bài</button><button class="btn" type="button" data-share data-id="{e(F['id'])}" hidden>Giới thiệu cho mọi người</button></p>
+<p class="acts"><button class="btn" type="button" data-save data-id="{e(F['id'])}" aria-pressed="false">Đọc sau</button><button class="btn" type="button" data-share data-id="{e(F['id'])}" hidden>Giới thiệu cho mọi người</button></p>
 <p class="m" data-share-msg role="status"></p></article>
 <h2 class="more-h">Đọc tiếp</h2><div class="grid">{cards}</div></main>"""
 
 def desk(d):
-    arts = [a for a in B.ARTS if d in a["desks"]][:16]
-    return f"""<main id="main"><header class="desk-h"><h1>{e(B.DN[d])}</h1><p>{e(B.TAG[d])}</p></header>{board(arts, None)}</main>"""
+    arts = fresh.spread(sorted([a for a in B.ARTS if d in a["desks"]], key=lambda a: -fresh.score(a, B.NOW)))[:16]
+    return f"""<main id="main"><header class="desk-h" data-desk="{d}"><h1>{e(B.DN[d])}</h1><p>{e(B.TAG[d])}</p></header>{board(arts, None)}</main>"""
 
 def topic(t):
     arts = B.TPAGES[t]; n = len(arts)
@@ -429,7 +440,7 @@ DIARY = '<section class="mk" aria-labelledby="dyd"><h2 id="dyd">Theo ngày</h2><
 MEMORY = '<p class="m" role="status" aria-live="polite"><span data-mm-seen>chưa thấy bài nào</span></p>\n<section class="mk" aria-labelledby="mmt"><h2 id="mmt">Gu của tôi</h2><div data-mm-taste><p class="m">Chưa đủ dữ liệu — đọc, lưu, đánh giá vài bài rồi quay lại.</p></div></section>\n<section class="mk" aria-labelledby="mml"><h2 id="mml">Lâu dài</h2><p class="m">Gu bền: chủ đề, nguồn, thói quen bạn giữ nhiều tuần.</p><ul class="fy mem" data-mm-long></ul></section>\n<section class="mk" aria-labelledby="mmm"><h2 id="mmm">30 ngày qua</h2><ul class="fy mem" data-mm-mid></ul></section>\n<section class="mk" aria-labelledby="mms"><h2 id="mms">Hôm nay</h2><ul class="fy mem" data-mm-short></ul></section>\n<section class="mk" aria-labelledby="mma"><h2 id="mma">Thêm tay</h2><div class="frow"><select data-mm-topic aria-label="Chủ đề"></select><button class="btn" type="button" data-mm-add>Ghim chủ đề này</button></div></section>\n<section class="mk" aria-labelledby="mmx"><h2 id="mmx">Sao lưu &amp; xoá</h2><div class="frow"><button class="btn" type="button" data-mm-out>Tải bộ nhớ (JSON)</button><label class="btn" for="mmi">Nhập tệp</label><input id="mmi" type="file" accept="application/json" data-mm-in hidden><button class="btn" type="button" data-mm-seenclr>Quên các bài đã thấy</button><button class="btn" type="button" data-mm-clear>Xoá toàn bộ bộ nhớ</button></div>\n<p class="m" data-mm-msg role="status" aria-live="polite"></p></section>'
 
 LIBRARY = '''<section class="mk" aria-labelledby="lbh"><h2 id="lbh">Đọc sau</h2><label for="lbq">Lọc danh sách</label><input id="lbq" type="search" data-lib-q autocomplete="off" placeholder="Gõ để lọc theo tiêu đề / nguồn">
-<p class="m" data-lib-empty>Chưa có bài nào được lưu. Làm tiếp: mở <a href="index.html">trang chủ</a>, chọn một bài rồi bấm <kbd>s</kbd> (hoặc “Lưu bài” ở trang bài) — bài sẽ nằm ở đây, chỉ trên máy này. Chưa có gì ở đây thì danh sách vẫn trống, không mất dữ liệu.</p><ul class="fy" data-lib-list></ul></section>
+<p class="m" data-lib-empty>Chưa có bài nào được lưu. Làm tiếp: mở <a href="index.html">trang chủ</a>, chọn một bài rồi bấm <kbd>s</kbd> (hoặc nút “Đọc sau” ở mỗi bài) — bài sẽ nằm ở đây, chỉ trên máy này. Chưa có gì ở đây thì danh sách vẫn trống, không mất dữ liệu.</p><ul class="fy" data-lib-list></ul></section>
 <section class="mk" aria-labelledby="flh"><h2 id="flh">Đang theo dõi</h2><ul class="fy" data-follow-list><li class="m">Chưa theo dõi câu chuyện nào.</li></ul></section>'''
 PERSONA = '''<section class="mk" data-persona aria-labelledby="pzh"><h2 id="pzh">Hợp với thói quen của bạn</h2>
 <p class="m" data-pz-slot role="status">…</p><p class="m" data-pz-dens role="status">…</p>
@@ -437,7 +448,7 @@ PERSONA = '''<section class="mk" data-persona aria-labelledby="pzh"><h2 id="pzh"
 <h3 class="sgh">Chuyển sang máy khác</h3><p class="m">Xuất toàn bộ hồ sơ (sở thích, bộ nhớ, nhật ký, đã lưu) ra một tệp; nhập tệp đó ở máy mới. Tệp không chứa API key và không rời khỏi máy bạn.</p>
 <div class="frow"><button class="btn" type="button" data-pz-export>Xuất hồ sơ ra tệp</button><label class="btn" for="pzi">Nhập từ tệp</label><input id="pzi" class="vh" type="file" accept="application/json,.json" data-pz-import></div><p class="m" data-pz-file-msg role="status"></p></section>'''
 
-CONTROLS = '''<section class="mk" data-pc aria-labelledby="pch"><h2 id="pch">Hồ sơ đọc của tôi</h2>
+CONTROLS = '''<section class="mk" data-pc aria-labelledby="pch"><h2 id="pch">Chủ đề của tôi</h2>
 <h3 class="sgh">Hiển thị</h3><div class="frow" data-pc-view role="group" aria-label="Cỡ chữ"><button class="chip" type="button" data-fs="sm" aria-pressed="false" aria-label="Chữ nhỏ">A−</button><button class="chip" type="button" data-fs="md" aria-pressed="true" aria-label="Chữ vừa">A</button><button class="chip" type="button" data-fs="lg" aria-pressed="false" aria-label="Chữ lớn">A+</button><label class="pc-row" for="pct-titles"><input id="pct-titles" type="checkbox" data-pc-titles> Chỉ tiêu đề</label></div>
 <div class="frow" role="group" aria-label="Giao diện"><button class="chip scheme-opt scheme" type="button" data-mode="light" aria-pressed="false">Sáng</button><button class="chip scheme-opt scheme" type="button" data-mode="dark" aria-pressed="false">Tối</button><button class="chip scheme-opt scheme" type="button" data-mode="auto" aria-pressed="false">Theo hệ thống</button></div>
 <p class="m">Đây là những gì quyết định bài nào hiện cho bạn. Chỉnh ở đây có hiệu lực ngay ở “Dành cho bạn”; không gì rời khỏi máy.</p>
@@ -447,15 +458,14 @@ CONTROLS = '''<section class="mk" data-pc aria-labelledby="pch"><h2 id="pch">H�
 <div class="frow"><button class="btn" type="button" data-pc-reset>Đặt lại</button><button class="btn" type="button" data-pc-export>Xuất JSON</button><label class="btn" for="pci">Nhập JSON</label><input id="pci" class="vh" type="file" accept="application/json,.json" data-pc-import></div><p class="m" data-pc-msg role="status"></p></section>'''
 
 def me():
-    """'Của tôi' = một trang 3 tab (Lịch sử | Bộ nhớ | Cài đặt). Mỗi tab là khối cũ (nhật ký / bộ nhớ+gu / cài đặt+chạy báo), script cũ chạy theo thuộc tính data-*."""
-    tabs = "".join(f'<button type="button" role="tab" id="tb-{k}" aria-controls="pn-{k}" aria-selected="{"true" if i == 0 else "false"}" tabindex="{0 if i == 0 else -1}" data-tab="{k}">{l}</button>' for i, (k, l) in enumerate((("da-luu", "Đã lưu"), ("lich-su", "Lịch sử"), ("bo-nho", "Bộ nhớ"), ("cai-dat", "Cài đặt"))))
+    """'Của tôi' = một trang 3 tab (Đọc sau | Lịch sử | Cài đặt). Bộ nhớ + gu là mục "Chủ đề của tôi" (#bo-nho) đầu tab Cài đặt, script cũ chạy theo thuộc tính data-*."""
+    tabs = "".join(f'<button type="button" role="tab" id="tb-{k}" aria-controls="pn-{k}" aria-selected="{"true" if i == 0 else "false"}" tabindex="{0 if i == 0 else -1}" data-tab="{k}">{l}</button>' for i, (k, l) in enumerate((("da-luu", "Đọc sau"), ("lich-su", "Lịch sử"), ("cai-dat", "Cài đặt"))))
     return f"""<main id="main"><div class="pick"><div class="paper pk"><header class="ph"><p class="typed">CỦA RIÊNG BẠN</p><h1>Của tôi</h1>
 <p class="sub">Lưu trên thiết bị này, không tài khoản, không gửi đi đâu, không lên GitHub. Người đọc: <b data-dy-who data-mm-who>Tôi</b> · <a href="picker.html">đổi người đọc / chủ đề</a></p></header>
 <div class="tabs" role="tablist" aria-label="Của tôi" data-tabs>{tabs}</div>
 <div role="tabpanel" id="pn-da-luu" aria-labelledby="tb-da-luu" data-panel="da-luu">{LIBRARY}</div>
 <div role="tabpanel" id="pn-lich-su" aria-labelledby="tb-lich-su" data-panel="lich-su" data-diary hidden>{DIARY}</div>
-<div role="tabpanel" id="pn-bo-nho" aria-labelledby="tb-bo-nho" data-panel="bo-nho" data-mem hidden>{MEMORY}{CONTROLS}</div>
-<div role="tabpanel" id="pn-cai-dat" aria-labelledby="tb-cai-dat" data-panel="cai-dat" hidden>{SETTINGS}{PERSONA}</div>
+<div role="tabpanel" id="pn-cai-dat" aria-labelledby="tb-cai-dat" data-panel="cai-dat" hidden>{CONTROLS}{PERSONA}{SETTINGS}<section id="bo-nho" data-mem><h2 class="grp">Bản Tin nhớ gì về bạn</h2>{MEMORY}</section></div>
 <div class="frow end"><a class="btn pri" href="index.html">Về báo hôm nay</a></div></div></div></main>"""
 
 def redirect(to):

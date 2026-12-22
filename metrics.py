@@ -3,6 +3,7 @@
 (store/journals/*.json — gitignore, không bao giờ commit) → sinh knowledge/daily-metrics.md + ĐỀ XUẤT cho Bi duyệt (không tự sửa config).
 Dùng: python3 metrics.py [--out đường/dẫn.md] [--days 7]"""
 import os, sys, json, glob, math, datetime, collections, re
+import fresh
 ROOT = os.path.dirname(os.path.abspath(__file__))
 
 def load_days(root, n):
@@ -52,10 +53,10 @@ def compute(days, jr):
     m['topic_entropy_norm'] = round(entropy(topic_cnt) / math.log2(len(topic_cnt)), 3) if len(topic_cnt) > 1 else 0.0   # 1 = đều, 0 = dồn một chủ đề
     m['top_source_share'] = round(src_cnt.most_common(1)[0][1] / len(arts), 3) if arts else 0
     m['top_source'] = src_cnt.most_common(1)[0][0] if arts else ''
-    gen = datetime.datetime.fromisoformat(today['generated']) if today.get('generated') else datetime.datetime.now()
+    gen = fresh.parse(today.get('generated')) or datetime.datetime.now(datetime.timezone.utc)
     ages = []
     for a in arts:
-        try: ages.append((gen - datetime.datetime.fromisoformat(a['published'].replace('Z', '+00:00')).replace(tzinfo=None)).total_seconds() / 3600)
+        try: ages.append((gen - fresh.parse(a['published'])).total_seconds() / 3600)
         except Exception: pass
     ages.sort(); m['median_age_h'] = round(ages[len(ages) // 2], 1) if ages else None
     m['fresh_24h_share'] = round(sum(x <= 24 for x in ages) / len(ages), 3) if ages else None

@@ -6,7 +6,8 @@ R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'public')
 rd = lambda n: open(f'{R}/{n}', encoding='utf8').read()
 bad, rows = [], []
 MAX_DEPTH = 3
-CONTROLS = {'index.html': 48, 'me.html': 62, 'picker.html': 75, 'article.html': 32}; CONTROLS_DEFAULT = 32   # 11-23 siết lại (chỉ hạ): đo index 38, me 50, picker 74, article 25, ban 19–24 + dư ~25%
+CONTROLS = {'index.html': 48, 'me.html': 64, 'picker.html': 76, 'topics.html': 46,   # 12-22: ba tab + danh mục chủ đề, đo thật
+             'article.html': 32}; CONTROLS_DEFAULT = 32   # 11-23 siết lại (chỉ hạ): đo index 38, me 50, picker 74, article 25, ban 19–24 + dư ~25%
 
 # ---- 1) độ sâu trang: BFS từ index.html; liên kết trong menu tốn thêm 1 click (mở menu)
 pages = {os.path.basename(f): rd(os.path.basename(f)) for f in glob.glob(R + '/*.html')}
@@ -55,6 +56,7 @@ for name, steps in J.items():
 for n, s in sorted(pages.items()):
     if len(s) < 1000: continue
     body = re.sub(r'<(script|style)\b.*?</\1>', '', s, flags=re.S)
+    body = re.sub(r'<article\b.*?</article>|<a class="chip-l".*?</a>', '', body, flags=re.S)   # link tin và link chủ đề là NỘI DUNG, không phải control (12-22: trước đó đếm lẫn nên đỏ theo số bài)
     c = len(re.findall(r'<(?:a|button|input|select|textarea|summary)\b', body)); cap = CONTROLS.get(n, CONTROLS_DEFAULT)
     rows.append((f'control {n} (≤{cap})', c))
     if c > cap: bad.append(f'{n}: {c} control > {cap}')

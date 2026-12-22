@@ -41,7 +41,7 @@ if not re.search(r'setTimeout\(\(\) => \{ const q =', rd('app.js')): bad.append(
 import theme
 class B:
     DN = {'ai': 'AI'}; DESKS = {'ai': {'accent': '#123456'}}
-    topic = staticmethod(lambda a: 'ai'); meta = staticmethod(lambda a: a['source'])
+    topic = staticmethod(lambda a: 'ai'); when = staticmethod(lambda a: '')
 theme.B = B
 arts = [dict(id=f'{i:08x}', sid='', title=f'T{i}', url='https://x.test/%d' % i, source='S', desks=['ai'], img='https://x.test/i%d.jpg' % i, status='new') for i in range(30)]
 h = theme.board(arts, lead=arts[0])

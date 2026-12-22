@@ -16,7 +16,7 @@ import theme
 ck(theme.read_min({'title': 'a', 'summary': ''}) == 1 and theme.read_min({'title': 'x', 'summary': ' '.join(['w'] * 450)}) == 3 and theme.read_min({'words': 1000}) == 5, 'build: read_min theo số từ (200 từ/phút, ≥1, ưu tiên words)')
 R = f'{d}/../public'; idx = open(f'{R}/index.html', encoding='utf8').read()
 cards = re.findall(r'<article class="card[^"]*"[^>]*>.*?</article>', idx, flags=re.S)
-ck(cards and all(re.search(r'<span class="rt" data-min="(\d+)">≈ \1 phút</span>', c) for c in cards), f'index.html: {len(cards)} thẻ đều có "≈ N phút" khớp data-min')
+ck(cards and all(re.search(r'<time datetime="\d{4}-|class="nd"', c) and 'class="rt"' not in c for c in cards), f'index.html: {len(cards)} thẻ đều có ngày đăng (12-22: bỏ "≈ N phút" trên thẻ)')
 gen = re.search(r'<section class="gen-sec" data-general.*?</h2>(.*?)<div class="grid"', idx, flags=re.S)
 ck(bool(gen) and 'data-readall>' in gen.group(1) and 'data-readall-undo' in gen.group(1) and 'Hoàn tác' in gen.group(1), 'index.html: nút "Đã đọc tất cả" + Hoàn tác ở đầu Tin chung')
 ui = open(f'{R}/x/ui.js', encoding='utf8').read()

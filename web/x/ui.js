@@ -30,7 +30,7 @@
     if (!saveLib(l)) { toast(T('Không lưu được (bộ nhớ trình duyệt đầy hoặc bị chặn). Đã giữ nguyên như cũ.', 'Could not save (browser storage full or blocked). Left as it was.')); return !!has; }
     if (!has) D.dispatchEvent(new CustomEvent('press:save', { detail: { id: a.id } }));
     const sync = () => D.querySelectorAll('[data-later-id]').forEach(b => { if (b.dataset.laterId !== a.id) return; const on = !!inLib(a.id); b.textContent = on ? T('Đã lưu ✓', 'Saved ✓') : T('Đọc sau', 'Read later'); b.setAttribute('aria-pressed', String(on)); });
-    toast(has ? T('Đã bỏ khỏi “Đọc sau”.', 'Removed from Read later.') : T('Đã lưu vào “Đọc sau” — xem ở Của tôi → Đã lưu.', 'Saved to Read later — see Me → Saved.'), { undo: () => { saveLib(before); sync(); }, undoLabel: T('Hoàn tác', 'Undo') });
+    toast(has ? T('Đã bỏ khỏi “Đọc sau”.', 'Removed from Read later.') : T('Đã lưu vào “Đọc sau” — xem ở Của tôi.', 'Saved to Read later — see Me.'), { undo: () => { saveLib(before); sync(); syncSave(); }, undoLabel: T('Hoàn tác', 'Undo') });
     return !has;
   }
 
@@ -57,7 +57,7 @@
 
   // ---------- Palette tìm kiếm (Ctrl/Cmd-K, "/") ----------
   const CMDS = () => [
-    [T('Báo hôm nay', 'Today’s issue'), 'index.html'], [T('Của tôi', 'Me'), 'me.html'], [T('Đã lưu / Đọc sau', 'Saved / Read later'), 'me.html#da-luu'],
+    [T('Báo hôm nay', 'Today’s issue'), 'index.html'], [T('Của tôi', 'Me'), 'me.html'], [T('Đọc sau', 'Read later'), 'me.html#da-luu'],
     [T('Chạy báo hôm nay', 'Run today’s report'), 'me.html#cai-dat'], [T('Xuất / nhập hồ sơ', 'Export / import profile'), 'me.html#cai-dat'],
   ];
   function palette(q0) {
@@ -82,7 +82,7 @@
       const chip = (id, name, act, tag) => { const li = el('li', 'pp-i'); li.append(el('span', 'pp-n', name), el('small', '', tag)); add(li, act); };
       let failed = false;
       const run = () => {
-        list.textContent = ''; items = []; sel_i = -1; inp.removeAttribute('aria-activedescendant'); const q = inp.value.trim(), T = S.toks(q);
+        list.textContent = ''; items = []; sel_i = -1; inp.removeAttribute('aria-activedescendant'); const q = inp.value.trim(), tk = S.toks(q);
         const f = { topic: sT.value, desk: sD.value, source: sS.value }; if (sW.value) f.from = new Date(Date.now() - (+sW.value) * 864e5).toISOString().slice(0, 10);
         const filtered = f.topic || f.desk || f.source || f.from;
         if (!q && !filtered) {
@@ -99,11 +99,11 @@
         }
         const t0 = performance.now(), g = S.groups(IX, q, f, META, 12), ms = Math.round(performance.now() - t0), n = g.articles.length + g.topics.length + g.desks.length;
         st.textContent = n ? g.articles.length + T(' bài', ' stories') + (g.fuzzy ? T(' (gần đúng)', ' (approximate)') : '') + ' · ' + ms + ' ms' : T('Không thấy kết quả. Thử bớt từ khoá hoặc bỏ bộ lọc.', 'No results. Try fewer keywords or clear filters.');
-        if (g.topics.length) { head(T('Chủ đề', 'Topics')); g.topics.forEach(o => { const li = el('li', 'pp-i'), nm = el('span', 'pp-n'); mark(nm, o.name, T); li.append(nm, el('small', '', T('lọc theo chủ đề', 'filter by topic'))); add(li, () => setFilter(sT, o.id)); }); }
-        if (g.desks.length) { head(T('Ban', 'Desks')); g.desks.forEach(o => { const li = el('li', 'pp-i'), nm = el('span', 'pp-n'); mark(nm, o.name, T); li.append(nm, el('small', '', T('lọc theo ban', 'filter by desk'))); add(li, () => setFilter(sD, o.id)); }); }
+        if (g.topics.length) { head(T('Chủ đề', 'Topics')); g.topics.forEach(o => { const li = el('li', 'pp-i'), nm = el('span', 'pp-n'); mark(nm, o.name, tk); li.append(nm, el('small', '', T('lọc theo chủ đề', 'filter by topic'))); add(li, () => setFilter(sT, o.id)); }); }
+        if (g.desks.length) { head(T('Ban', 'Desks')); g.desks.forEach(o => { const li = el('li', 'pp-i'), nm = el('span', 'pp-n'); mark(nm, o.name, tk); li.append(nm, el('small', '', T('lọc theo ban', 'filter by desk'))); add(li, () => setFilter(sD, o.id)); }); }
         if (g.articles.length) head(T('Bài', 'Stories'));
         g.articles.forEach(o => { const r = o.r, h = httpOk(r[S.R.u]) ? r[S.R.u] : '#', li = el('li', 'pp-i'), a = el('a', '', '', { href: h, rel: 'noopener', tabindex: '-1' });
-          mark(a, r[S.R.t], T); const sn = el('span', 'pp-sn'); sn.append(o.snip[0]); if (o.snip[1]) sn.append(el('mark', '', o.snip[1])); sn.append(o.snip[2]);
+          mark(a, r[S.R.t], tk); const sn = el('span', 'pp-sn'); sn.append(o.snip[0]); if (o.snip[1]) sn.append(el('mark', '', o.snip[1])); sn.append(o.snip[2]);
           li.append(a, el('small', '', r[S.R.s] + ' · ' + r[S.R.d]), sn); add(li, () => { remember(); if (h !== '#') window.open(h, '_blank', 'noopener'); }); });
         pick(items.length ? 0 : -1);
       };
@@ -121,13 +121,13 @@
 
   // ---------- Reader ----------
   let RCARDS = [], RI = 0;
-  const cardData = c => { const a = $('h3 a', c) || $('a', c), im = $('img', c), id = c.dataset.id, r = rowById(id), m = ($('.meta', c) || {}).textContent || '';
-    return { id, t: a ? a.textContent : '', u: a ? a.href : '', s: m.split(' · ')[0], img: im && httpOk(im.src) ? im.src : '', x: r ? r[S.R.x] : '', sid: r ? (r[9] || r[S.R.id]) : c.dataset.sid || id, d: r ? r[S.R.d] : '', st: c.dataset.st }; };
+  const cardData = c => { const a = $('h3 a', c) || $('a.btn.pri', c) || $('a', c), h1 = $('h1', c), im = $('img', c), id = c.dataset.id, r = rowById(id), m = ($('.meta', c) || {}).textContent || '';
+    return { id, t: h1 ? h1.textContent : a ? a.textContent : '', u: a ? a.href : '', s: c.dataset.src || m.split(' · ')[0], img: im && httpOk(im.src) ? im.src : '', x: r ? r[S.R.x] : '', sid: r ? (r[9] || r[S.R.id]) : c.dataset.sid || id, d: r ? r[S.R.d] : '', st: c.dataset.st }; };
   const cards = () => $$('main .card[data-id]').filter(c => c.querySelector('a[href^="http"]'));
   const cur = () => { const a = D.activeElement && D.activeElement.closest && D.activeElement.closest('.card[data-id]'); return a || $('.card.kb') || null; };
   function markRead(c) {
     const PD = window.PressDedup; if (!PD || !c) return; c.classList.add('read');
-    try { const sd = PD.open(null, pid()), l = $('h3 a', c); sd.mark({ id: c.dataset.id, sid: c.dataset.sid || '', rev: +c.dataset.rev || 0, title: l ? l.textContent : '', url: l ? l.href : '' }, true, Date.now()); } catch (e) {}
+    try { const sd = PD.open(null, pid()), l = $('h3 a', c); sd.mark({ id: c.dataset.id, sid: c.dataset.sid || '', rev: +c.dataset.rev || 0, title: l ? l.textContent : '', url: l ? l.href : '' }, true, Date.now()); D.dispatchEvent(new Event('press:read')); } catch (e) {}
   }
   function reader(c) {
     RCARDS = cards(); RI = Math.max(0, RCARDS.indexOf(c)); const pr = rd('press.reader', { size: 1, wide: false });
@@ -240,13 +240,13 @@
   function readAll() {
     const PD = window.PressDedup, g = $('[data-general]'), bx = $('[data-readall-undo]'); if (!PD || !g || !bx) return;
     const sd = PD.open(null, pid());
-    RA = RT.markAll({ store: localStorage, key: sd.key, cards: () => $$('.card[data-id]', g), clear: clearTimeout,
+    RA = RT.markAll({ store: localStorage, key: sd.key, cards: () => [...$$('.card[data-id]', g), ...(($('template[data-more]') || { content: g }).content.querySelectorAll('.card[data-id]'))].filter((c, i, l) => l.indexOf(c) === i), clear: clearTimeout,
       art: c => ({ id: c.dataset.id, sid: c.dataset.sid || '', rev: +c.dataset.rev || 0, title: ($('h3 a', c) || {}).textContent || '', url: ($('h3 a', c) || {}).href || '' }),
       markRead: arts => { const j = sd.load(); arts.forEach(a => PD.mark(j, a, true)); sd.save(j); },
       timer: (f, ms) => setTimeout(() => { f(); bx.hidden = true; }, ms) });
-    $('[data-readall-msg]', bx).textContent = T('Đã đánh dấu ' + RA.n + ' bài là đã đọc.', 'Marked ' + RA.n + ' stories as read.'); bx.hidden = false;
+    $('[data-readall-msg]', bx).textContent = T('Đã đánh dấu ' + RA.n + ' bài là đã đọc.', 'Marked ' + RA.n + ' stories as read.'); bx.hidden = false; D.dispatchEvent(new Event('press:read'));
   }
-  function undoReadAll() { const bx = $('[data-readall-undo]'); if (RA && RA.undo()) toast(T('Đã hoàn tác.', 'Undone.')); if (bx) bx.hidden = true; }
+  function undoReadAll() { const bx = $('[data-readall-undo]'); if (RA && RA.undo()) D.dispatchEvent(new Event('press:read')), toast(T('Đã hoàn tác.', 'Undone.')); if (bx) bx.hidden = true; }
   const api = {
     key(e) {
       const k = e.key;
@@ -267,11 +267,12 @@
     },
     palette, reader, brief, setLang, applyLang,
   };
-  // Nút 'Lưu bài' (trang bài): cập nhật lạc quan — aria-pressed + nhãn đổi ngay, toast có Hoàn tác 6 giây. Bắt ở pha capture để app.js đọc đúng trạng thái mới.
+  // Nút 'Đọc sau' (thẻ + trang bài): ghi thẳng vào danh sách Đọc sau; nhãn đổi ngay, toast có Hoàn tác.
+  const paint = (b, on) => { const t = on ? T('Đã lưu ✓', 'Saved ✓') : T('Đọc sau', 'Read later'); if (b.getAttribute('aria-pressed') === String(on) && b.textContent === t) return; b.setAttribute('aria-pressed', String(on)); b.textContent = t; };
+  function syncSave() { const ids = new Set(lib().map(x => x.id)); $$('[data-save]').forEach(b => paint(b, ids.has(b.dataset.id))); }
   function saveBtn(e) {
-    const b = e.target.closest && e.target.closest('[data-save]'); if (!b || b.dataset.laterId) return false;
-    const was = b.getAttribute('aria-pressed') === 'true', paint = on => { b.setAttribute('aria-pressed', String(on)); b.textContent = on ? T('Đã lưu ✓', 'Saved ✓') : T('Lưu bài', 'Save'); };
-    paint(!was); toast(was ? T('Đã bỏ lưu bài.', 'Removed from saved.') : T('Đã lưu bài.', 'Saved.'), { undo: () => paint(was), undoLabel: T('Hoàn tác', 'Undo') }); return true;
+    const b = e.target.closest && e.target.closest('[data-save]'); if (!b || b.dataset.laterId) return false; if (e._sv) return true; e._sv = 1;   // bắt ở pha capture + api.click: chỉ xử lý một lần
+    const c = b.closest('[data-id]:not([data-save])') || b.closest('.feature'); if (!c) return false; toggleLater(cardData(c)); syncSave(); return true;
   }
   D.addEventListener('click', e => { saveBtn(e); }, true);
   // Thao tác ở thẻ: nút ⋯ mở Lưu · Bớt tin · Ẩn · Chia sẻ. Lưu/Bớt tin do app.js nghe ([data-save]/[data-less]); Ẩn ghi vào hồ sơ (hidden) + ẩn thẻ, Hoàn tác 6 s.
@@ -282,11 +283,11 @@
       const cb = c.querySelector('.cb'); if (!cb || c.querySelector('.cmore')) return; const id = c.dataset.id, d = D.createElement('details'); d.className = 'cmore';
       const mk = (tag, at, tx) => { const x = D.createElement(tag); Object.keys(at).forEach(k => x.setAttribute(k, at[k])); if (tx) x.textContent = tx; return x; };
       const row = mk('div', { class: 'cm-row', role: 'group' });
-      [['data-save', T('Lưu bài', 'Save'), 'aria-pressed'], ['data-less', T('Bớt tin này', 'Show less')], ['data-hide', T('Ẩn', 'Hide')], ['data-cshare', T('Chia sẻ', 'Share')]].forEach(b => {
+      [['data-save', T('Đọc sau', 'Read later'), 'aria-pressed'], ['data-less', T('Bớt tin này', 'Show less')], ['data-hide', T('Ẩn', 'Hide')], ['data-cshare', T('Chia sẻ', 'Share')]].forEach(b => {
         const at = { class: 'ca', type: 'button', 'data-id': id }; at[b[0]] = ''; if (b[2]) at['aria-pressed'] = 'false'; row.append(mk('button', at, b[1])); });
       d.append(mk('summary', { 'aria-label': T('Thao tác với bài này', 'Actions for this story') }, '⋯'), row);
       cb.append(d);
-    });
+    }); syncSave();
     profMut(p => { const H = new Set(p.hidden || []); if (H.size) D.querySelectorAll('.card[data-id]').forEach(c => { if (H.has(c.dataset.id)) c.hidden = true; }); });
   }
   function cardAct(e) {

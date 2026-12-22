@@ -1,7 +1,5 @@
 # Build Bản Tin mỗi ngày + đẩy lên GitHub Pages (miễn phí cho repo công khai). KHÔNG chứa bí mật.
-# CHUẨN BỊ SẴN — chưa kích hoạt: GitHub chỉ đọc workflow ở <repo-gốc>/.github/workflows/. Khi Bi OK:
-#   1) repo riêng cho site (hoặc git subtree depts/press/site) với file này ở .github/workflows/press.yml
-#   2) Settings → Pages → Source = "GitHub Actions"   3) push.   Chi tiết: knowledge/arch-multiuser.md
+# Chạy thật ở repo công khai seriously-press (đẩy bằng publish_sync.sh). Trang cũ quá 30 giờ → fresh-watch.yml chạy lại + báo đỏ.
 name: press-daily
 on:
   schedule: [{ cron: "30 0 * * *" }]   # 00:30 UTC = 07:30 giờ VN
@@ -27,11 +25,21 @@ jobs:
           echo "PRESS_DAY=$DAY" >> "$GITHUB_ENV"
           python3 press.py fetch --date "$DAY"          # nguồn công khai; Reddit có thể 403 → ghi lỗi, không sập
       - run: python3 press.py build
-      - run: python3 tests/check_site.py && python3 tests/test_share.py && python3 tests/test_run.py && python3 tests/sim_personalize.py && python3 tests/test_engagement.py
+      - run: python3 tests/check_site.py            # trang hỏng thì không lên, kể cả lịch ngày
+      - name: Test code
+        # Test code chặn PUSH; lịch ngày thì chỉ cảnh báo — 12/2026 đã mất 8 số báo vì test phụ thuộc tin trong ngày.
+        continue-on-error: ${{ github.event_name == 'schedule' }}
+        run: |
+          rc=0
+          for t in test_share test_run sim_personalize test_engagement test_freshness test_labels test_home_order; do
+            python3 tests/$t.py || { echo "::error::$t đỏ"; rc=1; }
+          done
+          exit $rc
       - uses: actions/upload-pages-artifact@v3
         with: { path: public }
       - name: Lưu số báo vào store/
         if: github.ref == 'refs/heads/main'
+        continue-on-error: true      # lỗi lưu kho không được giữ trang lại
         run: |
           FILES="store/${PRESS_DAY}.json"
           [ -f store/feeds.json ] && FILES="$FILES store/feeds.json"

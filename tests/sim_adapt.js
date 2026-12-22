@@ -1,6 +1,6 @@
 // M2+M3: vai trò → hồ sơ, bộ đo, mô phỏng 90 ngày hội tụ, báo cáo gu, xuất/nhập đồng bộ. In JSON.
 const R = require('../web/rank.js'), P = require('../web/profiles.js'), fs = require('fs');
-const day = JSON.parse(fs.readFileSync(__dirname + '/../public/today.json', 'utf8'));
+const day = JSON.parse(fs.readFileSync(__dirname + '/fixtures/sim_day.json', 'utf8'));
 const topics = day.topics, arts = day.articles, roles = day.roles, r = {};
 const D = 86400000, t0 = Date.parse('2026-01-01T00:00:00Z');
 function rng(a) { return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }

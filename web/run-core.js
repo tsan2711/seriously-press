@@ -14,6 +14,7 @@
   const bad = s => BAD.some(m => String(s).toLowerCase().includes(m));
   const canon = u => { try { const x = new URL(u); x.hash = ''; ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'ref', 'fbclid'].forEach(p => x.searchParams.delete(p)); return (x.hostname.replace(/^www\./, '') + x.pathname.replace(/\/$/, '') + x.search).toLowerCase(); } catch (e) { return String(u).toLowerCase(); } };
   const hash = s => { let h = 5381; for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) >>> 0; return h.toString(16).padStart(8, '0'); };
+  const iso = s => { const t = Date.parse(s); return t ? new Date(t).toISOString() : ''; };
   const httpUrl = u => /^https?:\/\/[^\s]+$/i.test(u || '');
   const tagText = (blk, name) => { const m = new RegExp('<' + name + '(?:\\s[^>]*)?>([\\s\\S]*?)</' + name + '>', 'i').exec(blk); return m ? m[1] : ''; };
 
@@ -25,7 +26,7 @@
       let link = ''; const lm = /<link\b[^>]*?href=["']([^"']+)["'][^>]*>/i.exec(b); link = lm ? unesc(lm[1]) : clean(tagText(b, 'link'));
       const d = tagText(b, 'description') || tagText(b, 'summary') || tagText(b, 'content') || tagText(b, 'content:encoded');
       let sum = clean(d, 200); if (/^comments?$/i.test(sum)) sum = '';
-      if (title && httpUrl(link.trim())) out.push({ title, url: link.trim(), summary: sum, published: clean(tagText(b, 'pubDate') || tagText(b, 'published') || tagText(b, 'updated')), source: src.name, source_id: src.id });
+      if (title && httpUrl(link.trim())) out.push({ title, url: link.trim(), summary: sum, published: iso(clean(tagText(b, 'pubDate') || tagText(b, 'published') || tagText(b, 'updated'))), source: src.name, source_id: src.id });
     }
     return out;
   }

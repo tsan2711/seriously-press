@@ -9,9 +9,9 @@ src = open(f'{site}/theme.py', encoding='utf-8').read(); css = open(f'{site}/web
 fy = theme.FORYOU
 ck('data-foryou' in fy and 'id="fy"' in fy and 'aria-labelledby="fy"' in fy, "section 'Dành cho tôi': data-foryou, id=fy, aria-labelledby")
 ck('data-general' in src and 'id="gn"' in src and 'aria-labelledby="gn"' in src, "section 'Tin chung': data-general, id=gn, aria-labelledby")
-ck(src.index('{FORYOU}') < src.index('data-general') < src.index('data-gen)') if 'data-gen)' in src else src.index('{FORYOU}') < src.index('data-general') < src.index("'class=\"grid\" data-gen'"), "thứ tự: Dành cho tôi → Tin chung → lưới")
+ck(src.index('data-general') < src.index('data-readall>') < src.index('{FORYOU}') < src.index('{repo_section()}'), 'thứ tự (12-22): Tin mới → Dành cho tôi → Repo hay')
 ck('Dành cho' in fy and 'tôi' in fy, "tiêu đề 'Dành cho tôi'")
-ck(src.count('<section class="gen-sec"') == src.count('</section></main>') == 1, 'section Tin chung đóng đúng trước </main>')
+ck(src.count('<section class="gen-sec"') == 1 and 'data-general' in src, 'đúng một section Tin mới')
 ck(re.search(r'\.fyg \.card\{[^}]*flex-direction:row[^}]*border-left:4px', css) is not None, 'thẻ ngang + viền trái 4px')
 ck(re.search(r'\.fyg \.card \.thumb\{[^}]*width:96px', css) is not None, 'cột ảnh 96px')
 ck('.chip-why' in css and 'vì bạn theo: ' in open(f'{site}/web/app.js', encoding='utf-8').read(), "chip 'vì bạn theo: <chủ đề>'")

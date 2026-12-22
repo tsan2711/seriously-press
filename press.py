@@ -7,7 +7,7 @@
 Nội dung web = không tin: chỉ là dữ liệu; qua security.injection_hits (nếu tìm thấy), không đưa vào phiên agent nào ở đây.
 Tóm tắt M1 = trích tối đa 200 ký tự từ mô tả của nguồn (summary_by="excerpt"); bước viết lại bằng Haiku/Sonnet là mốc sau."""
 import sys, os, re, json, html, time, threading, datetime, hashlib, urllib.request, urllib.error, urllib.parse, concurrent.futures as cf
-import tomllib
+import tomllib, fresh
 import xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -195,7 +195,7 @@ def parse_feed(raw, feed):
                 date = f[k].text.strip(); break
         if desc and clean(desc).lower() in ('comments', 'comment'): desc = ''
         if title and link.startswith('http'):
-            out.append(dict(title=title, url=link.strip(), summary=clean(desc, MAX_SUM), published=date,
+            out.append(dict(title=title, url=link.strip(), summary=clean(desc, MAX_SUM), published=fresh.norm(date),
                             source=feed['name'], source_id=feed['id'], img=feed_img(it, desc, link)))
     return out
 
@@ -207,7 +207,7 @@ def hn(query):
         t = clean(h.get('title'))
         url = h.get('url') or f"https://news.ycombinator.com/item?id={h['objectID']}"
         if t:
-            out.append(dict(title=t, url=url, summary='', published=h.get('created_at', ''),
+            out.append(dict(title=t, url=url, summary='', published=fresh.norm(h.get('created_at', '')),
                             source='Hacker News', source_id='hn', points=h.get('points', 0), comments=h.get('num_comments', 0)))
     return out
 
@@ -409,9 +409,10 @@ def fetch(date):
     import kb as KB   # K2/K3: gắn new/update/repeat theo các ngày TRƯỚC + ghi KB (idempotent theo ngày)
     kbs = KB.load(); KB.seed_from_store(kbs, date); dstat = KB.ingest(kbs, arts, date)
     if os.path.isdir(os.path.dirname(KB.KBDIR)): KB.save(kbs)
+    gen = fresh.now_iso(); fresh.stamp(arts, load_days(store_files()[-SEEN_DAYS:]), gen)
     PHASES['ảnh'] = time.monotonic() - t_img
     os.makedirs(f'{ROOT}/store', exist_ok=True)
-    payload = redact_pii(dict(date=date, generated=datetime.datetime.now().isoformat(timespec='seconds'), articles=arts, trending=trend, errors=errs, blocked_injection=blocked, dedup=dstat))
+    payload = redact_pii(dict(date=date, generated=gen, articles=arts, trending=trend, errors=errs, blocked_injection=blocked, dedup=dstat))
     json.dump(payload, open(f'{ROOT}/store/{date}.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     print(f'fetch {date}: {len(arts)} bài ({dstat["new"]} mới, {dstat["update"]} cập nhật, {dstat["repeat"]} lặp), {len(errs)} nguồn lỗi, {blocked} bị chặn injection')
     for e in errs: print('  !', e)
@@ -448,33 +449,38 @@ def credit_caption(pages, arts):
         if i > 0: pages['article.html'] = h[:i + 6] + f'<p class="img-credit" style="font-size:.75rem;opacity:.8;margin:.25rem 0">Ảnh: {html.escape(a["img_credit"])}</p>' + h[i + 6:]
     return pages
 
+SEEN_DAYS = 60   # đọc ngược chừng này số để biết tin thấy lần đầu lúc nào
+def store_files(): return sorted(f for f in os.listdir(f'{ROOT}/store') if re.fullmatch(r'\d{4}-\d\d-\d\d\.json', f)) if os.path.isdir(f'{ROOT}/store') else []
+def load_days(files): return [json.load(open(f'{ROOT}/store/{f}', encoding='utf8')) for f in files]
+
 def build():
     with phase('dựng trang'): _build()
 
 def _build():
     topics, desks = load_cfg()
-    files = sorted(f for f in os.listdir(f'{ROOT}/store') if re.fullmatch(r'\d{4}-\d\d-\d\d\.json', f))
+    files = store_files()
     if not files: sys.exit('store/ rỗng — chạy fetch trước')
-    day = json.load(open(f'{ROOT}/store/{files[-1]}', encoding='utf8'))
+    days = fresh.prepare(load_days(files[-SEEN_DAYS:])); day = days[-1]
     arts = fresh_only(day['articles'])
     day = dict(day, articles=arts)
     os.makedirs(f'{ROOT}/public', exist_ok=True)
     import shutil, theme   # theme Xưởng đồng hồ 2D tĩnh: web/style.css + web/app.js, HTML từ theme.py
-    hist = [json.load(open(f'{ROOT}/store/{f}', encoding='utf8')) for f in files[:-1][-theme.TOPIC_DAYS:]]
-    hist = [dict(h, articles=fresh_only(h['articles'])) for h in hist]
+    hist = [dict(h, articles=fresh_only(h['articles'])) for h in days[:-1][-theme.TOPIC_DAYS:]]
     try:   # lấy repo TRƯỚC khi dựng trang: khối "Repo hay" ở trang chủ đọc store/repos/ (lỗi mạng → bản đã có trên đĩa)
         import hotrepos as repos; repos.build()
     except Exception as ex: print('repos: không lấy được —', ex)
     pages = theme.render_all(theme.Ctx(day, topics, desks, roles=load_roles(), history=hist, share=tomllib.load(open(f'{ROOT}/config/share.toml', 'rb')).get('endpoint', '')))
     pages = credit_caption(pages, day['articles'])
     for name, h in pages.items(): open(f'{ROOT}/public/{name}.tmp', 'w', encoding='utf8').write(h); os.replace(f'{ROOT}/public/{name}.tmp', f'{ROOT}/public/{name}')
-    for f in ('rank.js', 'dedup.js', 'memory.js', 'journal.js', 'profiles.js', 'share-core.js', 'run-core.js', 'app.js', 'diary.js', 'community.js', 'settings.js', 'mempage.js', 'issues.js', 'fx.js', 'style.css'): shutil.copy(f'{ROOT}/web/{f}', f'{ROOT}/public/{f}')
+    for f in ('rank.js', 'dedup.js', 'memory.js', 'journal.js', 'profiles.js', 'share-core.js', 'run-core.js', 'app.js', 'diary.js', 'community.js', 'settings.js', 'mempage.js', 'issues.js'):   # bỏ dòng chỉ có chú thích: người đọc không phải tải
+        open(f'{ROOT}/public/{f}', 'w', encoding='utf-8').write(re.sub(r'(?m)^[ \t]*//.*\n', '', open(f'{ROOT}/web/{f}', encoding='utf-8').read()))
+    shutil.copy(f'{ROOT}/web/style.css', f'{ROOT}/public/style.css')
     sk = theme.skin_name()   # skin: nối web/skins/_flat.css + <skin>.css sau style.css gốc (chỉ lớp trình bày)
     if sk:
         with open(f'{ROOT}/public/style.css', 'a', encoding='utf8') as o:
             for f in ('_flat.css', f'{sk}.css'): o.write('\n' + open(f'{ROOT}/web/skins/{f}', encoding='utf8').read())
     if os.path.isdir(f'{ROOT}/web/tex'): shutil.copytree(f'{ROOT}/web/tex', f'{ROOT}/public/tex', dirs_exist_ok=True)
-    build_issues(files, topics, desks)
+    build_issues(days, topics, desks)
     import extras; n_s = extras.build_search(ROOT, topics, desks)
     for d in desks:   # tên cũ <ban>.html → desk-<ban>.html (liên kết đã chia sẻ không gãy)
         open(f'{ROOT}/public/{d}.html', 'w', encoding='utf8').write(f'<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=desk-{d}.html"><a href="desk-{d}.html">Mở ban</a>')
@@ -492,18 +498,18 @@ def _build():
     print(f'build: {len(pages)} trang, {len(arts)} bài → public/')
 
 ISSUE_DAYS = 14
-def build_issues(files, topics, desks):
+def build_issues(days, topics, desks):
     """Số báo theo ngày cho bộ chọn ở trang chủ: public/issues.json + public/issues/<ngày>.json (14 ngày gần nhất).
     Chỉ có bản CRON (store/). Bản người dùng tự chạy ở trình duyệt nằm trong localStorage, không bao giờ vào đây."""
     import theme
     os.makedirs(f'{ROOT}/public/issues', exist_ok=True); rows, keep = [], set()
-    for f in files[-ISSUE_DAYS:]:
+    for day in days[-ISSUE_DAYS:]:
         try:
-            day = json.load(open(f'{ROOT}/store/{f}', encoding='utf8')); day['articles'] = fresh_only(day['articles'])
+            day = dict(day, articles=fresh_only(day['articles']))
             theme.bind(theme.Ctx(day, topics, desks, roles=load_roles(), share=''))
             head, arts = theme.issue_json()
         except Exception as ex:
-            print(f'  ! số báo {f}: {type(ex).__name__}: {ex}'); continue
+            print(f'  ! số báo {day.get("date")}: {type(ex).__name__}: {ex}'); continue
         json.dump(dict(issue=head, articles=arts), open(f'{ROOT}/public/issues/{head["date"]}.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
         rows.append(head); keep.add(f'{head["date"]}.json')
     for old in os.listdir(f'{ROOT}/public/issues'):

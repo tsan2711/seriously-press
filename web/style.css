@@ -474,7 +474,7 @@ html[data-titles] .card .thumb,html[data-titles] .card .ex,html[data-titles] .ca
   .frun .btn{flex:none;white-space:nowrap;font-size:.75rem;padding:.3rem .55rem}
   .frun [data-fr-x]{font-size:0;min-width:44px}.frun [data-fr-x]::before{content:"✕";font-size:.9rem}
   .gen-h small{display:none}.gen-h{padding-top:.6rem;margin-top:.6rem}
-  .gen-sec{position:relative}.gen-h{margin-bottom:0}.readall{position:absolute;top:.15rem;right:0;margin:0}.readall .btn{min-height:44px;padding:.3rem .6rem;font-size:.75rem}
+  .gen-sec{position:relative}.gen-h{margin-bottom:0}.readall .btn{min-height:44px;padding:.3rem .6rem;font-size:.75rem}
   .frun{margin:.2rem 0}.mast .title{margin:.3rem 0}
 }
 
@@ -504,7 +504,7 @@ html[data-titles] .card .thumb,html[data-titles] .card .ex,html[data-titles] .ca
   .gen-sec{position:relative}
   .gen-h{margin:.7rem 0 .45rem;padding:.6rem 9rem 0 0;min-height:3.4rem;box-sizing:border-box;font-size:.78rem}
   .gen-h small{font:500 .78rem var(--mono);letter-spacing:.02em;color:var(--ink)}
-  .readall{position:absolute;top:.2rem;right:0;margin:0}.readall .btn{min-height:44px;padding:.3rem .8rem}
+  .readall .btn{min-height:44px;padding:.3rem .8rem}
   .grid{margin:0 0 2rem}
   .isu-l{font-size:.82rem;color:var(--ink)}
   .grid .card .cb .meta{font-size:.78rem}
@@ -541,7 +541,7 @@ html[data-titles] .card .thumb,html[data-titles] .card .ex,html[data-titles] .ca
 .resume{clear:both;position:relative}
 .resume{margin-top:3.4rem}@media(min-width:900px){.resume{margin-top:.6rem}}
 
-@media (max-width:699px){.gen-h{min-height:3.6rem!important;margin-bottom:.6rem!important}.readall{top:.2rem!important}}
+
 
 /* khối học cuối bài (theme.py recap) — chỉ skin học hiện */
 .recap{display:none}

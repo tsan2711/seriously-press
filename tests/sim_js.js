@@ -1,9 +1,9 @@
 // Mô phỏng M3/M4 chạy bằng node; in JSON kết quả. Gọi từ sim_personalize.py
 const R = require('../web/rank.js'), fs = require('fs');
-const day = JSON.parse(fs.readFileSync(__dirname + '/../public/today.json', 'utf8'));
-// Dữ liệu mô phỏng: today.json chỉ còn tin mới sau dedup (ít, lệch chủ đề) → bài lấy từ kho thô 3 ngày gần nhất, topics từ today.json
-const sd = fs.readdirSync(__dirname + '/../store').filter(f => /^\d{4}-\d\d-\d\d\.json$/.test(f)).sort().slice(-3), seenId = new Set();
-const topics = day.topics, arts = [].concat(...sd.map(f => JSON.parse(fs.readFileSync(__dirname + '/../store/' + f, 'utf8')).articles)).filter(a => !seenId.has(a.id) && seenId.add(a.id));
+const day = JSON.parse(fs.readFileSync(__dirname + '/fixtures/sim_day.json', 'utf8'));
+// Dữ liệu ĐÓNG BĂNG (tests/fixtures/sim_day.json): tin hôm nay thế nào cũng không làm đỏ test logic
+const seenId = new Set();
+const topics = day.topics, arts = day.raw.filter(a => !seenId.has(a.id) && seenId.add(a.id));
 function mulberry(a) { return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 const res = {};
 // chọn chủ đề A có >=3 bài và nằm ngoài ban mặc định để thấy rõ tác dụng

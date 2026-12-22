@@ -1,14 +1,13 @@
 """Phần build cho U2–U7: search.json (tìm kiếm cục bộ), stories.json (theo dõi/timeline từ KB), PWA (manifest, sw.js, icon), module lazy public/x/.
 Chỉ dữ liệu CÔNG KHAI (tin + KB). Không PII."""
 import glob, hashlib, json, os, re, shutil
+import fresh
 
 SNIP = 150
-_ISO = re.compile(r'\d{4}-\d\d-\d\d')
 
 
 def _day(pub, fallback):
-    m = _ISO.match(pub or '')
-    return m.group(0) if m else fallback
+    return (fresh.norm(pub) or fallback)[:10]   # nguồn RSS ghi ngày kiểu RFC 822 cũng đọc được
 
 
 def _rows(root, topics, desks):
@@ -80,9 +79,7 @@ FEED_N = 20
 
 
 def _iso(pub, fallback):
-    """Chuẩn hoá về RFC 3339 (UTC); thiếu/sai giờ → 00:00:00Z của ngày fallback."""
-    m = re.match(r'(\d{4}-\d\d-\d\d)[T ](\d\d:\d\d:\d\d)', pub or '')
-    return f'{m.group(1)}T{m.group(2)}Z' if m else f'{_day(pub, fallback)}T00:00:00Z'
+    return fresh.norm(pub) or f'{fallback}T00:00:00Z'
 
 
 def feed_items(root, n=FEED_N):

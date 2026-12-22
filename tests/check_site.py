@@ -10,8 +10,8 @@ def cr(a, b): x, y = sorted((lum(a), lum(b)), reverse=True); return (x + .05) / 
 for f in sorted(glob.glob(R + '/*.html')):
     s = open(f, encoding='utf8').read(); n = os.path.basename(f)
     if len(s) < 1000: continue                                   # trang chuyển hướng cũ (gamedev.html …)
-    body = re.sub(r'<a [^>]*>.*?</a>', '', s, flags=re.S)       # tiêu đề bài từ nguồn ngoài không tính
-    if re.search(r'class="strings"|<canvas|three\.js|webgl', body, re.I): bad.append(f'{n}: còn dây/3D')
+    # chỉ xét MARKUP: chữ trong bài (vd tin nói về "three.js") không phải lỗi — từng làm hỏng lịch 13/12
+    if re.search(r'<[a-z]+\b[^>]*\bclass="strings"|<canvas\b|<script\b[^>]*\bsrc="[^"]*(?:three|webgl)', s, re.I): bad.append(f'{n}: còn dây/3D')
     if s.count('<h1') != 1: bad.append(f'{n}: cần đúng 1 <h1>, có {s.count("<h1")}')
     if '<html lang="vi"' not in s: bad.append(f'{n}: thiếu lang=vi')
     if 'name="viewport"' not in s or 'name="description"' not in s or 'og:title' not in s: bad.append(f'{n}: thiếu viewport/description/og')
@@ -42,13 +42,13 @@ else:
     _m = open(R + '/me.html', encoding='utf-8').read()
     for _k in ('data-mem', 'data-diary', 'data-settings', 'aria-live', '<h1', 'role="tablist"', 'role="tabpanel"'):
         if _k not in _m: bad.append('me.html thiếu ' + _k)
-    if _m.count('role="tab"') != 4: bad.append('me.html cần đúng 4 tab (Đã lưu | Lịch sử | Bộ nhớ | Cài đặt)')
+    if _m.count('role="tab"') != 3: bad.append('me.html cần đúng 3 tab (Đọc sau | Lịch sử | Cài đặt)')
 for _o, _t in (('journal', 'lich-su'), ('memory', 'bo-nho'), ('settings', 'cai-dat')):   # URL cũ vẫn sống: chuyển sang tab
     _p = R + '/' + _o + '.html'
     if not os.path.exists(_p) or 'me.html#' + _t not in open(_p, encoding='utf-8').read(): bad.append(_o + '.html không chuyển hướng về me.html#' + _t)
 _h = open(R + '/index.html', encoding='utf-8').read(); _mp = re.search(r'<div class="mp">(.*?)<div class="schemes"', _h, re.S)
-_MENU = {'index.html', 'topics.html', 'repos.html', 'me.html', 'index.html#chia-se'}   # Chủ đề + Repo hay là mục Bi yêu cầu thêm; thêm mục mới = sửa ở đây có chủ ý
-if not _mp or not set(re.findall(r'<a href="([^"]+)"', _mp.group(1))) <= _MENU: bad.append('menu chính có mục ngoài danh sách: Báo hôm nay · Chủ đề · Repo hay · Của tôi · Chia sẻ')
+_MENU = {'index.html', 'topics.html', 'repos.html', 'me.html', 'picker.html', 'index.html#chia-se'}   # Chủ đề + Repo hay là mục Bi yêu cầu thêm; thêm mục mới = sửa ở đây có chủ ý
+if not _mp or not set(re.findall(r'<a href="([^"]+)"', _mp.group(1))) <= _MENU: bad.append('menu chính có mục ngoài danh sách: Báo hôm nay · Chọn chủ đề · Chủ đề · Repo hay · Của tôi · Chia sẻ')
 if 'data-issues' not in _h or not os.path.exists(R + '/issues.json'): bad.append('trang chủ thiếu bộ chọn số báo / issues.json')
 else:
     _i = json.loads(open(R + '/issues.json', encoding='utf-8').read())['issues']

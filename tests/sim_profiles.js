@@ -1,6 +1,6 @@
 // Mô phỏng hồ sơ: 2 hồ sơ không lẫn sở thích, xoá sạch, di trú, đề xuất. In JSON.
 const R = require('../web/rank.js'), C = require('../web/x/profilectl.js'), P = require('../web/profiles.js'), fs = require('fs');
-const day = JSON.parse(fs.readFileSync(__dirname + '/../public/today.json', 'utf8'));
+const day = JSON.parse(fs.readFileSync(__dirname + '/fixtures/sim_day.json', 'utf8'));
 const s = P.memStore(), r = {};
 let db = P.open(s);
 r.default_is_me = db.list().length === 1 && db.list()[0].id === 'me' && db.active() === null;

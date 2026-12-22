@@ -16,13 +16,13 @@
     const go = ev.target.closest('[data-go]'); if (go) { const i = D.getElementById(go.dataset.go); if (i) { i.scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'center' }); i.focus({ preventScroll: true }); } }
   });
 
-  // ---------- tab: #lich-su | #bo-nho | #cai-dat ----------
+  // ---------- tab: #lich-su | #cai-dat ----------
   const tb = D.querySelector('[data-tabs]');
   if (tb) {
     const tabs = [...tb.querySelectorAll('[role=tab]')], pick = (k, focus) => {
-      const t = tabs.find(x => x.dataset.tab === k) || tabs[0];
+      const sec = k === 'bo-nho' && D.getElementById(k), t = tabs.find(x => x.dataset.tab === (sec ? 'cai-dat' : k)) || tabs[0];   // #bo-nho = mục trong Cài đặt
       tabs.forEach(x => { const on = x === t; x.setAttribute('aria-selected', on ? 'true' : 'false'); x.tabIndex = on ? 0 : -1; const p = D.getElementById(x.getAttribute('aria-controls')); if (p) p.hidden = !on; });
-      if (focus) t.focus();
+      if (focus) t.focus(); if (sec) sec.scrollIntoView();
     };
     tb.addEventListener('click', ev => { const t = ev.target.closest('[role=tab]'); if (t) { pick(t.dataset.tab); history.replaceState(null, '', '#' + t.dataset.tab); } });
     tb.addEventListener('keydown', ev => { const i = tabs.indexOf(D.activeElement); if (i < 0 || !['ArrowLeft', 'ArrowRight'].includes(ev.key)) return; ev.preventDefault(); const n = tabs[(i + (ev.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length]; pick(n.dataset.tab, true); history.replaceState(null, '', '#' + n.dataset.tab); });
@@ -51,36 +51,48 @@
     const mb = D.querySelector('[data-more-btn]'); if (mb) mb.addEventListener('click', more);
     if (box && 'IntersectionObserver' in window) { const io = new IntersectionObserver(es => { if (es.some(x => x.isIntersecting)) { io.disconnect(); idle(more); } }, { rootMargin: '400px 0px' }); io.observe(box); }
   }
+  // một hàng tin dựng ở trình duyệt, cùng khung với theme.card(); mọi chữ bằng textContent
+  const row = window.PressRow = a => {
+    const el = (t, c, x) => { const n = D.createElement(t); if (c) n.className = c; if (x != null) n.textContent = x; return n; }, web = u => /^https?:\/\//i.test(u || '');
+    const c = el('article', 'card'), th = el('div', 'thumb'), cb = el('div', 'cb'), h = el('h3'), l = el('a', '', a.t), m = el('p', 'meta');
+    Object.assign(c.dataset, { id: a.id || '', sid: a.sid || '', rev: a.r || 0, st: a.st || 'new', topic: a.tp || '', pts: a.pts || 0, src: a.s || '' }); if (a.since) c.dataset.since = a.since;
+    th.setAttribute('aria-hidden', 'true'); if (web(a.i)) { const im = Object.assign(new Image(640, 360), { alt: '', loading: 'lazy', decoding: 'async', referrerPolicy: 'no-referrer', onerror: () => im.remove() }); im.src = a.i; th.append(im); }
+    l.href = web(a.u) ? a.u : '#'; l.rel = 'noopener'; h.append(l); m.append(el('span', 'sr-n', a.s || ''), ' · ', a.p ? Object.assign(el('time', '', ''), { dateTime: a.p }) : el('span', 'nd', 'không rõ ngày'));
+    cb.append(h); if (a.x) cb.append(el('p', 'ex', String(a.x).slice(0, 220))); cb.append(m); c.append(th, cb); return c;
+  };
   const mine = () => { const id = db && db.active(); return id ? { id, p: PR.ensure(db.load(id) || PR.newProfile(null, [])) } : null; };
-  const PD = window.PressDedup, PM = window.PressMemory;
+  const PD = window.PressDedup, PM = window.PressMemory, RID = (db && db.active()) || 'me';
+  // bài đọc từ thẻ: không chờ today.json
+  const info = c => { const d = c.dataset, l = c.querySelector('h3 a') || c.querySelector('h1') || {}, t = c.querySelector('time'); return { id: d.id, sid: d.sid || '', rev: +d.rev || 0, st: d.st, topics: d.topic ? [d.topic] : [], since: d.since, pub: t ? t.dateTime : '', pts: +d.pts || 0, src: d.src || '', desk: d.desk, img: !!c.querySelector('.thumb img'), title: (l.textContent || '').trim(), url: l.href || '' }; };
   const PJ = window.PressJournal, jr = id => (PJ && id ? PJ.open(null, id) : null);
-  const fb = (artId, sig, amount) => { const m = mine(), a = DATA && DATA.articles.find(x => x.id === artId); if (!m || !a) return; PR.feedback(m.p, a, sig, null, Date.now(), amount); db.save(m.id, m.p); const j = jr(m.id); if (j) j.record(sig, a, Date.now(), amount); if (PM) { const tl = t => (DATA.topics && DATA.topics[t] && DATA.topics[t].label) || t; PM.open(null, m.id).record(sig, a, Date.now(), amount, tl); } if (PD && (sig === 'open' || sig === 'save' || sig === 'like')) PD.open(null, m.id).mark(a, true); };
+  const fb = (artId, sig, amount) => { const m = mine(), a = DATA && DATA.articles.find(x => x.id === artId); if (!m || !a) return; PR.feedback(m.p, a, sig, null, Date.now(), amount); db.save(m.id, m.p); const j = jr(m.id); if (j) j.record(sig, a, Date.now(), amount); if (PM) { const tl = t => (DATA.topics && DATA.topics[t] && DATA.topics[t].label) || t; PM.open(null, m.id).record(sig, a, Date.now(), amount, tl); } if (PD && (sig === 'open')) PD.open(null, m.id).mark(a, true); };
   D.addEventListener('press:save', ev => { dataP.then(() => fb(ev.detail.id, 'save')); });   // 'Đọc sau' (x/ui.js) cũng là tín hiệu lưu
   if (db && PR) D.addEventListener('click', ev => {
-    const el = ev.target.closest('[data-save],[data-less]');
-    if (el) { dataP.then(() => fb(el.dataset.id, el.hasAttribute('data-save') ? (el.getAttribute('aria-pressed') === 'true' ? 'save' : 'like') : 'less')); return; }
+    const el = ev.target.closest('[data-less]'); if (el) { dataP.then(() => fb(el.dataset.id, 'less')); return; }
     const rt = ev.target.closest('[data-rate]');
     if (rt) { const box = rt.closest('[data-rate-box]'); box.querySelectorAll('[data-rate]').forEach(b => b.setAttribute('aria-pressed', b === rt ? 'true' : 'false')); dataP.then(() => fb(box.dataset.id, 'rate', +rt.dataset.rate)); return; }
-    const lk = ev.target.closest('.card[data-id] a[href^="http"]'); if (lk) { const c = lk.closest('.card'); opened.add(c.dataset.id); dataP.then(() => fb(c.dataset.id, 'open')); }
+    const lk = ev.target.closest('.card[data-id] a[href^="http"]'); if (lk) { const c = lk.closest('.card'); opened.add(c.dataset.id); read(c); dataP.then(() => fb(c.dataset.id, 'open')); }
   });
 
   // ---------- bộ đo: ≥1,2 s không mở = bỏ qua; dwell ----------
-  const opened = new Set(), seen = new Set(); let t0 = Date.now(), vis = true, dwell = 0, flushed = false;
-  if (db && PR && db.active() && 'IntersectionObserver' in window) {
+  const opened = new Set(), seen = new Map(); let t0 = Date.now(), vis = true, dwell = 0, flushed = false, hid = Date.now();
+  let watch = () => {};
+  if (db && 'IntersectionObserver' in window) {
     const timers = new Map(), io = new IntersectionObserver(es => es.forEach(en => {
       const id = en.target.dataset.id; if (!id || en.target.classList.contains('feature')) return;
-      if (en.isIntersecting && en.intersectionRatio >= .5) { if (!timers.has(id)) timers.set(id, setTimeout(() => seen.add(id), 1200)); }
+      if (en.isIntersecting && en.intersectionRatio >= .5) { if (!timers.has(id)) timers.set(id, setTimeout(() => seen.set(id, info(en.target)), 1200)); }
       else if (timers.has(id)) { clearTimeout(timers.get(id)); timers.delete(id); }
     }), { threshold: [.5] });
-    D.querySelectorAll('.card[data-id]').forEach(c => io.observe(c));
+    watch = () => D.querySelectorAll('.card[data-id]:not(.sk-card)').forEach(c => io.observe(c)); watch(); D.addEventListener('press:more', watch);
   }
   const flush = () => {
-    if (flushed || !DATA || !db || !PR || !db.active()) return; flushed = true;
-    if (vis) dwell += (Date.now() - t0) / 1000;
+    if (flushed || !db) return; flushed = true; if (vis) dwell += (Date.now() - t0) / 1000;
+    if (PD) { PD.visit(localStorage, RID, Date.now()); if (seen.size) { const sd = PD.open(null, RID), st = sd.load(); seen.forEach(a => PD.mark(st, a, false)); sd.save(st); } }
+    if (!DATA || !PR || !db.active()) return;
     if (PAGE === 'article') { const f = D.querySelector('.feature[data-id]'); if (f && dwell >= 5) fb(f.dataset.id, 'dwell', dwell); }
-    else { if (PD) { const sd = PD.open(null, db.active()); [...seen].forEach(i => { const a = DATA.articles.find(x => x.id === i); if (a) sd.mark(a, false); }); } const j = jr(db.active()); [...seen].slice(0, 60).forEach(i => { const a = DATA.articles.find(x => x.id === i); if (j && a) j.record('seen', a); }); [...seen].filter(i => !opened.has(i)).slice(0, 30).forEach(i => fb(i, 'skip')); }
+    else { const j = jr(db.active()), ids = [...seen.keys()]; ids.slice(0, 60).forEach(i => { const a = DATA.articles.find(x => x.id === i); if (j && a) j.record('seen', a); }); ids.filter(i => !opened.has(i)).slice(0, 30).forEach(i => fb(i, 'skip')); }
   };
-  D.addEventListener('visibilitychange', () => { if (D.hidden) { if (vis) dwell += (Date.now() - t0) / 1000; vis = false; flush(); } else { vis = true; t0 = Date.now(); flushed = false; seen.clear(); } });
+  D.addEventListener('visibilitychange', () => { const t = Date.now(); if (D.hidden) { if (vis) dwell += (t - t0) / 1000; vis = false; hid = t; flush(); } else { if (PD && PAGE === 'home' && t - hid > PD.IDLE) { location.reload(); return; } vis = true; t0 = t; flushed = false; seen.clear(); ages(); } });
   addEventListener('pagehide', flush);
 
   // ---------- nhật ký → thích nghi (14/30 ngày) ----------
@@ -107,19 +119,41 @@
     const note = D.querySelector('[data-hot-note]'); if (note && li.some(x => PR.weight(m, x.dataset.topic, Date.now()) > 0.3)) note.textContent = '— xếp theo gu của bạn';
   });
 
-  // ---------- không lặp qua ngày: ẩn thẻ đã thấy, nhãn Mới/Đã đọc ----------
-  const dedupe = () => dataP.then(data => {
-    const id = db.active(); if (!data || !id) return; const sd = PD.open(null, id), st = sd.load(), cards = [...D.querySelectorAll('.card[data-id]:not(.feature)')]; if (!cards.length) return;
-    const by = {}; (data.articles || []).forEach(a => { by[a.id] = a; });
-    const arts = cards.map(c => by[c.dataset.id]).filter(Boolean), r = PD.filter(st, arts, Date.now(), data.dedup), hid = new Set(r.hidden.map(a => a.id));
-    // giữ ≥6 thẻ
-    let keep = cards.length - hid.size; const hidList = r.hidden.filter(a => a._lab !== 'trùng'); if (keep < 6) hidList.slice(0, 6 - keep).forEach(a => hid.delete(a.id));
-    let n = 0; cards.forEach(c => { if (hid.has(c.dataset.id)) { c.hidden = true; n++; } });
-    r.show.forEach(a => { const c = cards.find(x => x.dataset.id === a.id); if (!c || c.querySelector('.lab')) return; if (a._lab === 'Mới' || a._lab === 'Đã đọc') { const s = D.createElement('span'); s.className = 'lab lab-' + (a._lab === 'Mới' ? 'new' : 'seen'); s.textContent = a._lab; const k = c.querySelector('.kicker'); if (k) k.after(s); } });
-    const note = D.querySelector('[data-dd-note]'); if (note && n) { note.hidden = false; note.textContent = 'Đã ẩn ' + n + ' tin bạn đã đọc hôm trước. '; const b = D.createElement('button'); b.type = 'button'; b.textContent = 'Hiện lại'; b.addEventListener('click', () => { cards.forEach(c => { c.hidden = false; }); note.hidden = true; }); note.append(b); }
-  });
-
-  if (db && PD && PAGE !== 'article') { dedupe(); D.addEventListener('press:more', dedupe); }
+  // ---------- nhãn Mới / Cập nhật / Đã đọc + thứ tự trang chủ ----------
+  const feed = D.querySelector('main .grid[data-gen]'), gs = D.querySelector('[data-general]'), LAB = { new: 'Mới', update: 'Cập nhật', read: 'Đã đọc' };
+  const V = PD && db ? PD.visit(localStorage, RID, Date.now(), PAGE === 'home' && gs ? gs.dataset.ed : '') : null;
+  const tag = (c, k) => { c.dataset.lab = k; c.classList.toggle('read', k === 'read'); const o = c.querySelector('.lab'); if (o) o.remove(); const m = c.querySelector('.meta'); if (m && LAB[k]) m.prepend(Object.assign(D.createElement('span'), { className: 'lab lab-' + k, textContent: LAB[k] })); };
+  const read = c => { if (!V) return; PD.open(null, RID).mark(info(c), true); D.querySelectorAll('.card[data-id="' + CSS.escape(c.dataset.id) + '"]').forEach(x => tag(x, 'read')); count(); };
+  const all = () => { const t = D.querySelector('template[data-more]'), q = '.card[data-id]:not(.feature):not(.sk-card)'; return [...D.querySelectorAll('main ' + q), ...(t ? t.content.querySelectorAll(q) : [])]; };
+  const ages = () => { if (!PD) return; const t = D.querySelector('template[data-more]'), n = Date.now(); [D, t && t.content].forEach(r => r && r.querySelectorAll('time[datetime]').forEach(x => { x.textContent = PD.age(Date.parse(x.dateTime), n); })); };
+  const labels = (old) => { if (!V) return; const st = PD.open(null, RID).load(), n = Date.now(); all().forEach(c => { if (c.dataset.lab && !old) return; const a = info(c), e = PD.find(st, a).entry; let k = PD.label(a, e, V, n); if (old || !c.dataset.since) k = e && e.o ? 'read' : 'old'; tag(c, k); }); };
+  const count = () => {
+    const el = D.querySelector('[data-stl]'); if (!el || !V || !feed) return; const n = k => all().filter(c => feed.contains(c) || !c.isConnected).filter(c => c.dataset.lab === k).length, a = n('new'), u = n('update'), d = new Date(V.p);
+    el.textContent = (a || u ? a + ' tin mới' + (u ? ', ' + u + ' cập nhật' : '') : 'Chưa có tin mới') + (V.pg ? ' từ lần ghé ' + d.getDate() + '/' + (d.getMonth() + 1) : ' trong 24 giờ qua');
+  };
+  // mới + cập nhật lên đầu, vạch ngăn, rồi tin cũ; 12 thẻ đầu ở trang, còn lại về <template>
+  const arrange = () => {
+    if (!feed || !V) return; const m = mine(), n = Date.now(), t = D.querySelector('template[data-more]');
+    const it = all().filter(c => feed.contains(c) || !c.isConnected).map(c => Object.assign(info(c), { c, lab: c.dataset.lab }));
+    const o = PD.order(it, n, m && PR ? a => .4 * Math.max(-1, Math.min(1, PR.weight(m.p, a.topics[0], n))) : null), cut = D.createElement('h2');
+    cut.className = 'cut'; cut.textContent = V.pg ? 'Bạn đã thấy trước đó' : 'Tin trước đó';
+    // ô nổi bật: lấy từ tin mới; không có tin mới thì từ tin cũ chưa đọc
+    const hl = PD.highlights(o.top.length ? o.top : o.old.filter(a => a.lab !== 'read')); it.forEach(a => a.c.classList.toggle('hl', hl.includes(a)));
+    ['top', 'old'].forEach(x => { o[x] = hl.filter(a => o[x].includes(a)).concat(o[x].filter(a => !hl.includes(a))); });
+    let k = 0; const live = [], rest = [], put = x => (k < 12 || !t ? live : rest).push(x);
+    o.top.forEach(a => { put(a.c); k++; }); if (o.old.length && o.top.length) put(cut); o.old.forEach(a => { put(a.c); k++; });
+    feed.replaceChildren(...live); if (t) t.content.replaceChildren(...rest);
+    const h = D.getElementById('gn'); if (h) h.textContent = !o.top.length ? 'Tin mới nhất' : V.pg ? 'Mới từ lần trước' : 'Mới trong 24 giờ';
+    count();
+  };
+  const staleLine = () => {
+    const s = D.querySelector('[data-stale]'); if (!s || !gs) return; const n = Math.round((Date.parse(new Date(Date.now() + 252e5).toISOString().slice(0, 10)) - Date.parse(gs.dataset.day)) / 864e5), d = gs.dataset.day.split('-');
+    if (n < 1) return; s.hidden = false; s.classList.toggle('warn', n > 1); s.textContent = 'Số mới nhất: ' + +d[2] + '/' + +d[1] + (n > 1 ? ', chậm ' + n + ' ngày' : ' (hôm qua)');
+  };
+  labels(); arrange(); ages(); staleLine();
+  D.addEventListener('press:more', () => { labels(); ages(); });
+  D.addEventListener('press:cards', ev => { if (ev.detail.old) { labels(1); ages(); } else { labels(); count(); } watch(); });   // issues.js đổi số báo
+  D.addEventListener('press:read', () => { all().forEach(c => { delete c.dataset.lab; }); labels(); count(); });   // Đánh dấu đã đọc / Hoàn tác
 
   // ---------- Dành cho bạn: xếp hạng cục bộ theo hồ sơ + vai trò + mật độ ----------
   const fy = D.querySelector('[data-foryou]');
@@ -136,46 +170,21 @@
     PR.ensure(m);
     const sp = spans(db.active()); if (sp) { PR.adaptDaily(m, sp.p14, Date.now()); db.save(db.active(), m); }
     let mm = null; if (PM) { const mo = PM.open(null, db.active()); mm = mo.load(); const tl = t => (data.topics && data.topics[t] && data.topics[t].label) || t; if (sp && sp.p30 && PM.seedFromSpan(mm, sp.p30, Date.now(), tl)) mo.save(mm); if (PM.consolidate(mm, Date.now()).changed) mo.save(mm); }
-    const sdn = PD ? PD.open(null, db.active()).load() : null, pool = sdn ? PD.filter(sdn, data.articles, Date.now(), data.dedup).show : data.articles;
-    const out = PR.rank(pool.length >= 6 ? pool : data.articles, m, data.topics, null, Date.now(), { hot: data.hot, ew: data.engagement_weight, sp: sp && sp.p30, adj: mm ? a => PM.adjust(mm, a, Date.now()) : null, explain: mm ? a => PM.explain(mm, a, Date.now()) : null }).slice(0, m.density === 'compact' ? 6 : m.density === 'rich' ? 18 : 12);
-    if (!out.length) { showEmpty(); return; }
+    // chỉ bài hợp gu CHƯA nằm trong danh sách chính
+    const main = new Set(all().map(c => c.dataset.id)), pool = data.articles.filter(a => !main.has(a.id) && (a.topics || []).some(t => PR.weight(m, t, Date.now()) > 0));
+    const out = PR.rank(pool, m, data.topics, null, Date.now(), { hot: data.hot, ew: data.engagement_weight, sp: sp && sp.p30, adj: mm ? a => PM.adjust(mm, a, Date.now()) : null, explain: mm ? a => PM.explain(mm, a, Date.now()) : null }).slice(0, m.density === 'compact' ? 6 : m.density === 'rich' ? 18 : 12);
+    if (!out.length) return;
     const who = db.list().find(x => x.id === db.active()), rl = m.role && data.roles && data.roles.role[m.role];
     fy.querySelector('[data-fy-who]').textContent = who ? who.name : 'tôi'; fy.querySelector('[data-fy-role]').textContent = rl ? '· ' + rl.label : '';
     const ol = fy.querySelector('[data-fy-list]'); ol.textContent = '';
-    const hue = t => { let h = 0; for (const c of String(t || '')) h = (h * 31 + c.charCodeAt(0)) % 360; return h; };
-    await batch(out, (x, i) => { const a = x.a, c = D.createElement('article'), th = D.createElement('div'), cb = D.createElement('div'), h3 = D.createElement('h3'), l = D.createElement('a'), mt = D.createElement('p'), why = D.createElement('p');
-      c.className = 'card' + (i === 0 ? ' lead' : ''); c.dataset.id = a.id; c.dataset.st = a.status || 'new'; c.style.setProperty('--i', i);
-      th.className = 'thumb'; th.setAttribute('aria-hidden', 'true'); th.style.setProperty('--h', hue((a.topics || [])[0]));
-      if (/^https?:\/\//i.test(a.img || '')) { const im = D.createElement('img'); im.src = a.img; im.alt = ''; im.width = 640; im.height = 360; im.loading = i < 2 ? 'eager' : 'lazy'; im.decoding = 'async'; im.referrerPolicy = 'no-referrer'; im.addEventListener('error', () => im.remove()); th.append(im); }
-      cb.className = 'cb'; l.href = /^https?:\/\//i.test(a.url) ? a.url : '#'; l.rel = 'noopener'; l.textContent = a.title; l.dataset.id = a.id; h3.append(l);
-      mt.className = 'meta'; mt.textContent = a.source || ''; why.className = 'chip-why';
+    await batch(out, x => { const a = x.a, why = D.createElement('p'), c = row({ id: a.id, sid: a.sid, r: a.rev, st: a.status, t: a.title, u: a.url, s: a.source, i: a.img, x: a.summary, p: a.published, since: a.since, pts: a.points, tp: (a.topics || [])[0] }); why.className = 'chip-why';
       const tp = (a.topics || []).find(t => m.w && m.w[t]) || (a.topics || [])[0], tn = tp && ((data.topics && data.topics[tp] && data.topics[tp].label) || tp);
       if (tn) { const ch = D.createElement('a'); ch.href = 'me.html?topic=' + encodeURIComponent(tp) + '#bo-nho'; ch.textContent = 'vì bạn theo: ' + tn; ch.title = (x.why || '') + ' — bấm để chỉnh chủ đề này'; why.append(ch); } else why.textContent = x.why || ''; why.title = x.why || '';
-      cb.append(h3, mt); if (a.summary) { const ex = D.createElement('p'); ex.className = 'ex'; ex.textContent = String(a.summary).slice(0, 240); cb.append(ex); } if (why.firstChild) cb.append(why); c.append(th, cb); ol.append(c); });
-    ol.addEventListener('click', ev => { const a = ev.target.closest('a[data-id]'); if (a) fb(a.dataset.id, 'open'); });
+      if (why.firstChild) c.querySelector('.cb').append(why); ol.append(c); });
+    labels(); ages(); watch();
     fy.hidden = false;
     D.getElementById('live-dyn').textContent = 'Dành cho bạn: ' + out.length + ' bài.';
-    // bài đã lên 'Dành cho bạn' ẩn khỏi 'Tin chung' (giữ ≥6 thẻ); 'Hiện lại' trả đủ
-    const gen = D.querySelector('main .grid[data-gen]'), fn = D.querySelector('[data-fy-note]');
-    if (gen && fn) {
-      const ids = new Set(out.map(x => x.a.id)), vis = [...gen.querySelectorAll('.card[data-id]')].filter(c => !c.hidden), dup = vis.filter(c => ids.has(c.dataset.id));
-      const mv = dup.slice(0, Math.max(0, Math.min(dup.length, vis.length - 6)));
-      if (mv.length) {
-        mv.forEach(c => { c.hidden = true; });
-        fn.hidden = false; fn.textContent = 'Đã chuyển ' + mv.length + ' bài lên Dành cho bạn. ';
-        const b = D.createElement('button'); b.type = 'button'; b.textContent = 'Hiện lại'; b.addEventListener('click', () => { mv.forEach(c => { c.hidden = false; }); fn.hidden = true; }); fn.append(b);
-      }
-    }
   }).then(skOff, skOff);
-
-  // ---------- người mới: banner dẫn tới picker (đóng được) ----------
-  const fr = D.querySelector('[data-firstrun]');
-  if (fr && db) {
-    const FRK = 'press.fr.x', gone = () => { try { return localStorage.getItem(FRK) === '1'; } catch (e) { return false; } };
-    const p0 = db.active() && db.load(db.active()), has = !!p0 && Object.keys(p0.w || {}).length > 0;
-    if (!has && !gone()) fr.hidden = false;
-    fr.querySelector('[data-fr-x]').addEventListener('click', () => { fr.hidden = true; try { localStorage.setItem(FRK, '1'); } catch (e) {} });
-  }
 
   const pk = D.querySelector('[data-picker]');
   if (pk && db) {
