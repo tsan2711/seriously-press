@@ -56,16 +56,29 @@ def score(a, now):
     h = max(0.0, (now - t).total_seconds() / 3600)
     return math.exp(-h / 24) - (0 if known else .15) + .6 * min(1, math.log10(1 + max(0, a.get("points") or 0)) / 3)
 
+AI_WORD = re.compile(r"\b(AI|LLMs?|AGI|Opus|Sonnet|chatbots?|neural)\b")
+def hn_desks(a, topics):
+    """Ban của tin Hacker News theo NỘI DUNG, không theo câu tìm kiếm bắt được nó ('marketing' từng gồm cả 'Opus 5.6').
+    Từ khoá chủ đề trong tiêu đề → trong tóm tắt → chữ AI trong tiêu đề → [] (tin chung, không thuộc ban nào)."""
+    for text in (a["title"], a.get("summary") or ""):
+        low = text.lower()
+        n = {t: sum(bool(re.search(r"(?<![a-z0-9])" + re.escape(k.lower()), low)) for k in v.get("kw", [])) for t, v in topics.items()}
+        tl = sorted((t for t in n if n[t]), key=lambda t: -n[t])[:3]
+        if tl: return tl, list(dict.fromkeys(d for t in tl for d in topics[t]["desks"]))
+        if AI_WORD.search(a["title"]): return [], ["ai"]
+    return [], []
+
+WEAK = re.compile(r"v?\d[\w.\-]*")   # tiêu đề chỉ là số phiên bản ("v2.1.355"): không đủ nghĩa để làm ô nổi bật
 def highlights(items, desk, img, n=5):
     """→ (danh sách đã đưa ô nổi bật lên đầu, số ô). Ô 1 = tin có ảnh trong 4 tin đầu; các ô sau: mỗi ban khác một tin, thiếu thì lấy tiếp theo thứ tự.
     Cùng luật với highlights() trong web/dedup.js."""
-    pool = list(items)
+    items = list(items); pool = [x for x in items if not WEAK.fullmatch(x["title"])] or items
     if not pool: return [], 0
     top = [next((x for x in pool[:4] if img(x)), pool[0])]
     for new_desk in (True, False):
         for x in pool:
             if len(top) < n and x not in top and (not new_desk or desk(x) not in map(desk, top)): top.append(x)
-    return top + [x for x in pool if x not in top], len(top)
+    return top + [x for x in items if x not in top], len(top)
 
 def spread(items, src=lambda a: a["source"], run=2):
     """Giữ thứ tự, nhưng không quá `run` bài liền nhau cùng nguồn (khi còn nguồn khác)."""

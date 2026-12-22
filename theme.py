@@ -47,6 +47,8 @@ class Ctx:
         s.L = s.FEAT = (ok or s.ARTS)[0]
         s.LEAD = next((a for a in s.ARTS[:5] if lead_img(a)), s.ARTS[0])   # lead có ảnh LIÊN QUAN (og/thân/feed của chính bài, trong 5 bài nóng nhất); không có → lead chỉ chữ, không bao giờ ảnh đoán
         s.DN = {k: v["name"] for k, v in desks.items()}; s.TAG = {k: v["tagline"] for k, v in desks.items()}
+        for a in s.ARTS + [x for h in history for x in h.get("articles", [])]:
+            if a.get("source_id") == "hn": a["topics"], a["desks"] = fresh.hn_desks(a, topics)
         s.COUNT = {k: sum(k in a["desks"] for a in s.ARTS) for k in desks}
         s.BR = [a for a in s.ARTS if a["id"] != s.L["id"]][:4]
         s.DESK = {k: [a for a in s.ARTS if k in a["desks"] and a["id"] != s.L["id"]][:5] for k in desks}
@@ -330,7 +332,7 @@ def repo_section(d=None):
 HOME_N, HOME_DESK = 24, 3
 def home_arts():
     """24 bài của số báo: mỗi ban ≥3 bài điểm cao nhất (nếu có), còn lại theo điểm; xếp theo điểm, không quá 2 bài liền cùng nguồn."""
-    rank = sorted(B.ARTS, key=lambda a: -fresh.score(a, B.NOW)); pick = {}
+    rank = sorted([a for a in B.ARTS if a["desks"]] or B.ARTS, key=lambda a: -fresh.score(a, B.NOW)); pick = {}
     for d in B.DESK_ORDER:
         for a in [a for a in rank if d in a["desks"]][:HOME_DESK]: pick.setdefault(a["id"], a)
     for a in rank:

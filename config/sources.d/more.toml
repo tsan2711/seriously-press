@@ -84,7 +84,7 @@ url = "https://www.bogleheads.org/blog/feed/"
 desk = "finance"
 id = "collab-fund"
 name = "Collaborative Fund"
-url = "https://collabfund.com/blog/feed/"
+url = "https://collabfund.com/feed"
 # lý do: Morgan Housel, tâm lý tiền bạc
 [[feed]]
 desk = "finance"
@@ -133,9 +133,9 @@ url = "https://www.pocketgamer.biz/rss/"
 [[feed]]
 desk = "marketing"
 id = "think-with-google"
-name = "Think with Google"
-url = "https://www.thinkwithgoogle.com/feed/"
-# lý do: nghiên cứu hành vi người dùng từ Google
+name = "Google Ads & Commerce"
+url = "https://blog.google/products/ads-commerce/rss/"
+# lý do: Think with Google bỏ RSS (12-22); blog quảng cáo chính chủ của Google thay thế
 [[feed]]
 desk = "marketing"
 id = "backlinko"

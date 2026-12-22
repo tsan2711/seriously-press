@@ -74,7 +74,7 @@
   const score = (a, now) => { const t = ms(a.pub), h = Math.max(0, (now - (t || ms(a.since) || now)) / 36e5); return Math.exp(-h / 24) - (t ? 0 : .15) + .6 * Math.min(1, Math.log10(1 + Math.max(0, a.pts || 0)) / 3); };
   const spread = xs => { const p = xs.slice(), out = []; while (p.length) { const l = out.slice(-2); out.push(p.splice(Math.max(0, p.findIndex(x => l.length < 2 || l.some(y => y.src !== x.src))), 1)[0]); } return out; };
   // Ô nổi bật: tin có ảnh trong 4 tin đầu, rồi mỗi ban khác một tin, thiếu thì lấy tiếp. Cùng luật với fresh.highlights.
-  const highlights = (xs, n = 5) => { const t = xs.length ? [xs.slice(0, 4).find(x => x.img) || xs[0]] : []; [1, 0].forEach(k => xs.forEach(x => { if (t.length < n && !t.includes(x) && !(k && t.some(y => y.desk === x.desk))) t.push(x); })); return t; };
+  const highlights = (all, n = 5) => { const ok = all.filter(x => !/^v?\d[\w.\-]*$/.test(x.title || '')), xs = ok.length ? ok : all, t = xs.length ? [xs.slice(0, 4).find(x => x.img) || xs[0]] : []; [1, 0].forEach(k => xs.forEach(x => { if (t.length < n && !t.includes(x) && !(k && t.some(y => y.desk === x.desk))) t.push(x); })); return t; };
   // {top: cập nhật rồi mới, old: phần còn lại}; mỗi bài cần lab, pub, since, pts, src; w = điểm gu cộng thêm
   function order(items, now, w) {
     const S = new Map(items.map(a => [a, score(a, now) + (w ? w(a) : 0)])), by = l => spread(items.filter(a => l.includes(a.lab)).sort((a, b) => S.get(b) - S.get(a)));
