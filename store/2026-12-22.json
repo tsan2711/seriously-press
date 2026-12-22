@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "generated": "2026-12-22T06:17:24Z",
+ "generated": "2026-12-22T06:21:08Z",
  "articles": [
   {
    "title": "Upload your agent logs to accelerate open-source LLM research",
@@ -9,8 +9,8 @@
    "published": "2026-12-21T19:52:37Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 616,
-   "comments": 232,
+   "points": 621,
+   "comments": 233,
    "engagement": 1.0,
    "topic_by": "keyword",
    "id": "71764760ee",
@@ -69,11 +69,6 @@
     "ai"
    ],
    "summary_by": "none",
-   "img": "img/6104fa75cd833f36.webp",
-   "img_credit": "Department of Agriculture. Forest Service. 7/1/1905 · Public domain · Wikimedia Commons",
-   "img_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Equipment-_Range_Improvement_-_All_States_-_DPLA_-_f8fe7054fb847c6d7ab5e98c083c7f5b.jpg/960px-Equipment-_Range_Improvement_-_All_States_-_DPLA_-_f8fe7054fb847c6d7ab5e98c083c7f5b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_w": 640,
-   "img_h": 360,
    "sid": "4360dd8480",
    "status": "new",
    "rev": 0,
@@ -88,7 +83,7 @@
    "source": "Hacker News",
    "source_id": "hn",
    "points": 2150,
-   "comments": 531,
+   "comments": 532,
    "engagement": 1.0,
    "topic_by": "keyword",
    "id": "d608a5b048",
@@ -277,11 +272,6 @@
     "marketing"
    ],
    "summary_by": "none",
-   "img": "img/d8f3ca79406c6cdf.webp",
-   "img_credit": "Stoopjuice · CC BY-SA 4.0 · Wikimedia Commons",
-   "img_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Jose_Franco_Founder_Of_Stoop_Juice_Running_For_US_President_In_2020.jpg/960px-Jose_Franco_Founder_Of_Stoop_Juice_Running_For_US_President_In_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_w": 640,
-   "img_h": 360,
    "sid": "d28a5b66f5",
    "status": "new",
    "rev": 0,
@@ -323,7 +313,7 @@
    "published": "2026-12-21T20:45:25Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 786,
+   "points": 787,
    "comments": 4,
    "engagement": 1.0,
    "topic_by": "none",
@@ -743,6 +733,8 @@
     "gamedev"
    ],
    "summary_by": "meta",
+   "img": "https://storage.googleapis.com/gweb-cloudblog-publish/images/cloud_databases_channel_hero_option1_2436x.max-2500x2500.png",
+   "img_via": "og",
    "sid": "51792dbb71",
    "status": "new",
    "rev": 0,
@@ -985,8 +977,8 @@
    "source": "Hacker News",
    "source_id": "hn",
    "points": 71,
-   "comments": 10,
-   "engagement": 0.727,
+   "comments": 11,
+   "engagement": 0.731,
    "topic_by": "none",
    "id": "33574f69e7",
    "topics": [],
@@ -1402,7 +1394,7 @@
    "img_remote": "https://img.youtube.com/vi/m_CXDoCtn1Q/maxresdefault.jpg",
    "img_w": 640,
    "img_h": 360,
-   "sid": "4054b79624",
+   "sid": "6d9e85c503",
    "status": "update",
    "rev": 2,
    "update_note": "Mới: 21",
@@ -1413,18 +1405,18 @@
      "d": "2026-12-18"
     },
     {
-     "sid": "6d9e85c503",
-     "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-     "d": "2026-12-15"
-    },
-    {
      "sid": "dcc27e5ec7",
      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
      "d": "2026-12-14"
+    },
+    {
+     "sid": "945658d8b6",
+     "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+     "d": "2026-12-14"
     }
    ],
-   "first_seen": "2026-12-09T11:45:34Z",
-   "since": "2026-12-22T06:17:24Z"
+   "first_seen": "2026-12-15T19:42:56Z",
+   "since": "2026-12-22T06:21:08Z"
   },
   {
    "title": "The Web Component (Datasette Advent Day 20)",
@@ -1446,7 +1438,7 @@
    "img_remote": "https://img.youtube.com/vi/-UymVrp2UnA/maxresdefault.jpg",
    "img_w": 640,
    "img_h": 360,
-   "sid": "4054b79624",
+   "sid": "6d9e85c503",
    "status": "update",
    "rev": 3,
    "update_note": "Mới: 20",
@@ -1457,18 +1449,18 @@
      "d": "2026-12-18"
     },
     {
-     "sid": "6d9e85c503",
-     "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-     "d": "2026-12-15"
-    },
-    {
      "sid": "dcc27e5ec7",
      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
      "d": "2026-12-14"
+    },
+    {
+     "sid": "945658d8b6",
+     "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+     "d": "2026-12-14"
     }
    ],
-   "first_seen": "2026-12-09T11:45:34Z",
-   "since": "2026-12-22T06:17:24Z"
+   "first_seen": "2026-12-15T19:42:56Z",
+   "since": "2026-12-22T06:21:08Z"
   },
   {
    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -1953,116 +1945,6 @@
    ],
    "first_seen": "2026-12-22T06:17:24Z",
    "since": "2026-12-22T06:17:24Z"
-  },
-  {
-   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-   "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
-   "published": "2026-12-16T20:03:38Z",
-   "source": "Google DeepMind",
-   "source_id": "deepmind",
-   "img": "img/2a62ceb6bd89a108.webp",
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "057414f2b5",
-   "topics": [
-    "llm"
-   ],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "meta",
-   "img_via": "og",
-   "img_remote": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "057414f2b5",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2026-12-17T06:16:01Z",
-   "since": "2026-12-17T06:16:01Z"
-  },
-  {
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-   "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-   "published": "2026-12-16T16:00:35Z",
-   "source": "Google DeepMind",
-   "source_id": "deepmind",
-   "img": "img/0a57d1530ee9cf24.webp",
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "23695ecd0b",
-   "topics": [
-    "llm"
-   ],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "meta",
-   "img_via": "og",
-   "img_remote": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "23695ecd0b",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2026-12-17T06:16:01Z",
-   "since": "2026-12-17T06:16:01Z"
-  },
-  {
-   "title": "Lyria 4: Evolving music generation into co-production",
-   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-   "summary": "Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.",
-   "published": "2026-12-15T18:01:30Z",
-   "source": "Google DeepMind",
-   "source_id": "deepmind",
-   "img": "img/757492b691cbd055.webp",
-   "engagement": 0.0,
-   "topic_by": "none",
-   "id": "ae32fbd774",
-   "topics": [],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "meta",
-   "img_via": "og",
-   "img_remote": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "ae32fbd774",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2026-12-15T19:42:56Z",
-   "since": "2026-12-15T19:42:56Z"
-  },
-  {
-   "title": "How Gemini 4 is helping scientists accelerate their research",
-   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-   "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-   "published": "2026-12-15T17:53:30Z",
-   "source": "Google DeepMind",
-   "source_id": "deepmind",
-   "img": "img/9b701981f3782bf9.webp",
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "175c6ba537",
-   "topics": [
-    "llm"
-   ],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "meta",
-   "img_via": "og",
-   "img_remote": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "175c6ba537",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2026-12-15T19:42:56Z",
-   "since": "2026-12-15T19:42:56Z"
   },
   {
    "title": "Hardening Neural Networks for Space",
@@ -3449,6 +3331,104 @@
    "rev": 0,
    "first_seen": "2026-11-23T15:10:14Z",
    "since": "2026-11-23T15:10:14Z"
+  },
+  {
+   "title": "Sing second: Zero transfers, one commitment, and why the most valuable things still compound",
+   "url": "https://collabfund.com/blog/valuable-things-compound/",
+   "summary": "As the 127th Army-Navy game ended December 12, CBS announcer Brad Nessler closed with this line: “You never want to be second in a sporting event, unless you’re in the Army-Navy game and you’re…",
+   "published": "2026-12-15T14:55:00Z",
+   "source": "Collaborative Fund",
+   "source_id": "collab-fund",
+   "img": "img/befcc5e7c137d57f.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "c8a88013f5",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://collabfund.com/uploads/Army%20Navy%20singing.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "c8a88013f5",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:21:08Z",
+   "since": "2026-12-22T06:21:08Z"
+  },
+  {
+   "title": "Welcoming Jason Spinell to Collaborative Fund",
+   "url": "https://collabfund.com/blog/jason-spinell",
+   "summary": "We are incredibly excited to announce that Jason Spinell is joining Collaborative Fund as a Partner. Jason and I go back well over a decade to the early-stage venture ecosystem in New York circa…",
+   "published": "2026-11-05T12:10:00Z",
+   "source": "Collaborative Fund",
+   "source_id": "collab-fund",
+   "img": "https://collabfund.com/uploads/Jason%20Spinell%20Collab%20Baseball%20Card-807a69.jpeg",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "7a603bba80",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "sid": "7a603bba80",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:21:08Z",
+   "since": "2026-12-22T06:21:08Z"
+  },
+  {
+   "title": "Confidence isn’t about having more, it’s about calibrating the right amount",
+   "url": "https://collabfund.com/blog/confidence/",
+   "summary": "Joe Burrow is once again among the NFL’s elite quarterbacks. Through five weeks of the 2026 season, he ranks fourth in touchdown passes, sixth in passing yards, and leads the league in completion…",
+   "published": "2026-10-30T17:11:00Z",
+   "source": "Collaborative Fund",
+   "source_id": "collab-fund",
+   "img": "img/fbad32e3f87c647b.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "d40ab34d97",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_auto/v1762961740/bengals/vlj55fht70kqgmmxdkyp.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "d40ab34d97",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:21:08Z",
+   "since": "2026-12-22T06:21:08Z"
+  },
+  {
+   "title": "2026 Collaborative Fund Associate Program: Apply Now",
+   "url": "https://collabfund.com/blog/join-collaborative-fund-as-an-investment-associate/",
+   "summary": "Join Collaborative Fund as an Investment Associate Collaborative Fund is hiring an Investment Associate to join our team in New York. We back entrepreneurs pushing the world forward. We look for…",
+   "published": "2026-10-14T09:16:00Z",
+   "source": "Collaborative Fund",
+   "source_id": "collab-fund",
+   "img": "img/9a12ea5293b1e6bf.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "6f86eaf7e8",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://api.urlbox.io/v1/sqyEJxrXaccBdLeR/d077854b0eaf76bd79b2f171fcdafd409282a1de139938dd70be9dd8415b10df/png?width=1200&height=630&url=https%3A%2F%2Fcollabfund.com%2Fblog%2Fjoin-collaborative-fund-as-an-investment-associate%2F%3Fcovershot%26cache%3D1",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "6f86eaf7e8",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:21:08Z",
+   "since": "2026-12-22T06:21:08Z"
   },
   {
    "title": "Talk Your Book: How to Improve the 60/40 Portfolio",
@@ -5004,6 +4984,143 @@
    "since": "2026-12-22T06:17:24Z"
   },
   {
+   "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
+   "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
+   "summary": "In this Ads Decoded episode, we talk lead generation, including how to balance lead quality and lead volume.",
+   "published": "2026-12-16T20:00:00Z",
+   "source": "Google Ads & Commerce",
+   "source_id": "think-with-google",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "abba933fb9",
+   "topics": [],
+   "desks": [
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_bad": [
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AdsDecoded-s2e9-Thumbnail-socia.max-600x600.format-webp.webp"
+   ],
+   "img": "img/95b4aea360bf3665.webp",
+   "img_via": "og",
+   "img_remote": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AdsDecoded-s2e9-Thumbnail-social-share.max-1440x810.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "abba933fb9",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "ad1a866793",
+     "title": "Google Ads Rolls Out New Search Insights Report via @sejournal, @brookeosmundson",
+     "d": "2026-12-17"
+    },
+    {
+     "sid": "3a08649718",
+     "title": "Google Ads Adds AI Max Filters & A Final URL Suffix Banner via @sejournal, @MattGSouthern",
+     "d": "2026-12-15"
+    },
+    {
+     "sid": "182453001a",
+     "title": "Google Tests Ads For Early Research Questions In Search via @sejournal, @MattGSouthern",
+     "d": "2026-12-09"
+    }
+   ],
+   "first_seen": "2026-12-22T06:21:08Z",
+   "since": "2026-12-22T06:21:08Z"
+  },
+  {
+   "title": "UCP checkout expands across Google and more platforms",
+   "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+   "summary": "Discover how the Universal Commerce Protocol (UCP) brings frictionless direct checkout to YouTube Ads, Shopify, BigCommerce, and more.",
+   "published": "2026-12-10T17:00:00Z",
+   "source": "Google Ads & Commerce",
+   "source_id": "think-with-google",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "770e0b724d",
+   "topics": [],
+   "desks": [
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_bad": [
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.max-600x600.format-webp.webp"
+   ],
+   "img": "img/39d776fdebd28edf.webp",
+   "img_via": "og",
+   "img_remote": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.width-1300.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "770e0b724d",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:21:08Z",
+   "since": "2026-12-22T06:21:08Z"
+  },
+  {
+   "title": "Spark new demand in 2027 with December’s Demand Gen Drop.",
+   "url": "https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/",
+   "summary": "YouTube’s December Demand Gen Drop makes it easier to spark new demand with shoppable ads, detailed performance reports, and more.",
+   "published": "2026-12-10T17:00:00Z",
+   "source": "Google Ads & Commerce",
+   "source_id": "think-with-google",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "b90ca9e0ba",
+   "topics": [],
+   "desks": [
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_bad": [
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Demand_Gen_Drop_-_December_2026.max-600x600.format-webp.webp"
+   ],
+   "img": "img/392fbaf4864f6f74.webp",
+   "img_via": "og",
+   "img_remote": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Demand_Gen_Drop_-_December_2026_inline.max-1440x810.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "b90ca9e0ba",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:21:08Z",
+   "since": "2026-12-22T06:21:08Z"
+  },
+  {
+   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+   "published": "2026-12-08T17:00:00Z",
+   "source": "Google Ads & Commerce",
+   "source_id": "think-with-google",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "04cd69e363",
+   "topics": [
+    "llm",
+    "growth"
+   ],
+   "desks": [
+    "ai",
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_bad": [
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp"
+   ],
+   "img": "img/045ebd1be1025d35.webp",
+   "img_via": "og",
+   "img_remote": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analytics_social_.max-1440x810.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "04cd69e363",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:21:08Z",
+   "since": "2026-12-22T06:21:08Z"
+  },
+  {
    "title": "How to Audit Any Page in Under 3 Minutes with SEOquake",
    "url": "https://backlinko.com/seoquake-page-audit",
    "summary": "You’re looking at a page that should be performing better, and you want answers fast. Maybe it’s a product page that slipped in rankings, a competitor’s post outranking yours, or a client page that…",
@@ -5091,7 +5208,7 @@
    "published": "2026-08-13T21:23:04Z",
    "source": "Backlinko",
    "source_id": "backlinko",
-   "img": "https://backlinko.com/app/uploads/2026/04/google-serp-ai-visibility.png",
+   "img": "img/325a8b0ef7192378.webp",
    "engagement": 0.0,
    "topic_by": "keyword",
    "id": "870093af6c",
@@ -5104,6 +5221,9 @@
     "marketing"
    ],
    "summary_by": "excerpt",
+   "img_remote": "https://backlinko.com/app/uploads/2026/04/google-serp-ai-visibility.png",
+   "img_w": 640,
+   "img_h": 360,
    "sid": "870093af6c",
    "status": "repeat",
    "rev": 0,
@@ -5138,7 +5258,7 @@
     "url": "https://github.com/wrong-nebula/sculta",
     "title": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling…",
     "source": "GitHub",
-    "blurb": "3 cuộc thảo luận về Đồ hoạ & shader trong 30 ngày; sôi nhất trên GitHub (35454 điểm, 0 bình luận)."
+    "blurb": "3 cuộc thảo luận về Đồ hoạ & shader trong 30 ngày; sôi nhất trên GitHub (35455 điểm, 0 bình luận)."
    }
   ],
   "design": [
@@ -5189,33 +5309,67 @@
    }
   ],
   "finance": [],
-  "gamedev": []
+  "gamedev": [
+   {
+    "topic": "godot",
+    "heat": 5.62,
+    "count": 7,
+    "url": "https://news.ycombinator.com/item?id=50729675",
+    "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+    "source": "Hacker News",
+    "blurb": "7 cuộc thảo luận về Godot trong 30 ngày; sôi nhất trên Hacker News (244 điểm, 278 bình luận)."
+   },
+   {
+    "topic": "unity",
+    "heat": 3.73,
+    "count": 5,
+    "url": "https://github.com/Tingsokolov/unity-muse",
+    "title": "Tingsokolov/unity-muse: Unity Muse is an AI assistant for Unity that generates textures, animations, and code from text prompts inside the…",
+    "source": "GitHub",
+    "blurb": "5 cuộc thảo luận về Unity trong 30 ngày; sôi nhất trên GitHub (394 điểm, 0 bình luận)."
+   },
+   {
+    "topic": "agents",
+    "heat": 3.66,
+    "count": 4,
+    "url": "https://github.com/nexu-io/opengame",
+    "title": "nexu-io/opengame: The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex…",
+    "source": "GitHub",
+    "blurb": "4 cuộc thảo luận về Agent & công cụ trong 30 ngày; sôi nhất trên GitHub (7423 điểm, 0 bình luận)."
+   },
+   {
+    "topic": "llm",
+    "heat": 3.32,
+    "count": 4,
+    "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+    "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning: Biosignal-guided reinforcement learning for LLM agents: offline organoid neural…",
+    "source": "GitHub",
+    "blurb": "4 cuộc thảo luận về Mô hình ngôn ngữ trong 30 ngày; sôi nhất trên GitHub (1164 điểm, 0 bình luận)."
+   },
+   {
+    "topic": "graphics",
+    "heat": 2.23,
+    "count": 3,
+    "url": "https://github.com/voyager-so/physika",
+    "title": "voyager-so/physika: Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct…",
+    "source": "GitHub",
+    "blurb": "3 cuộc thảo luận về Đồ hoạ & shader trong 30 ngày; sôi nhất trên GitHub (613 điểm, 0 bình luận)."
+   }
+  ],
+  "marketing": []
  },
  "errors": [
   "ai/anthropic-news: HTTPError: HTTP Error 404: Not Found",
-  "finance/collab-fund: HTTPError: HTTP Error 404: Not Found",
+  "ai/deepmind: ParseError: not well-formed (invalid token): line 1, column 0",
   "finance/irs-news: HTTPError: HTTP Error 404: Not Found",
   "finance/investor-gov: HTTPError: HTTP Error 403: Forbidden",
-  "gamedev/gdc-vault: ParseError: not well-formed (invalid token): line 7, column 107",
-  "marketing/think-with-google: ParseError: syntax error: line 1, column 0",
-  "gamedev/hn:godot: hết trần thời gian",
-  "gamedev/hn:indie game: hết trần thời gian",
-  "gamedev/hn:game design: hết trần thời gian",
-  "gamedev/hn:steam game: hết trần thời gian",
-  "gamedev/github:topic:game-development: hết trần thời gian",
-  "gamedev/github:topic:godot: hết trần thời gian",
-  "gamedev/github:topic:unity: hết trần thời gian",
-  "marketing/hn:game marketing: hết trần thời gian",
-  "marketing/hn:app store optimization: hết trần thời gian",
-  "marketing/hn:growth marketing: hết trần thời gian",
-  "marketing/hn:SEO: hết trần thời gian",
-  "marketing/hn:indie marketing: hết trần thời gian"
+  "gamedev/gdc-vault: ParseError: not well-formed (invalid token): line 7, column 107"
  ],
  "blocked_injection": 0,
  "dedup": {
-  "n": 171,
-  "new": 98,
+  "n": 175,
+  "new": 106,
   "update": 2,
-  "repeat": 71
+  "repeat": 67
  }
 }
