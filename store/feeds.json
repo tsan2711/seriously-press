@@ -1,38 +1,38 @@
 {
 "https://80.lv/feed/": {
-"etag": "W/\"2acd-o3Y/CR5JpEtZg4rDaddk2rAFjD8\"",
+"etag": "W/\"2a38-2zMm/lvRsFyV4V5AzTwLUpfbLFM\"",
 "lm": ""
 },
 "https://ahrefs.com/blog/feed/": {
-"etag": "\"acf3113b1a609ae135191c687de54b34\"",
-"lm": "Thu, 17 Dec 2026 12:05:08 GMT"
+"etag": "\"9995ba2c0a3d2bf464a3260a471705a0\"",
+"lm": "Mon, 21 Dec 2026 10:55:32 GMT"
 },
 "https://alistapart.com/main/feed/": {
 "etag": "",
-"lm": "Fri, 18 Dec 2026 05:30:35 GMT"
+"lm": "Tue, 22 Dec 2026 06:14:37 GMT"
 },
 "https://awealthofcommonsense.com/feed/": {
-"etag": "\"20b5738466d3bc72d664123ade5a6a1e\"",
-"lm": "Thu, 17 Dec 2026 18:56:18 GMT"
+"etag": "\"8933dfab1df0e21617b3f5c92a36cb88\"",
+"lm": "Mon, 21 Dec 2026 13:00:40 GMT"
 },
 "https://backlinko.com/feed": {
-"etag": "W/\"d1f3f-1a287aad2bf\"",
-"lm": "Fri, 18 Dec 2026 05:40:48 GMT"
+"etag": "W/\"d1f3f-1a29c6496ca\"",
+"lm": "Tue, 22 Dec 2026 06:16:07 GMT"
 },
 "https://bair.berkeley.edu/blog/feed.xml": {
-"etag": "\"a31ef-6629eef66d240\"",
-"lm": "Mon, 14 Dec 2026 21:43:41 GMT"
+"etag": "\"ac257-6632c7c3921e3\"",
+"lm": "Mon, 21 Dec 2026 22:36:14 GMT"
 },
 "https://css-tricks.com/feed/": {
-"etag": "\"6fec70e469d4c14e4199c31d25cef095\"",
-"lm": "Thu, 17 Dec 2026 15:23:55 GMT"
+"etag": "\"3e88ca4129c4c747ee07f5c7427687dc\"",
+"lm": "Fri, 18 Dec 2026 18:47:17 GMT"
 },
 "https://deepmind.google/blog/rss.xml": {
-"etag": "\"2eA1sQ\"",
+"etag": "\"kZkguw\"",
 "lm": ""
 },
 "https://github.com/anthropics/claude-code/releases.atom": {
-"etag": "W/\"1fa9d494c80c56f0da941344a7a9854d\"",
+"etag": "W/\"06da345d6fb68b900367e01210d01e87\"",
 "lm": ""
 },
 "https://godotengine.org/rss.xml": {
@@ -40,36 +40,36 @@
 "lm": "Fri, 11 Dec 2026 20:41:25 GMT"
 },
 "https://huggingface.co/blog/feed.xml": {
-"etag": "W/\"44441-+0lsDv3bi9moO1No6qi0dXff6R0\"",
+"etag": "W/\"7ab6-uNwIQk9yXLaP4w7f+q0san3cZSQ\"",
 "lm": ""
 },
 "https://lobste.rs/t/ai.rss": {
-"etag": "\"dnnm8hg6w8h0-cy1\"",
-"lm": "Fri, 18 Dec 2026 05:40:02 GMT"
+"etag": "\"dnr1g2newj52-cpt\"",
+"lm": "Tue, 22 Dec 2026 06:13:13 GMT"
 },
 "https://lobste.rs/t/design.rss": {
-"etag": "W/\"9f26d85df161f3bc6fe106445cb4d23c\"",
-"lm": ""
+"etag": "\"dnr1h4b0jymr-bss\"",
+"lm": "Tue, 22 Dec 2026 06:14:35 GMT"
 },
 "https://lobste.rs/t/games.rss": {
-"etag": "\"dnnm6rxj2ytq-c9w\"",
-"lm": "Fri, 18 Dec 2026 05:37:48 GMT"
+"etag": "W/\"4c9c977eeafdac60e3199622c7aaf198\"",
+"lm": ""
 },
 "https://mobilegamer.biz/feed/": {
-"etag": "\"04808324ece91a960c4dc478485e01bd\"",
-"lm": "Thu, 17 Dec 2026 15:47:46 GMT"
+"etag": "\"925832a3df06696fc8516975c8fa60ae\"",
+"lm": "Mon, 21 Dec 2026 17:49:03 GMT"
 },
 "https://moz.com/feed": {
 "etag": "\"6144504e-1e78\"",
 "lm": "Fri, 17 Sep 2021 08:22:38 GMT"
 },
 "https://ofdollarsanddata.com/feed/": {
-"etag": "\"eadc55f27d9d82b750994d2f0888c02e\"",
-"lm": "Tue, 15 Dec 2026 12:45:24 GMT"
+"etag": "\"2d64c2b25c9c0a2211d72ff4811ac8bc\"",
+"lm": "Fri, 18 Dec 2026 12:17:32 GMT"
 },
 "https://simonwillison.net/atom/everything/": {
 "etag": "",
-"lm": "Fri, 18 Dec 2026 00:27:27 GMT"
+"lm": "Mon, 21 Dec 2026 23:59:32 GMT"
 },
 "https://web.dev/feed.xml": {
 "etag": "",
@@ -85,15 +85,15 @@
 },
 "https://www.gamedev.net/rss/": {
 "etag": "",
-"lm": "Fri, 18 Dec 2026 04:33:09 GMT"
+"lm": "Tue, 22 Dec 2026 05:03:48 GMT"
 },
 "https://www.gamedeveloper.com/rss.xml": {
 "etag": "",
-"lm": "Fri, 18 Dec 2026 05:40:50 GMT"
+"lm": "Tue, 22 Dec 2026 06:16:22 GMT"
 },
 "https://www.gamesindustry.biz/feed": {
 "etag": "",
-"lm": "Thu, 17 Dec 2026 17:51:10 GMT"
+"lm": "Mon, 21 Dec 2026 13:47:10 GMT"
 },
 "https://www.mrmoneymustache.com/feed/": {
 "etag": "\"bbf685707e6694e3412fa8436122977f\"",
@@ -101,22 +101,22 @@
 },
 "https://www.nngroup.com/feed/rss/": {
 "etag": "",
-"lm": "Wed, 16 Dec 2026 07:50:15 GMT"
+"lm": "Mon, 21 Dec 2026 20:51:48 GMT"
 },
 "https://www.pocketgamer.biz/rss/": {
 "etag": "",
-"lm": "Fri, 18 Dec 2026 05:23:07 GMT"
+"lm": "Mon, 21 Dec 2026 23:52:56 GMT"
 },
 "https://www.searchenginejournal.com/feed/": {
 "etag": "",
-"lm": "Fri, 18 Dec 2026 05:40:32 GMT"
+"lm": "Tue, 22 Dec 2026 03:35:59 GMT"
 },
 "https://www.smashingmagazine.com/feed/": {
-"etag": "\"add86e37f9c9951c6c1f811053953a7c-ssl\"",
+"etag": "\"28242b8b4e7d4e1db571975b851fe1da-ssl\"",
 "lm": ""
 },
 "https://www.whitecoatinvestor.com/feed/": {
-"etag": "\"a3a8696115a77672eefa09de26b69c29\"",
-"lm": "Fri, 18 Dec 2026 00:53:19 GMT"
+"etag": "\"684be89450b0dc10d150cb4edf5ebc1d\"",
+"lm": "Tue, 22 Dec 2026 04:10:40 GMT"
 }
 }
