@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "generated": "2026-12-22T06:21:08Z",
+ "generated": "2026-12-22T06:53:03Z",
  "articles": [
   {
    "title": "Upload your agent logs to accelerate open-source LLM research",
@@ -9,8 +9,8 @@
    "published": "2026-12-21T19:52:37Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 621,
-   "comments": 233,
+   "points": 638,
+   "comments": 238,
    "engagement": 1.0,
    "topic_by": "keyword",
    "id": "71764760ee",
@@ -59,7 +59,7 @@
    "published": "2026-12-21T17:27:26Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 300,
+   "points": 302,
    "comments": 382,
    "engagement": 1.0,
    "topic_by": "none",
@@ -69,6 +69,11 @@
     "ai"
    ],
    "summary_by": "none",
+   "img": "img/939cd7a9557cb7a1.webp",
+   "img_credit": "Department of Agriculture. Forest Service. 7/1/1905 · Public domain · Wikimedia Commons",
+   "img_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Equipment-_Range_Improvement_-_All_States_-_DPLA_-_f8fe7054fb847c6d7ab5e98c083c7f5b.jpg/960px-Equipment-_Range_Improvement_-_All_States_-_DPLA_-_f8fe7054fb847c6d7ab5e98c083c7f5b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_w": 640,
+   "img_h": 360,
    "sid": "4360dd8480",
    "status": "new",
    "rev": 0,
@@ -285,8 +290,8 @@
    "published": "2026-12-21T19:36:02Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 1107,
-   "comments": 1244,
+   "points": 1125,
+   "comments": 1253,
    "engagement": 1.0,
    "topic_by": "none",
    "id": "4600b918ad",
@@ -313,7 +318,7 @@
    "published": "2026-12-21T20:45:25Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 787,
+   "points": 790,
    "comments": 4,
    "engagement": 1.0,
    "topic_by": "none",
@@ -605,6 +610,34 @@
    "since": "2026-12-22T06:17:24Z"
   },
   {
+   "title": "Vending-Bench 3",
+   "url": "https://andonlabs.com/evals/vending-bench-3",
+   "summary": "A benchmark for measuring how well AI models run a business over long time horizons.",
+   "published": "2026-12-19T02:07:57Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 133,
+   "comments": 41,
+   "engagement": 0.865,
+   "topic_by": "none",
+   "id": "4f978f281e",
+   "topics": [],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "meta",
+   "img": "img/a481914f9a32fdd6.webp",
+   "img_via": "og",
+   "img_remote": "https://andonlabs.com/og_vend_3.webp",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "4f978f281e",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
    "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
    "url": "https://news.ycombinator.com/item?id=50983558",
    "summary": "",
@@ -624,34 +657,6 @@
    ],
    "summary_by": "none",
    "sid": "efa04a3b73",
-   "status": "new",
-   "rev": 0,
-   "first_seen": "2026-12-22T06:17:24Z",
-   "since": "2026-12-22T06:17:24Z"
-  },
-  {
-   "title": "Vending-Bench 3",
-   "url": "https://andonlabs.com/evals/vending-bench-3",
-   "summary": "A benchmark for measuring how well AI models run a business over long time horizons.",
-   "published": "2026-12-19T02:07:57Z",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "points": 124,
-   "comments": 40,
-   "engagement": 0.856,
-   "topic_by": "none",
-   "id": "4f978f281e",
-   "topics": [],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "meta",
-   "img": "img/a481914f9a32fdd6.webp",
-   "img_via": "og",
-   "img_remote": "https://andonlabs.com/og_vend_3.webp",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "4f978f281e",
    "status": "new",
    "rev": 0,
    "first_seen": "2026-12-22T06:17:24Z",
@@ -797,9 +802,9 @@
    "published": "2026-12-21T23:26:51Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 51,
-   "comments": 47,
-   "engagement": 0.802,
+   "points": 52,
+   "comments": 48,
+   "engagement": 0.805,
    "topic_by": "keyword",
    "id": "fd10b9e160",
    "topics": [
@@ -830,7 +835,7 @@
   {
    "title": "Linux in the Land of LLMs [video]",
    "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
-   "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+   "summary": "Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.",
    "published": "2026-12-19T16:08:32Z",
    "source": "Hacker News",
    "source_id": "hn",
@@ -917,6 +922,29 @@
    "since": "2026-12-22T06:17:24Z"
   },
   {
+   "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+   "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+   "summary": "Prices and transactions that EU and UK venues must publish under MiFID II, collected from every venue we cover and served as plain JSON. No exchange contracts, free to redistribute and use…",
+   "published": "2026-12-21T08:55:01Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 86,
+   "comments": 12,
+   "engagement": 0.758,
+   "topic_by": "none",
+   "id": "33574f69e7",
+   "topics": [],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "meta",
+   "sid": "33574f69e7",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
    "title": "Personal data of 600k Belgians stolen in cyberattack on tax authority",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/",
    "summary": "Bij een cyberaanval op de Federale Overheidsdienst (FOD) Financiën zijn de persoonsgegevens van zo'n 600.000 Belgen buitgemaakt. Dat meldt de FOD zelf op zijn website. Het gaat onder meer om namen…",
@@ -964,29 +992,6 @@
    ],
    "summary_by": "meta",
    "sid": "3b0021cb16",
-   "status": "new",
-   "rev": 0,
-   "first_seen": "2026-12-22T06:17:24Z",
-   "since": "2026-12-22T06:17:24Z"
-  },
-  {
-   "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-   "url": "https://sparcero.com/apis/eu-uk-exchanges/",
-   "summary": "Prices and transactions that EU and UK venues must publish under MiFID II, collected from every venue we cover and served as plain JSON. No exchange contracts, free to redistribute and use…",
-   "published": "2026-12-21T08:55:01Z",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "points": 71,
-   "comments": 11,
-   "engagement": 0.731,
-   "topic_by": "none",
-   "id": "33574f69e7",
-   "topics": [],
-   "desks": [
-    "design"
-   ],
-   "summary_by": "meta",
-   "sid": "33574f69e7",
    "status": "new",
    "rev": 0,
    "first_seen": "2026-12-22T06:17:24Z",
@@ -1394,7 +1399,7 @@
    "img_remote": "https://img.youtube.com/vi/m_CXDoCtn1Q/maxresdefault.jpg",
    "img_w": 640,
    "img_h": 360,
-   "sid": "6d9e85c503",
+   "sid": "4054b79624",
    "status": "update",
    "rev": 2,
    "update_note": "Mới: 21",
@@ -1405,18 +1410,18 @@
      "d": "2026-12-18"
     },
     {
+     "sid": "6d9e85c503",
+     "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+     "d": "2026-12-15"
+    },
+    {
      "sid": "dcc27e5ec7",
      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
      "d": "2026-12-14"
-    },
-    {
-     "sid": "945658d8b6",
-     "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-     "d": "2026-12-14"
     }
    ],
-   "first_seen": "2026-12-15T19:42:56Z",
-   "since": "2026-12-22T06:21:08Z"
+   "first_seen": "2026-12-09T11:45:34Z",
+   "since": "2026-12-22T06:53:03Z"
   },
   {
    "title": "The Web Component (Datasette Advent Day 20)",
@@ -1438,7 +1443,7 @@
    "img_remote": "https://img.youtube.com/vi/-UymVrp2UnA/maxresdefault.jpg",
    "img_w": 640,
    "img_h": 360,
-   "sid": "6d9e85c503",
+   "sid": "4054b79624",
    "status": "update",
    "rev": 3,
    "update_note": "Mới: 20",
@@ -1449,18 +1454,18 @@
      "d": "2026-12-18"
     },
     {
+     "sid": "6d9e85c503",
+     "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+     "d": "2026-12-15"
+    },
+    {
      "sid": "dcc27e5ec7",
      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
      "d": "2026-12-14"
-    },
-    {
-     "sid": "945658d8b6",
-     "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-     "d": "2026-12-14"
     }
    ],
-   "first_seen": "2026-12-15T19:42:56Z",
-   "since": "2026-12-22T06:21:08Z"
+   "first_seen": "2026-12-09T11:45:34Z",
+   "since": "2026-12-22T06:53:03Z"
   },
   {
    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -1586,32 +1591,6 @@
    "since": "2026-12-18T05:41:21Z"
   },
   {
-   "title": "Piloting a speed limit on AI self-improvement",
-   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-   "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
-   "published": "2026-12-22T03:54:11Z",
-   "source": "Lobsters · ai",
-   "source_id": "lobsters-ai",
-   "img": "img/b0300cc070009267.webp",
-   "engagement": 0.0,
-   "topic_by": "none",
-   "id": "54e59e78cd",
-   "topics": [],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "meta",
-   "img_via": "og",
-   "img_remote": "https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "54e59e78cd",
-   "status": "new",
-   "rev": 0,
-   "first_seen": "2026-12-22T06:17:24Z",
-   "since": "2026-12-22T06:17:24Z"
-  },
-  {
    "title": "Is this a pigeon? (×300)",
    "url": "https://johnlian.net/posts/wingdex/",
    "summary": "How a weekend project turned into a homemade ML model, a reverse geocoder that only knows birding spots, and a USPTO Statement of Use.",
@@ -1680,6 +1659,32 @@
    "rev": 0,
    "first_seen": "2026-12-22T06:17:24Z",
    "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "A Cascaded Approach to Duplex Problems",
+   "url": "https://avartha.ai/blog/cascaded-approach-to-duplex/",
+   "summary": "Full-duplex speech models are winning on feel, but a cascade, decomposed along better lines, can listen, talk and act at once while staying programmable.",
+   "published": "2026-12-18T23:29:52Z",
+   "source": "Lobsters · ai",
+   "source_id": "lobsters-ai",
+   "img": "img/c49bd206cd7ac639.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "d874c8388b",
+   "topics": [],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "meta",
+   "img_via": "og",
+   "img_remote": "https://avartha.ai/assets/shared/social/post-cascaded-approach-to-duplex-ffe49d2e.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "d874c8388b",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:53:03Z",
+   "since": "2026-12-22T06:53:03Z"
   },
   {
    "title": "v2.1.355",
@@ -2674,7 +2679,7 @@
    "published": "2026-12-21T07:56:42Z",
    "source": "UX Collective",
    "source_id": "uxcollective",
-   "img": "",
+   "img": "img/52df16345210da15.webp",
    "engagement": 0.0,
    "topic_by": "keyword",
    "id": "5e5f47cbb4",
@@ -2686,6 +2691,9 @@
     "design"
    ],
    "summary_by": "excerpt",
+   "img_remote": "https://cdn-images-1.medium.com/max/1456/0*icprCXfZKKvl45uz.png",
+   "img_w": 640,
+   "img_h": 360,
    "sid": "5e5f47cbb4",
    "status": "new",
    "rev": 0,
@@ -4072,7 +4080,7 @@
   {
    "title": "Devine Lu Linvega - Computers in Amber | Øredev 2026",
    "url": "https://www.youtube.com/watch?v=LctBimd4ewk",
-   "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+   "summary": "Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.",
    "published": "2026-12-17T16:31:14Z",
    "source": "Lobsters · gamedev",
    "source_id": "lobsters-gamedev",
@@ -5127,7 +5135,7 @@
    "published": "2026-09-09T21:24:18Z",
    "source": "Backlinko",
    "source_id": "backlinko",
-   "img": "img/fcb30ef72a26c404.webp",
+   "img": "https://backlinko.com/app/uploads/2026/09/chrome-web-store-seoquake.png",
    "engagement": 0.0,
    "topic_by": "keyword",
    "id": "0b9065ca62",
@@ -5138,9 +5146,6 @@
     "marketing"
    ],
    "summary_by": "excerpt",
-   "img_remote": "https://backlinko.com/app/uploads/2026/09/chrome-web-store-seoquake.png",
-   "img_w": 640,
-   "img_h": 360,
    "sid": "0b9065ca62",
    "status": "repeat",
    "rev": 0,
@@ -5258,7 +5263,7 @@
     "url": "https://github.com/wrong-nebula/sculta",
     "title": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling…",
     "source": "GitHub",
-    "blurb": "3 cuộc thảo luận về Đồ hoạ & shader trong 30 ngày; sôi nhất trên GitHub (35455 điểm, 0 bình luận)."
+    "blurb": "3 cuộc thảo luận về Đồ hoạ & shader trong 30 ngày; sôi nhất trên GitHub (35475 điểm, 0 bình luận)."
    }
   ],
   "design": [
@@ -5335,7 +5340,7 @@
     "url": "https://github.com/nexu-io/opengame",
     "title": "nexu-io/opengame: The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex…",
     "source": "GitHub",
-    "blurb": "4 cuộc thảo luận về Agent & công cụ trong 30 ngày; sôi nhất trên GitHub (7423 điểm, 0 bình luận)."
+    "blurb": "4 cuộc thảo luận về Agent & công cụ trong 30 ngày; sôi nhất trên GitHub (7427 điểm, 0 bình luận)."
    },
    {
     "topic": "llm",
@@ -5344,7 +5349,7 @@
     "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
     "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning: Biosignal-guided reinforcement learning for LLM agents: offline organoid neural…",
     "source": "GitHub",
-    "blurb": "4 cuộc thảo luận về Mô hình ngôn ngữ trong 30 ngày; sôi nhất trên GitHub (1164 điểm, 0 bình luận)."
+    "blurb": "4 cuộc thảo luận về Mô hình ngôn ngữ trong 30 ngày; sôi nhất trên GitHub (1177 điểm, 0 bình luận)."
    },
    {
     "topic": "graphics",

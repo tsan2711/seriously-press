@@ -9,15 +9,15 @@
 },
 "https://alistapart.com/main/feed/": {
 "etag": "",
-"lm": "Tue, 22 Dec 2026 06:14:37 GMT"
+"lm": "Tue, 22 Dec 2026 05:24:24 GMT"
 },
 "https://awealthofcommonsense.com/feed/": {
 "etag": "\"8933dfab1df0e21617b3f5c92a36cb88\"",
 "lm": "Mon, 21 Dec 2026 13:00:40 GMT"
 },
 "https://backlinko.com/feed": {
-"etag": "W/\"d1f3f-1a29c682a0e\"",
-"lm": "Tue, 22 Dec 2026 06:20:01 GMT"
+"etag": "W/\"d1f3f-1a29c7f0814\"",
+"lm": "Tue, 22 Dec 2026 06:45:00 GMT"
 },
 "https://bair.berkeley.edu/blog/feed.xml": {
 "etag": "\"ac257-6632c7c3921e3\"",
@@ -32,7 +32,7 @@
 "lm": "Fri, 18 Dec 2026 18:47:17 GMT"
 },
 "https://deepmind.google/blog/rss.xml": {
-"etag": "\"kZkguw\"",
+"etag": "\"P7QX1A\"",
 "lm": ""
 },
 "https://github.com/anthropics/claude-code/releases.atom": {
@@ -48,16 +48,16 @@
 "lm": ""
 },
 "https://lobste.rs/t/ai.rss": {
-"etag": "\"dnr1jwjttccg-cpt\"",
-"lm": "Tue, 22 Dec 2026 06:18:13 GMT"
+"etag": "\"dnr28w0pmf9p-csu\"",
+"lm": "Tue, 22 Dec 2026 06:50:51 GMT"
 },
 "https://lobste.rs/t/design.rss": {
-"etag": "W/\"128b695341b2a5ed825a930b371bc2ac\"",
-"lm": ""
+"etag": "\"dnr27u4ancxi-bss\"",
+"lm": "Tue, 22 Dec 2026 06:49:29 GMT"
 },
 "https://lobste.rs/t/games.rss": {
-"etag": "W/\"4c9c977eeafdac60e3199622c7aaf198\"",
-"lm": ""
+"etag": "\"dnr28ne1bteg-cq7\"",
+"lm": "Tue, 22 Dec 2026 06:50:32 GMT"
 },
 "https://mobilegamer.biz/feed/": {
 "etag": "\"925832a3df06696fc8516975c8fa60ae\"",
@@ -93,7 +93,7 @@
 },
 "https://www.gamedeveloper.com/rss.xml": {
 "etag": "",
-"lm": "Tue, 22 Dec 2026 06:20:43 GMT"
+"lm": "Tue, 22 Dec 2026 06:52:35 GMT"
 },
 "https://www.gamesindustry.biz/feed": {
 "etag": "",
@@ -109,14 +109,14 @@
 },
 "https://www.pocketgamer.biz/rss/": {
 "etag": "",
-"lm": "Mon, 21 Dec 2026 23:52:14 GMT"
+"lm": "Mon, 21 Dec 2026 23:51:37 GMT"
 },
 "https://www.searchenginejournal.com/feed/": {
 "etag": "",
-"lm": "Tue, 22 Dec 2026 03:35:58 GMT"
+"lm": "Tue, 22 Dec 2026 03:35:57 GMT"
 },
 "https://www.smashingmagazine.com/feed/": {
-"etag": "\"28242b8b4e7d4e1db571975b851fe1da-ssl\"",
+"etag": "\"67c0c50dc8d6b77a4f3f4aff5e7019a4-ssl\"",
 "lm": ""
 },
 "https://www.whitecoatinvestor.com/feed/": {
