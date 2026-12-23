@@ -1,42 +1,42 @@
 {
 "https://80.lv/feed/": {
-"etag": "W/\"2a38-2zMm/lvRsFyV4V5AzTwLUpfbLFM\"",
+"etag": "W/\"2ca4-M+6/tGR5Cfsij5ybX/L6pyWCigU\"",
 "lm": ""
 },
 "https://ahrefs.com/blog/feed/": {
-"etag": "\"9995ba2c0a3d2bf464a3260a471705a0\"",
-"lm": "Mon, 21 Dec 2026 10:55:32 GMT"
+"etag": "\"3f174ec91a1dc24a6f11d7245b3f5c83\"",
+"lm": "Tue, 22 Dec 2026 16:12:58 GMT"
 },
 "https://alistapart.com/main/feed/": {
 "etag": "",
-"lm": "Tue, 22 Dec 2026 05:24:24 GMT"
+"lm": "Wed, 23 Dec 2026 06:14:02 GMT"
 },
 "https://awealthofcommonsense.com/feed/": {
-"etag": "\"8933dfab1df0e21617b3f5c92a36cb88\"",
-"lm": "Mon, 21 Dec 2026 13:00:40 GMT"
+"etag": "\"7118de0f94b123b21da8561b344db406\"",
+"lm": "Wed, 23 Dec 2026 02:31:40 GMT"
 },
 "https://backlinko.com/feed": {
-"etag": "W/\"d1f3f-1a29c7f0814\"",
-"lm": "Tue, 22 Dec 2026 06:45:00 GMT"
+"etag": "W/\"d1f3f-1a2a188cc07\"",
+"lm": "Wed, 23 Dec 2026 06:13:46 GMT"
 },
 "https://bair.berkeley.edu/blog/feed.xml": {
 "etag": "\"ac257-6632c7c3921e3\"",
 "lm": "Mon, 21 Dec 2026 22:36:14 GMT"
 },
 "https://collabfund.com/feed": {
-"etag": "\"6b22daf2-1a6bd\"",
-"lm": "Wed, 16 Dec 2026 18:39:46 GMT"
+"etag": "\"6b22daf3-1a6bd\"",
+"lm": "Wed, 16 Dec 2026 18:39:47 GMT"
 },
 "https://css-tricks.com/feed/": {
-"etag": "\"3e88ca4129c4c747ee07f5c7427687dc\"",
-"lm": "Fri, 18 Dec 2026 18:47:17 GMT"
+"etag": "\"403ecfba94e425f2048444d5a8d24020\"",
+"lm": "Tue, 22 Dec 2026 17:04:04 GMT"
 },
 "https://deepmind.google/blog/rss.xml": {
-"etag": "\"P7QX1A\"",
+"etag": "\"Ql9ASQ\"",
 "lm": ""
 },
 "https://github.com/anthropics/claude-code/releases.atom": {
-"etag": "W/\"06da345d6fb68b900367e01210d01e87\"",
+"etag": "W/\"a9e06c8af1ba69d1b51798e364b43bda\"",
 "lm": ""
 },
 "https://godotengine.org/rss.xml": {
@@ -48,32 +48,32 @@
 "lm": ""
 },
 "https://lobste.rs/t/ai.rss": {
-"etag": "\"dnr28w0pmf9p-csu\"",
-"lm": "Tue, 22 Dec 2026 06:50:51 GMT"
+"etag": "\"dnrw6sd1txhv-cmt\"",
+"lm": "Wed, 23 Dec 2026 06:18:40 GMT"
 },
 "https://lobste.rs/t/design.rss": {
-"etag": "\"dnr27u4ancxi-bss\"",
-"lm": "Tue, 22 Dec 2026 06:49:29 GMT"
+"etag": "W/\"128b695341b2a5ed825a930b371bc2ac\"",
+"lm": ""
 },
 "https://lobste.rs/t/games.rss": {
-"etag": "\"dnr28ne1bteg-cq7\"",
-"lm": "Tue, 22 Dec 2026 06:50:32 GMT"
+"etag": "W/\"4c9c977eeafdac60e3199622c7aaf198\"",
+"lm": ""
 },
 "https://mobilegamer.biz/feed/": {
-"etag": "\"925832a3df06696fc8516975c8fa60ae\"",
-"lm": "Mon, 21 Dec 2026 17:49:03 GMT"
+"etag": "\"c2d777ea4f517c6cc974645faffc5da6\"",
+"lm": "Tue, 22 Dec 2026 21:42:35 GMT"
 },
 "https://moz.com/feed": {
 "etag": "\"6144504e-1e78\"",
 "lm": "Fri, 17 Sep 2021 08:22:38 GMT"
 },
 "https://ofdollarsanddata.com/feed/": {
-"etag": "\"2d64c2b25c9c0a2211d72ff4811ac8bc\"",
-"lm": "Fri, 18 Dec 2026 12:17:32 GMT"
+"etag": "\"1de47fa2d15052e4acd3315a855989f3\"",
+"lm": "Tue, 22 Dec 2026 12:45:26 GMT"
 },
 "https://simonwillison.net/atom/everything/": {
 "etag": "",
-"lm": "Mon, 21 Dec 2026 23:59:32 GMT"
+"lm": "Tue, 22 Dec 2026 23:58:27 GMT"
 },
 "https://web.dev/feed.xml": {
 "etag": "",
@@ -89,15 +89,15 @@
 },
 "https://www.gamedev.net/rss/": {
 "etag": "",
-"lm": "Tue, 22 Dec 2026 05:03:48 GMT"
+"lm": "Wed, 23 Dec 2026 05:31:43 GMT"
 },
 "https://www.gamedeveloper.com/rss.xml": {
 "etag": "",
-"lm": "Tue, 22 Dec 2026 06:52:35 GMT"
+"lm": "Wed, 23 Dec 2026 06:19:26 GMT"
 },
 "https://www.gamesindustry.biz/feed": {
 "etag": "",
-"lm": "Mon, 21 Dec 2026 13:47:10 GMT"
+"lm": "Tue, 22 Dec 2026 11:00:00 GMT"
 },
 "https://www.mrmoneymustache.com/feed/": {
 "etag": "\"bbf685707e6694e3412fa8436122977f\"",
@@ -109,18 +109,18 @@
 },
 "https://www.pocketgamer.biz/rss/": {
 "etag": "",
-"lm": "Mon, 21 Dec 2026 23:51:37 GMT"
+"lm": "Tue, 22 Dec 2026 18:00:51 GMT"
 },
 "https://www.searchenginejournal.com/feed/": {
 "etag": "",
-"lm": "Tue, 22 Dec 2026 03:35:57 GMT"
+"lm": "Wed, 23 Dec 2026 05:15:08 GMT"
 },
 "https://www.smashingmagazine.com/feed/": {
-"etag": "\"67c0c50dc8d6b77a4f3f4aff5e7019a4-ssl\"",
+"etag": "\"d3efc43ee454eae0d896e69f2ccf09ff-ssl\"",
 "lm": ""
 },
 "https://www.whitecoatinvestor.com/feed/": {
-"etag": "\"684be89450b0dc10d150cb4edf5ebc1d\"",
-"lm": "Tue, 22 Dec 2026 04:10:40 GMT"
+"etag": "\"6d8c19737378f3f4cb313e88ef97838f\"",
+"lm": "Wed, 23 Dec 2026 03:49:06 GMT"
 }
 }
