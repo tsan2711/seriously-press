@@ -1,0 +1,5309 @@
+{
+ "date": "2026-12-24",
+ "generated": "2026-12-24T06:28:56Z",
+ "articles": [
+  {
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "url": "https://commontraces.org/",
+   "summary": "Real sessions with coding agents like Claude Code and Codex, shared by the people who ran them. Everything is CC0 (public domain) and free to download and train on.",
+   "published": "2026-12-21T19:52:37Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 943,
+   "comments": 267,
+   "engagement": 1.0,
+   "topic_by": "keyword",
+   "id": "71764760ee",
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai",
+    "gamedev",
+    "marketing"
+   ],
+   "summary_by": "meta",
+   "img": "img/a5c9e4269efee89c.webp",
+   "img_via": "og",
+   "img_remote": "https://commontraces.org/static/card.png?v=3bac05b832",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "71764760ee",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+   "url": "https://news.ycombinator.com/item?id=51016411",
+   "summary": "",
+   "published": "2026-12-23T00:28:03Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 819,
+   "comments": 108,
+   "engagement": 1.0,
+   "topic_by": "keyword",
+   "id": "1f2a872a86",
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai",
+    "design",
+    "marketing"
+   ],
+   "summary_by": "none",
+   "sid": "1f2a872a86",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+   "url": "https://github.com/erfanzar/inferrex",
+   "summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM - erfanzar/inferrax",
+   "published": "2026-12-23T13:43:24Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 316,
+   "comments": 96,
+   "engagement": 1.0,
+   "topic_by": "keyword",
+   "id": "caf11fb467",
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "meta",
+   "img": "img/09f3b43798ac34d3.webp",
+   "img_via": "host",
+   "img_remote": "https://opengraph.githubassets.com/1/erfanzar/inferrex",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "caf11fb467",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "7dfde11877",
+     "title": "Reflections on Rust in the LLM Age",
+     "d": "2026-11-21"
+    },
+    {
+     "sid": "71764760ee",
+     "title": "Upload your agent logs to accelerate open-source LLM research",
+     "d": "2026-12-22"
+    },
+    {
+     "sid": "65342eb83e",
+     "title": "Hugging Face's Local LLM Leaderboard",
+     "d": "2026-12-23"
+    }
+   ],
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "Anthropic is speedrunning the \"trust\" problem",
+   "url": "https://news.ycombinator.com/item?id=51010557",
+   "summary": "",
+   "published": "2026-12-22T18:00:00Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 351,
+   "comments": 185,
+   "engagement": 1.0,
+   "topic_by": "keyword",
+   "id": "7b480c9142",
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai",
+    "design"
+   ],
+   "summary_by": "none",
+   "sid": "7b480c9142",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+   "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+   "summary": "Not cool Claude, I'm just trying to audit the security of my own website",
+   "published": "2026-12-22T06:05:14Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 1747,
+   "comments": 522,
+   "engagement": 1.0,
+   "topic_by": "keyword",
+   "id": "6a204b9f7d",
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "meta",
+   "img_bad": [
+    "https://cdn.comentr.com/0150CPNGZR000000000C0MENTR/media/content_image/v1/42b92f4df503695e83c2046ac09566a3631b23db4276c2da5c6fb2dbefc01442.0H5NSXXKV3874VHFJTTPR4B631/p1-s4012x736/w1080.webp"
+   ],
+   "sid": "6a204b9f7d",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "Tell HN: Claude is stopping my everything",
+   "url": "https://news.ycombinator.com/item?id=51019938",
+   "summary": "",
+   "published": "2026-12-23T08:07:08Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 1597,
+   "comments": 722,
+   "engagement": 1.0,
+   "topic_by": "keyword",
+   "id": "1dbe473a80",
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai",
+    "marketing"
+   ],
+   "summary_by": "none",
+   "sid": "1dbe473a80",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "a3020c32e9",
+     "title": "Ask HN: Are you going to stop using Claude at work?",
+     "d": "2026-12-23"
+    },
+    {
+     "sid": "817f3317d1",
+     "title": "Claude Opus 5.6 requires data retention by default",
+     "d": "2026-12-23"
+    },
+    {
+     "sid": "7f261ffd79",
+     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+     "d": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "Ask HN: Where did you move to from Claude Code",
+   "url": "https://news.ycombinator.com/item?id=51002896",
+   "summary": "",
+   "published": "2026-12-22T07:21:28Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 1374,
+   "comments": 548,
+   "engagement": 1.0,
+   "topic_by": "keyword",
+   "id": "4df21df891",
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai",
+    "gamedev"
+   ],
+   "summary_by": "none",
+   "sid": "4df21df891",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "summary": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be …",
+   "published": "2026-12-22T00:09:39Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 716,
+   "comments": 116,
+   "engagement": 1.0,
+   "topic_by": "keyword",
+   "id": "7f261ffd79",
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai",
+    "marketing"
+   ],
+   "summary_by": "meta",
+   "img": "img/2f1dcb3d753c15f4.webp",
+   "img_via": "og",
+   "img_remote": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "7f261ffd79",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "Claude Opus 5.6 requires data retention by default",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "summary": "How data retention works with Opus 5.6 for businesses. Consumer plans don't change.",
+   "published": "2026-12-22T17:21:32Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 663,
+   "comments": 281,
+   "engagement": 1.0,
+   "topic_by": "keyword",
+   "id": "817f3317d1",
+   "topics": [
+    "llm",
+    "growth"
+   ],
+   "desks": [
+    "ai",
+    "marketing"
+   ],
+   "summary_by": "meta",
+   "img_bad": [
+    "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&h=1260&fit=crop"
+   ],
+   "sid": "817f3317d1",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+   "summary": "Claude 5.6 no longer guarantees structured JSON outputs. Moving past Claude 5.5 means paying for failed replies and hidden text, hitting new rate limits, and dealing with choppier streams in…",
+   "published": "2026-12-23T13:19:20Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 574,
+   "comments": 185,
+   "engagement": 1.0,
+   "topic_by": "keyword",
+   "id": "a1fa4feb96",
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "meta",
+   "img": "img/4a5f330769fa4028.webp",
+   "img_via": "og",
+   "img_remote": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-5.5-structured-output-guarantee-vs.-later-models-in-Anthropics-documentation.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "a1fa4feb96",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "a3020c32e9",
+     "title": "Ask HN: Are you going to stop using Claude at work?",
+     "d": "2026-12-23"
+    },
+    {
+     "sid": "817f3317d1",
+     "title": "Claude Opus 5.6 requires data retention by default",
+     "d": "2026-12-23"
+    },
+    {
+     "sid": "7f261ffd79",
+     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+     "d": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+   "published": "2026-12-21T01:30:52Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 569,
+   "comments": 137,
+   "engagement": 1.0,
+   "topic_by": "keyword",
+   "id": "5839646788",
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "meta",
+   "img": "img/6849f046a980298f.webp",
+   "img_via": "og",
+   "img_remote": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "5839646788",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "Ask HN: Are you going to stop using Claude at work?",
+   "url": "https://news.ycombinator.com/item?id=51010756",
+   "summary": "",
+   "published": "2026-12-22T18:13:58Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 528,
+   "comments": 532,
+   "engagement": 1.0,
+   "topic_by": "keyword",
+   "id": "a3020c32e9",
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "none",
+   "sid": "a3020c32e9",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+   "url": "https://news.ycombinator.com/item?id=51020354",
+   "summary": "",
+   "published": "2026-12-23T08:57:45Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 521,
+   "comments": 429,
+   "engagement": 1.0,
+   "topic_by": "none",
+   "id": "accfebce9b",
+   "topics": [],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "none",
+   "sid": "accfebce9b",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "Opus 5.6 and Sonnet 5.6",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "summary": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday…",
+   "published": "2026-12-21T19:36:02Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 1290,
+   "comments": 1394,
+   "engagement": 1.0,
+   "topic_by": "none",
+   "id": "4600b918ad",
+   "topics": [],
+   "desks": [
+    "marketing"
+   ],
+   "summary_by": "meta",
+   "img": "img/1bce5b3fb8a8f248.webp",
+   "img_via": "og",
+   "img_remote": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "4600b918ad",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "Tell HN: Upvote interesting stories on /newest",
+   "url": "https://news.ycombinator.com/item?id=51008888",
+   "summary": "",
+   "published": "2026-12-22T16:16:01Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 1017,
+   "comments": 119,
+   "engagement": 1.0,
+   "topic_by": "none",
+   "id": "cec3d1baed",
+   "topics": [],
+   "desks": [
+    "marketing"
+   ],
+   "summary_by": "none",
+   "sid": "cec3d1baed",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "Don't cancel your subscriptions, open-source your traces",
+   "url": "https://www.jonat.li/writing/share-your-traces",
+   "summary": "Canceling your Anthropic plan does little. Sharing your coding-agent traces publicly helps open labs close the data gap with frontier labs.",
+   "published": "2026-12-21T20:45:25Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 822,
+   "comments": 6,
+   "engagement": 1.0,
+   "topic_by": "none",
+   "id": "35bdac8c8c",
+   "topics": [],
+   "desks": [
+    "marketing"
+   ],
+   "summary_by": "meta",
+   "img_bad": [
+    "https://www.jonat.li/og?title=don%27t%20cancel%20your%20subscriptions%2C%20open-source%20your%20traces"
+   ],
+   "sid": "35bdac8c8c",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "We are entering the software singularity",
+   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+   "summary": "In 1948, the era of software began. Starting with machine code, we began to program by loading virtual instructions into a computer’s memory rather than using physical punch cards and switches as we…",
+   "published": "2026-12-22T00:22:44Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 588,
+   "comments": 866,
+   "engagement": 1.0,
+   "topic_by": "none",
+   "id": "e5f811cdf9",
+   "topics": [],
+   "desks": [
+    "marketing"
+   ],
+   "summary_by": "meta",
+   "sid": "e5f811cdf9",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+   "summary": "",
+   "published": "2026-12-21T01:45:19Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 193,
+   "comments": 137,
+   "engagement": 0.989,
+   "topic_by": "keyword",
+   "id": "d80f0a2b81",
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai",
+    "gamedev"
+   ],
+   "summary_by": "none",
+   "sid": "d80f0a2b81",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "Ask HN: AI Labs, are there adults in the room?",
+   "url": "https://news.ycombinator.com/item?id=51017485",
+   "summary": "",
+   "published": "2026-12-23T02:26:06Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 86,
+   "comments": 130,
+   "engagement": 0.941,
+   "topic_by": "none",
+   "id": "ca38dfe0e5",
+   "topics": [],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "none",
+   "sid": "ca38dfe0e5",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "Google confirms sign-in requirement for extensive search results",
+   "url": "https://www.androidauthority.com/google-search-account-comment-3747661/",
+   "summary": "Google has confirmed to Android Authority that it now requires users to sign in after the third page of results, citing 'spam and abuse.'",
+   "published": "2026-12-20T10:19:42Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 137,
+   "comments": 85,
+   "engagement": 0.922,
+   "topic_by": "none",
+   "id": "d4b2a640e1",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "meta",
+   "img": "img/2aa7796ab21eb826.webp",
+   "img_via": "og",
+   "img_remote": "https://www.androidauthority.com/wp-content/uploads/2024/05/Google-Search-on-Chromebook-stock-photo-2.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "d4b2a640e1",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "summary": "Compare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.",
+   "published": "2026-12-23T19:56:25Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 152,
+   "comments": 75,
+   "engagement": 0.919,
+   "topic_by": "keyword",
+   "id": "3ac06279d1",
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai",
+    "gamedev"
+   ],
+   "summary_by": "meta",
+   "img": "img/823fca18d201b3f8.webp",
+   "img_via": "og",
+   "img_remote": "https://e2b.dev/api/og?title=Firecracker%20vs.%20gVisor%20for%20AI%20Agent%20Sandboxes",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "3ac06279d1",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "30941bf49c",
+     "title": "Perplexity: The Browser in the Agent API",
+     "d": "2026-12-15"
+    },
+    {
+     "sid": "f8fce374fb",
+     "title": "Multi Agent Coordination Benchmark",
+     "d": "2026-11-22"
+    },
+    {
+     "sid": "0edab277d1",
+     "title": "Agent Harness: Definition",
+     "d": "2026-11-21"
+    }
+   ],
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
+   "url": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
+   "summary": "",
+   "published": "2026-12-20T17:35:58Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 91,
+   "comments": 102,
+   "engagement": 0.915,
+   "topic_by": "none",
+   "id": "dfb80b5f59",
+   "topics": [],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "none",
+   "sid": "dfb80b5f59",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "Anthropic's \"shadow company\" of AI agents",
+   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+   "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange…",
+   "published": "2026-12-23T20:58:30Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 94,
+   "comments": 83,
+   "engagement": 0.895,
+   "topic_by": "keyword",
+   "id": "ed787b9694",
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai",
+    "gamedev"
+   ],
+   "summary_by": "meta",
+   "img": "img/f7e99cd6869663b8.webp",
+   "img_via": "og",
+   "img_remote": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_agents-1200x678.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "ed787b9694",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "7f261ffd79",
+     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+     "d": "2026-12-22"
+    },
+    {
+     "sid": "7b480c9142",
+     "title": "Anthropic is speedrunning the \"trust\" problem",
+     "d": "2026-12-23"
+    },
+    {
+     "sid": "5839646788",
+     "title": "Anthropic to block Claude from being used to pretrain new AI models",
+     "d": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development/",
+   "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "published": "2026-12-21T14:21:10Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 58,
+   "comments": 99,
+   "engagement": 0.893,
+   "topic_by": "keyword",
+   "id": "f63c4d8b71",
+   "topics": [
+    "indie-games"
+   ],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "meta",
+   "img": "img/f15ed095e3662feb.webp",
+   "img_via": "og",
+   "img_remote": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "f63c4d8b71",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+   "url": "https://news.ycombinator.com/item?id=50983558",
+   "summary": "",
+   "published": "2026-12-21T00:30:04Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 122,
+   "comments": 48,
+   "engagement": 0.867,
+   "topic_by": "none",
+   "id": "efa04a3b73",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "none",
+   "sid": "efa04a3b73",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "An Update from the GameMaker Team",
+   "url": "https://gamemaker.io/en/blog/gamemaker-team-update",
+   "summary": "We want to share a difficult end-of-year update on the future of the GameMaker team.",
+   "published": "2026-12-21T23:26:51Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 58,
+   "comments": 57,
+   "engagement": 0.829,
+   "topic_by": "keyword",
+   "id": "fd10b9e160",
+   "topics": [
+    "game-engines"
+   ],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "meta",
+   "img": "img/40bf42e46af5921e.webp",
+   "img_via": "body",
+   "img_remote": "https://gamemaker.io/_next/image?url=https%3A%2F%2Fassets.gamemaker.io%2Fcontent%2FGM_Blog_111d7467d0.png&w=3840&q=75",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "fd10b9e160",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+   "url": "https://apollo.rokas.dev/",
+   "summary": "",
+   "published": "2026-12-22T14:07:34Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 74,
+   "comments": 37,
+   "engagement": 0.805,
+   "topic_by": "none",
+   "id": "363dd57357",
+   "topics": [],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "none",
+   "sid": "363dd57357",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "How long until CS professors start quitting?",
+   "url": "https://news.ycombinator.com/item?id=51017363",
+   "summary": "",
+   "published": "2026-12-23T02:15:53Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 29,
+   "comments": 54,
+   "engagement": 0.793,
+   "topic_by": "none",
+   "id": "bbf3cbf02c",
+   "topics": [],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "none",
+   "sid": "bbf3cbf02c",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "Show HN: I built an HTML tool that decodes HN comment history",
+   "url": "https://abixb.github.io/hindsight/",
+   "summary": "Look up a username to get every Hacker News comment in one place. Search them, see how they've changed, and download the lot. Runs in your browser.",
+   "published": "2026-12-21T00:43:56Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 48,
+   "comments": 34,
+   "engagement": 0.766,
+   "topic_by": "none",
+   "id": "5e7e481d86",
+   "topics": [],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "meta",
+   "sid": "5e7e481d86",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "Show HN: Cubicles",
+   "url": "https://karimmaassen.com/cubicles/",
+   "summary": "Slide rows and columns, line up colors and clear the board. Cubicles, a puzzle game by Karim Maassen.",
+   "published": "2026-12-23T11:58:33Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 52,
+   "comments": 25,
+   "engagement": 0.746,
+   "topic_by": "none",
+   "id": "b09a27de8a",
+   "topics": [],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "meta",
+   "sid": "b09a27de8a",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "Ask HN: How are you staying sane with Agentic coding?",
+   "url": "https://news.ycombinator.com/item?id=51028081",
+   "summary": "",
+   "published": "2026-12-23T19:56:05Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 36,
+   "comments": 32,
+   "engagement": 0.742,
+   "topic_by": "keyword",
+   "id": "59287a5918",
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai",
+    "gamedev"
+   ],
+   "summary_by": "none",
+   "sid": "59287a5918",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "d7185ea5b9",
+     "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+     "d": "2026-12-22"
+    },
+    {
+     "sid": "b22522d14a",
+     "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
+     "d": "2026-11-21"
+    },
+    {
+     "sid": "48c9e72016",
+     "title": "The Role of UX in Agentic Software Factories",
+     "d": "2026-11-21"
+    }
+   ],
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "Osaka Castle spent 266 years without a keep",
+   "url": "https://jivx.com/castles",
+   "summary": "Explore 202 Japanese castle sites. Compare construction, documented losses, and rebuilding on an interactive map and timeline.",
+   "published": "2026-12-22T11:33:43Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 59,
+   "comments": 10,
+   "engagement": 0.705,
+   "topic_by": "none",
+   "id": "6a94e5f03e",
+   "topics": [],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "meta",
+   "img": "img/570cc9b5b8fc5530.webp",
+   "img_via": "og",
+   "img_remote": "https://jivx.com/castles/opengraph-image?568c69f346da18f6",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "6a94e5f03e",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "OpenAI Halts AI Agents That Threw a 'Wedding' and Created a 'Daughter'",
+   "url": "https://www.wsj.com/tech/ai/openai-model-pause-72e3149b",
+   "summary": "",
+   "published": "2026-12-21T14:51:10Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 16,
+   "comments": 23,
+   "engagement": 0.666,
+   "topic_by": "keyword",
+   "id": "44e335ffce",
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai",
+    "gamedev"
+   ],
+   "summary_by": "none",
+   "sid": "44e335ffce",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "Ask HN: Is 2027 end of software engineering?",
+   "url": "https://news.ycombinator.com/item?id=51005825",
+   "summary": "",
+   "published": "2026-12-22T12:43:01Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 19,
+   "comments": 21,
+   "engagement": 0.664,
+   "topic_by": "none",
+   "id": "f5c41c4c3f",
+   "topics": [],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "none",
+   "sid": "f5c41c4c3f",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "Indie dev quits game development after $11 ChatGPT clone copies work",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community",
+   "summary": "Indie Developer decides to throw in the towel after a vibe coding enthusiast ripped off and shared a clone of the game they had spent five years developing and refining.",
+   "published": "2026-12-21T20:12:59Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 29,
+   "comments": 14,
+   "engagement": 0.653,
+   "topic_by": "keyword",
+   "id": "8673dec341",
+   "topics": [
+    "indie-games"
+   ],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "meta",
+   "img": "img/ad770fc41cccff45.webp",
+   "img_via": "og",
+   "img_remote": "https://cdn.mos.cms.futurecdn.net/4he2kBJWB8G4nS2s7bg8Db-1920-80.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "8673dec341",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "I though AI could build anything and I was happy to be wrong",
+   "url": "https://news.ycombinator.com/item?id=50984099",
+   "summary": "",
+   "published": "2026-12-21T01:39:26Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 20,
+   "comments": 18,
+   "engagement": 0.65,
+   "topic_by": "none",
+   "id": "0e34f6c3c4",
+   "topics": [],
+   "desks": [
+    "ai",
+    "design",
+    "gamedev"
+   ],
+   "summary_by": "none",
+   "sid": "0e34f6c3c4",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "Woolworths Executives Paid $1.4M in Cost-Cutting Bonuses Ahead of Cyber Attacks",
+   "url": "https://www.trackchangeson.com/p/woolworths-executives-paid-14m-in",
+   "summary": "Woolworths cut IT spending despite acknowledging elevated cyber risks, raising questions about executive incentives and the regulatory oversight of Australia’s critical infrastructure.",
+   "published": "2026-12-23T06:17:01Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 26,
+   "comments": 6,
+   "engagement": 0.589,
+   "topic_by": "none",
+   "id": "fe69f67f79",
+   "topics": [],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "meta",
+   "img": "img/e8ecf1a511edb4e9.webp",
+   "img_via": "og",
+   "img_remote": "https://substackcdn.com/image/fetch/$s_!cGrw!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3157e6ff-0705-4ab1-8405-311c51e1ac67_1200x800.jpeg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "fe69f67f79",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "Show HN: Jade – A local-first Markdown workspace for humans and AI agents",
+   "url": "https://github.com/ianchitdas/Jade",
+   "summary": "Jade is an AI-native desktop workspace that gives humans and AI agents a shared, persistent memory to collaborate without losing context. - ianchitdas/Jade",
+   "published": "2026-12-23T12:25:59Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 18,
+   "comments": 7,
+   "engagement": 0.562,
+   "topic_by": "keyword",
+   "id": "38da937341",
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai",
+    "gamedev"
+   ],
+   "summary_by": "meta",
+   "img": "img/c0b4376574ad31a5.webp",
+   "img_via": "host",
+   "img_remote": "https://opengraph.githubassets.com/1/ianchitdas/Jade",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "38da937341",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "LLMs Do Lossy Lookups",
+   "url": "https://ianbarber.blog/2026/12/21/llms-do-lossy-lookups/",
+   "summary": "In which we talk about how models have to learn how to store facts, but also where to store those facts.",
+   "published": "2026-12-22T09:04:40Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 23,
+   "comments": 3,
+   "engagement": 0.547,
+   "topic_by": "keyword",
+   "id": "696fbb0069",
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "meta",
+   "sid": "696fbb0069",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "The NDAA Collapsed, and Took the Encryption-Damaging Stop CSAM Act with It",
+   "url": "https://www.techdirt.com/2026/12/22/the-ndaa-collapsed-and-took-the-encryption-damaging-stop-csam-act-with-it/",
+   "summary": "Congress is closing down for the year, and despite multiple tries, the National Defense Authorization Act (NDAA) — the supposedly “must pass” bill to authorize the military — has failed…",
+   "published": "2026-12-22T17:58:53Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 26,
+   "comments": 1,
+   "engagement": 0.542,
+   "topic_by": "none",
+   "id": "33ff6cbfdd",
+   "topics": [],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "meta",
+   "img": "img/4fd03c697736ab9e.webp",
+   "img_via": "og",
+   "img_remote": "https://www.techdirt.com/wp-content/themes/techdirt/assets/images/techdirt-white-square.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "d7a4ae83f4",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-14T14:37:22Z",
+   "since": "2026-12-14T14:37:22Z"
+  },
+  {
+   "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
+   "summary": "",
+   "published": "2026-12-21T01:55:11Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 17,
+   "comments": 5,
+   "engagement": 0.536,
+   "topic_by": "keyword",
+   "id": "5865e6bc77",
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai",
+    "gamedev"
+   ],
+   "summary_by": "none",
+   "sid": "5865e6bc77",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "Curling Particles – Procedural GPU Patterns",
+   "url": "https://catlikecoding.com/godot/procedural-gpu-patterns/12-curling-particles/",
+   "summary": "A written Godot tutorial about curling particles.",
+   "published": "2026-12-21T23:23:01Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 24,
+   "comments": 0,
+   "engagement": 0.518,
+   "topic_by": "keyword",
+   "id": "4e44f3c8bd",
+   "topics": [
+    "graphics"
+   ],
+   "desks": [
+    "design",
+    "gamedev"
+   ],
+   "summary_by": "meta",
+   "img": "img/dcf9489db74a9d5c.webp",
+   "img_via": "og",
+   "img_remote": "https://catlikecoding.com/godot/procedural-gpu-patterns/12-curling-particles/banner.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "4e44f3c8bd",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides Across 15 LLMs",
+   "url": "https://arxiv.org/abs/2612.03914",
+   "summary": "When a business user gives a language model a lawful, clear work order -- drafting negotiated payment terms, writing an HR policy, or updating an internal API -- the model should either write what…",
+   "published": "2026-12-22T22:41:02Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 20,
+   "comments": 1,
+   "engagement": 0.504,
+   "topic_by": "keyword",
+   "id": "aa117b6e9c",
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "meta",
+   "sid": "aa117b6e9c",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+   "summary": "METR researchers embedded at Anthropic investigated misalignment in Anthropic's models, looking for the most severe misaligned actions the models would plausibly take in realistic situations.",
+   "published": "2026-12-23T20:41:44Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 20,
+   "comments": 1,
+   "engagement": 0.504,
+   "topic_by": "keyword",
+   "id": "452bbd84dc",
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai",
+    "design"
+   ],
+   "summary_by": "meta",
+   "img": "img/e56445b4c8e21ff8.webp",
+   "img_via": "og",
+   "img_remote": "https://metr.org/assets/images/anthropic-alignment-assessment/share-card.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "452bbd84dc",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "7f261ffd79",
+     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+     "d": "2026-12-22"
+    },
+    {
+     "sid": "7b480c9142",
+     "title": "Anthropic is speedrunning the \"trust\" problem",
+     "d": "2026-12-23"
+    },
+    {
+     "sid": "5839646788",
+     "title": "Anthropic to block Claude from being used to pretrain new AI models",
+     "d": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "Hugging Face's Local LLM Leaderboard",
+   "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+   "summary": "Quants and fine-tunes of open models on agentic benchmarks",
+   "published": "2026-12-22T21:33:48Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 17,
+   "comments": 0,
+   "engagement": 0.465,
+   "topic_by": "keyword",
+   "id": "65342eb83e",
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "meta",
+   "img_bad": [
+    "https://cdn-thumbnails.huggingface.co/social-thumbnails/spaces/OpenEvals/local-llm-leaderboard.png"
+   ],
+   "sid": "65342eb83e",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "Datasette Edit (Datasette Advent Day 23)",
+   "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+   "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette…",
+   "published": "2026-12-23T23:55:15Z",
+   "source": "Simon Willison",
+   "source_id": "simonw",
+   "img": "https://img.youtube.com/vi/gC27QLuCSAA/maxresdefault.jpg",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "0ab801a7b3",
+   "topics": [],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "sid": "4054b79624",
+   "status": "update",
+   "rev": 4,
+   "update_note": "Mới: 23",
+   "related": [
+    {
+     "sid": "90ff707464",
+     "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+     "d": "2026-12-23"
+    },
+    {
+     "sid": "006edd3580",
+     "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+     "d": "2026-12-18"
+    },
+    {
+     "sid": "6d9e85c503",
+     "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+     "d": "2026-12-15"
+    }
+   ],
+   "first_seen": "2026-12-09T11:45:34Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "Quoting Boris Cherny",
+   "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+   "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I…",
+   "published": "2026-12-23T10:29:47Z",
+   "source": "Simon Willison",
+   "source_id": "simonw",
+   "img": "",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "159039f440",
+   "topics": [
+    "llm",
+    "game-marketing",
+    "agents"
+   ],
+   "desks": [
+    "ai",
+    "gamedev",
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "sid": "159039f440",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "cc61d6e214",
+     "title": "Quoting Artificial Analysis",
+     "d": "2026-12-22"
+    },
+    {
+     "sid": "b8e1839046",
+     "title": "Quoting Levent Alpöge",
+     "d": "2026-11-21"
+    },
+    {
+     "sid": "81ce5b24dd",
+     "title": "Quoting Ravi Vakil",
+     "d": "2026-11-21"
+    }
+   ],
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+   "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+   "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it…",
+   "published": "2026-12-22T23:58:27Z",
+   "source": "Simon Willison",
+   "source_id": "simonw",
+   "img": "img/830f7b38349336cc.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "90ff707464",
+   "topics": [],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://img.youtube.com/vi/37mhB09h6E4/maxresdefault.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "90ff707464",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "datasette-export-database 0.3a3",
+   "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+   "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this…",
+   "published": "2026-12-22T23:57:20Z",
+   "source": "Simon Willison",
+   "source_id": "simonw",
+   "img": "",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "2b54b79156",
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "excerpt",
+   "sid": "2b54b79156",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "summary": "A Blog post by Liquid AI on Hugging Face",
+   "published": "2026-12-21T18:12:39Z",
+   "source": "Hugging Face Blog",
+   "source_id": "huggingface",
+   "img": "",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "a1a890e0b6",
+   "topics": [],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "meta",
+   "sid": "a1a890e0b6",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "summary": "",
+   "published": "2026-12-21T17:08:49Z",
+   "source": "Hugging Face Blog",
+   "source_id": "huggingface",
+   "img": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "d7185ea5b9",
+   "topics": [
+    "agents",
+    "prompting"
+   ],
+   "desks": [
+    "ai",
+    "gamedev"
+   ],
+   "summary_by": "none",
+   "img_via": "og",
+   "sid": "d7185ea5b9",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+   "published": "2026-12-18T00:00:00Z",
+   "source": "Hugging Face Blog",
+   "source_id": "huggingface",
+   "img": "img/f9d90cbdcc063e16.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "2bce7c1a02",
+   "topics": [
+    "agents",
+    "llm",
+    "ai-research"
+   ],
+   "desks": [
+    "ai",
+    "gamedev"
+   ],
+   "summary_by": "meta",
+   "img_via": "og",
+   "img_remote": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "2bce7c1a02",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "summary": "",
+   "published": "2026-12-17T19:24:18Z",
+   "source": "Hugging Face Blog",
+   "source_id": "huggingface",
+   "img": "img/00e491929f741780.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "826ff95d40",
+   "topics": [],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "none",
+   "img_via": "og",
+   "img_remote": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/u2YP8FnS0RgYVvNUfoFPG.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "826ff95d40",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-18T05:41:21Z",
+   "since": "2026-12-18T05:41:21Z"
+  },
+  {
+   "title": "tufazip: Learning to Compress a Billion Bytes of Wikipedia",
+   "url": "https://tufalabs.ai/research/tufazip/",
+   "summary": "Compressing one billion bytes of Wikipedia into 105.39 MB with a Transformer that learns online and an offline trained initialization.",
+   "published": "2026-12-22T22:25:31Z",
+   "source": "Lobsters · ai",
+   "source_id": "lobsters-ai",
+   "img": "img/0df961a13d6f3cfa.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "1d65f28325",
+   "topics": [],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "meta",
+   "img_via": "og",
+   "img_remote": "https://tufalabs.ai/assets/og/research-tufazip.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "1d65f28325",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "Proofs and Prompts",
+   "url": "https://proofsandprompts.com/",
+   "summary": "",
+   "published": "2026-12-22T16:44:21Z",
+   "source": "Lobsters · ai",
+   "source_id": "lobsters-ai",
+   "img": "img/3c7d1fe1bfb3ee56.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "f1c7c5f4a1",
+   "topics": [
+    "prompting"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "none",
+   "img_via": "og",
+   "img_remote": "https://i0.wp.com/proofsandprompts.com/wp-content/uploads/2026/12/pp-link-card-1200x630-1.png?fit=1200%2C630&ssl=1",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "f1c7c5f4a1",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "AI in programming languages theory: a position paper",
+   "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+   "summary": "",
+   "published": "2026-12-22T10:59:44Z",
+   "source": "Lobsters · ai",
+   "source_id": "lobsters-ai",
+   "img": "",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "8419cc7288",
+   "topics": [
+    "ai-research"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "none",
+   "sid": "8419cc7288",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "Investigating Pangram's false positives and building my own AI detector",
+   "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+   "summary": "",
+   "published": "2026-12-22T10:13:44Z",
+   "source": "Lobsters · ai",
+   "source_id": "lobsters-ai",
+   "img": "",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "aa348ae1e4",
+   "topics": [],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "none",
+   "sid": "aa348ae1e4",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "v2.1.358",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+   "summary": "What's changed Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf * , instead of asking or refusing",
+   "published": "2026-12-24T03:55:01Z",
+   "source": "Claude Code releases",
+   "source_id": "claude-code-releases",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "e66e91e636",
+   "topics": [],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "excerpt",
+   "img_bad": [
+    "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
+   ],
+   "img": "img/dcee0860553255f4.webp",
+   "img_via": "og",
+   "img_remote": "https://opengraph.githubassets.com/645daea17d8706a8f2c7d86743583b481cd5b644e29b83c17520bdd6e5dd84cc/anthropics/claude-code/releases/tag/v2.1.358",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "e66e91e636",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "v2.1.357",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+   "summary": "What's changed Bug fixes and reliability improvements",
+   "published": "2026-12-23T03:05:04Z",
+   "source": "Claude Code releases",
+   "source_id": "claude-code-releases",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "521a7ef8dc",
+   "topics": [],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "excerpt",
+   "img_bad": [
+    "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
+   ],
+   "img": "img/f34e0bdfb556b5ed.webp",
+   "img_via": "og",
+   "img_remote": "https://opengraph.githubassets.com/7c47be3efc312b6c2f97035ca757cc59d1a2d8b8e3d370cf101a21e4855611b2/anthropics/claude-code/releases/tag/v2.1.357",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "521a7ef8dc",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "v2.1.356",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+   "summary": "What's changed Bug fixes and reliability improvements",
+   "published": "2026-12-22T18:45:18Z",
+   "source": "Claude Code releases",
+   "source_id": "claude-code-releases",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "7d1b345bee",
+   "topics": [],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "excerpt",
+   "img_bad": [
+    "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
+   ],
+   "img": "img/9f7f73e45e7f9d6c.webp",
+   "img_via": "og",
+   "img_remote": "https://opengraph.githubassets.com/78e7bdda77eb153b01add59fc9c46f19e72a8709cc8c125dfab5bf115fb76703/anthropics/claude-code/releases/tag/v2.1.356",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "7d1b345bee",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "v2.1.355",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+   "summary": "What's changed Bug fixes and reliability improvements",
+   "published": "2026-12-22T05:55:45Z",
+   "source": "Claude Code releases",
+   "source_id": "claude-code-releases",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "27b1f68b20",
+   "topics": [],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "excerpt",
+   "img_bad": [
+    "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
+   ],
+   "img": "img/80f86e6516014119.webp",
+   "img_via": "og",
+   "img_remote": "https://opengraph.githubassets.com/d6b31175989ed0cf90f195ff78f0b04ee30016a85a368b98311c47baa57d98f7/anthropics/claude-code/releases/tag/v2.1.355",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "27b1f68b20",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "Animating worlds",
+   "url": "https://openai.com/index/animating-worlds",
+   "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "published": "2026-12-23T00:00:00Z",
+   "source": "OpenAI",
+   "source_id": "openai-news",
+   "img": "img/c23700fa24c68a26.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "47c8b33940",
+   "topics": [],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "47c8b33940",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "A Sonnet for Another Machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "published": "2026-12-23T00:00:00Z",
+   "source": "OpenAI",
+   "source_id": "openai-news",
+   "img": "img/84026583d3417a8e.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "11af01232a",
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai",
+    "gamedev"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "11af01232a",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "7f261ffd79",
+     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+     "d": "2026-12-22"
+    },
+    {
+     "sid": "cd8a3e5832",
+     "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+     "d": "2026-12-22"
+    },
+    {
+     "sid": "4474ad40f1",
+     "title": "Dynamic Weird Machine Programming",
+     "d": "2026-12-15"
+    }
+   ],
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "published": "2026-12-22T19:00:00Z",
+   "source": "OpenAI",
+   "source_id": "openai-news",
+   "img": "img/9f341205790a8c8b.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "aeb6ccc70b",
+   "topics": [
+    "llm",
+    "ai-research"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "aeb6ccc70b",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "published": "2026-12-22T12:00:00Z",
+   "source": "OpenAI",
+   "source_id": "openai-news",
+   "img": "img/295df8fda61e189e.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "c0efd3bb69",
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai",
+    "design"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "c0efd3bb69",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "Hardening Neural Networks for Space",
+   "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+   "summary": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware…",
+   "published": "2026-12-21T21:30:00Z",
+   "source": "Berkeley AI Research",
+   "source_id": "bair",
+   "img": "img/38cb0218a1f15f1f.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "324d29ff2f",
+   "topics": [],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://bair.berkeley.edu/static/blog/hardening-intelligence/image1.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "324d29ff2f",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "Learning Continually from Inference Compute",
+   "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+   "summary": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small…",
+   "published": "2026-12-21T20:54:00Z",
+   "source": "Berkeley AI Research",
+   "source_id": "bair",
+   "img": "img/1089a3cafb0b1017.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "b809d75988",
+   "topics": [],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://bair.berkeley.edu/static/blog/population-serving/card.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "b809d75988",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "BAIR at CDC 2026",
+   "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+   "summary": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley…",
+   "published": "2026-12-14T09:00:00Z",
+   "source": "Berkeley AI Research",
+   "source_id": "bair",
+   "img": "img/5560952daa4e2c66.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "1baf47a062",
+   "topics": [],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://bair.berkeley.edu/static/blog/bair-at-cdc-2026/cover-full.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "1baf47a062",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-15T19:42:56Z",
+   "since": "2026-12-15T19:42:56Z"
+  },
+  {
+   "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+   "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+   "summary": "Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We…",
+   "published": "2026-12-14T08:00:00Z",
+   "source": "Berkeley AI Research",
+   "source_id": "bair",
+   "img": "img/a1f80c1ffb7e7268.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "659e6e336b",
+   "topics": [],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://bair.berkeley.edu/static/blog/rosetta-neuron-scaling/og-image.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "659e6e336b",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-15T19:42:56Z",
+   "since": "2026-12-15T19:42:56Z"
+  },
+  {
+   "title": "Designing AI Recommendations Users Can Own",
+   "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+   "summary": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that…",
+   "published": "2026-12-22T13:00:00Z",
+   "source": "Smashing Magazine",
+   "source_id": "smashing",
+   "img": "img/3de262396be349d4.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "5c6eb5b979",
+   "topics": [
+    "ui-design"
+   ],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://files.smashing.media/articles/designing-ai-recommendations-users-can-own/1-p1-recommendation-two-ways.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "5c6eb5b979",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "The Accessibility Debt Of Vibe Coding",
+   "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+   "summary": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build…",
+   "published": "2026-12-17T08:00:00Z",
+   "source": "Smashing Magazine",
+   "source_id": "smashing",
+   "img": "img/d4457231ceaa7f56.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "e92f8f9a32",
+   "topics": [
+    "ux-design",
+    "ai-coding"
+   ],
+   "desks": [
+    "ai",
+    "design"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://files.smashing.media/articles/accessibility-debt-vibe-coding/1-code-accessibility-elements.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "e92f8f9a32",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-18T05:41:21Z",
+   "since": "2026-12-18T05:41:21Z"
+  },
+  {
+   "title": "Debugging Mobile Applications On Real Devices",
+   "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+   "summary": "A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for…",
+   "published": "2026-12-15T10:00:00Z",
+   "source": "Smashing Magazine",
+   "source_id": "smashing",
+   "img": "img/9efa72b6f3e6387d.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "8ed5142a81",
+   "topics": [],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "8ed5142a81",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-15T19:42:56Z",
+   "since": "2026-12-15T19:42:56Z"
+  },
+  {
+   "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
+   "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+   "summary": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where…",
+   "published": "2026-12-11T08:00:00Z",
+   "source": "Smashing Magazine",
+   "source_id": "smashing",
+   "img": "img/a8b1785444017511.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "bf519799a2",
+   "topics": [
+    "ui-design"
+   ],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/1-liquid-glass-announcement.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "bf519799a2",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-14T14:37:22Z",
+   "since": "2026-12-14T14:37:22Z"
+  },
+  {
+   "title": "Designed for a Dead Language",
+   "url": "https://alistapart.com/article/designed-for-a-dead-language/",
+   "summary": "Every language app in your pocket inherited a teaching method built for Latin. Understanding why that happened is a more useful design lesson than anything the apps themselves will teach you. In…",
+   "published": "2026-06-30T16:22:27Z",
+   "source": "A List Apart",
+   "source_id": "alistapart",
+   "img": "",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "2f14a68c30",
+   "topics": [],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "excerpt",
+   "sid": "2f14a68c30",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-11-24T23:21:16Z",
+   "since": "2026-11-24T23:21:16Z"
+  },
+  {
+   "title": "Good designers, bad websites: a proposal",
+   "url": "https://alistapart.com/article/good-designers-bad-websites-a-proposal/",
+   "summary": "I want to discuss accessibility because it is the most important thing for making websites. Other A List Apart articles give you innovation and insight. This article will give you homework. These are…",
+   "published": "2026-04-23T12:57:21Z",
+   "source": "A List Apart",
+   "source_id": "alistapart",
+   "img": "",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "0f9f1117c1",
+   "topics": [
+    "ux-design"
+   ],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "excerpt",
+   "sid": "0f9f1117c1",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-11-24T23:21:16Z",
+   "since": "2026-11-24T23:21:16Z"
+  },
+  {
+   "title": "Design for Amiability: Lessons from Vienna",
+   "url": "https://alistapart.com/article/design-for-amiability-lessons-from-vienna/",
+   "summary": "Today’s web is not always an amiable place. Sites greet you with a popover that demands assent to their cookie policy, and leave you with Taboola ads promising “One Weird Trick!” to cure your…",
+   "published": "2025-10-15T15:35:00Z",
+   "source": "A List Apart",
+   "source_id": "alistapart",
+   "img": "",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "b96c4ff634",
+   "topics": [],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "excerpt",
+   "sid": "b96c4ff634",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-11-24T23:21:16Z",
+   "since": "2026-11-24T23:21:16Z"
+  },
+  {
+   "title": "Design Dialects: Breaking the Rules, Not the System",
+   "url": "https://alistapart.com/article/design-dialects-breaking-the-rules-not-the-system/",
+   "summary": "“Language is not merely a set of unrelated sounds, clauses, rules, and meanings; it is a totally coherent system bound to context and behavior.” — Kenneth L. Pike The web has accents. So should our…",
+   "published": "2025-09-26T16:48:12Z",
+   "source": "A List Apart",
+   "source_id": "alistapart",
+   "img": "",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "a94ff5aa7e",
+   "topics": [],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "excerpt",
+   "sid": "a94ff5aa7e",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-11-24T23:21:16Z",
+   "since": "2026-11-24T23:21:16Z"
+  },
+  {
+   "title": "Top 10 UX Articles of 2026",
+   "url": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+   "summary": "These 10 user-experience articles published in 2026 were the most popular at launch.",
+   "published": "2026-12-18T18:00:00Z",
+   "source": "Nielsen Norman Group",
+   "source_id": "nngroup",
+   "img": "img/c8e32e9d4a5fd0a3.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "bae08606c0",
+   "topics": [
+    "ux-design",
+    "game-marketing"
+   ],
+   "desks": [
+    "design",
+    "gamedev",
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://media.nngroup.com/media/articles/opengraph_images/articlesopengraph_imagesTop_10_Articles_2026.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "bae08606c0",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "Top 10 UX Study Guides and Glossaries: 2026 Edition",
+   "url": "https://www.nngroup.com/articles/top-guides-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+   "summary": "The study guides and glossaries that were most popular in 2026",
+   "published": "2026-12-11T18:00:00Z",
+   "source": "Nielsen Norman Group",
+   "source_id": "nngroup",
+   "img": "img/20c0fc51fc61348a.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "898756586a",
+   "topics": [
+    "ux-design"
+   ],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://media.nngroup.com/media/articles/opengraph_images/Glossaries_2026_sfPaCy6.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "898756586a",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-14T14:37:22Z",
+   "since": "2026-12-14T14:37:22Z"
+  },
+  {
+   "title": "AI for UX: Getting Started with 6 Core Proficiencies",
+   "url": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+   "summary": "Frequent AI use doesn’t guarantee skilled use. Building these 6 proficiencies will help you get real value from AI in your UX work.",
+   "published": "2026-12-11T18:00:00Z",
+   "source": "Nielsen Norman Group",
+   "source_id": "nngroup",
+   "img": "img/42953f43e25e0882.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "8aa4f3ca0f",
+   "topics": [
+    "ux-design"
+   ],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://media.nngroup.com/media/articles/opengraph_images/AI_for_UX__Getting_Started_with_6_Core_Proficiencies.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "8aa4f3ca0f",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-14T14:37:22Z",
+   "since": "2026-12-14T14:37:22Z"
+  },
+  {
+   "title": "UX Conference March Announced (Mar 15 - Mar 26)",
+   "url": "https://www.nngroup.com/training/march/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+   "summary": "Take up to 5 in-depth training courses, teaching user experience best practices for successful design. Training focused on long-lasting skills for UX professionals. March 15 - March 26, 2026.",
+   "published": "2026-12-08T06:58:29Z",
+   "source": "Nielsen Norman Group",
+   "source_id": "nngroup",
+   "img": "img/6b5ab07fe0732304.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "f84dcc8df7",
+   "topics": [
+    "ux-design"
+   ],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://media.nngroup.com/media/events/opengraph_images/March_2027_LOT_Social_Card.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "96aa9af75e",
+   "status": "repeat",
+   "rev": 1,
+   "first_seen": "2026-11-21T22:25:35Z",
+   "since": "2026-12-09T11:45:34Z"
+  },
+  {
+   "title": "Oxygen Labs Project Experimenting With New KDE Styling Concepts",
+   "url": "https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling",
+   "summary": "Oxygen Labs is a new umbrella project hosted by KDE for experimental Oxygen-related desktop work",
+   "published": "2026-12-20T17:10:14Z",
+   "source": "Lobsters · design",
+   "source_id": "lobsters-design",
+   "img": "img/29b2e9e56b36aa60.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "db922ee133",
+   "topics": [],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "meta",
+   "img_via": "og",
+   "img_remote": "https://www.phoronix.net/image.php?id=2026&image=oxygen_labs_1",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "db922ee133",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "The idea was so cool, I just had to try it",
+   "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
+   "summary": "",
+   "published": "2026-12-20T14:13:15Z",
+   "source": "Lobsters · design",
+   "source_id": "lobsters-design",
+   "img": "img/42952c7c3d31ec27.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "f4d6028560",
+   "topics": [],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "none",
+   "img_via": "og",
+   "img_remote": "https://unsung.aresluna.org/_media/the-idea-was-so-cool-i-just-had-to-try-it/ogimage.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "f4d6028560",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "Feed readers have design issues",
+   "url": "https://dynomight.net/feed-readers/",
+   "summary": "",
+   "published": "2026-12-16T21:10:20Z",
+   "source": "Lobsters · design",
+   "source_id": "lobsters-design",
+   "img": "img/d738188a325b1547.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "86423bdb1c",
+   "topics": [],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "none",
+   "img_via": "og",
+   "img_remote": "https://dynomight.net/img/feed-readers/morgen-p%C3%A5-promenade.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "86423bdb1c",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-17T06:16:01Z",
+   "since": "2026-12-17T06:16:01Z"
+  },
+  {
+   "title": "PSA: Upcoming changes to default text format in Qt",
+   "url": "https://www.qt.io/blog/psa-upcoming-changes-to-default-text-format-in-qt",
+   "summary": "Description/justficiation of upcoming change in Qt 6.14 will change the default text format in Qt components, requiring action from application developers.",
+   "published": "2026-12-15T13:58:30Z",
+   "source": "Lobsters · design",
+   "source_id": "lobsters-design",
+   "img": "img/e5ae35fa827c4f94.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "8aeabebb10",
+   "topics": [],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "meta",
+   "img_via": "og",
+   "img_remote": "https://www.qt.io/hubfs/Skjermbilde%202026-12-15%20081035.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "8aeabebb10",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-15T19:42:56Z",
+   "since": "2026-12-15T19:42:56Z"
+  },
+  {
+   "title": "What’s !important Newsletter #24",
+   "url": "https://css-tricks.com/newsletter/whats-important-24/",
+   "summary": "This is it — the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to…",
+   "published": "2026-12-22T15:29:10Z",
+   "source": "CSS-Tricks",
+   "source_id": "css-tricks",
+   "img": "img/7c92ca7b9a5ab00d.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "8feeed9a1f",
+   "topics": [
+    "ui-design"
+   ],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://css-tricks.com/wp-content/uploads/2026/12/1.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "2023bad9f4",
+   "status": "repeat",
+   "rev": 1,
+   "first_seen": "2026-12-09T11:45:34Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "Remixable Scrollytelling With Animation Timelines",
+   "url": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+   "summary": "A choose-your-own story that's as personal — or technical — as you want. Remixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks . You should…",
+   "published": "2026-12-16T15:12:41Z",
+   "source": "CSS-Tricks",
+   "source_id": "css-tricks",
+   "img": "img/ee1119ea2897028b.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "16ac8d8e24",
+   "topics": [
+    "ui-design"
+   ],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://css-tricks.com/wp-content/uploads/2026/12/scrollytwelling-remix.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "16ac8d8e24",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-17T06:16:01Z",
+   "since": "2026-12-17T06:16:01Z"
+  },
+  {
+   "title": "frame-sizing",
+   "url": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+   "summary": "The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document. frame-sizing originally handwritten and published with love on CSS-Tricks . You…",
+   "published": "2026-12-15T14:50:05Z",
+   "source": "CSS-Tricks",
+   "source_id": "css-tricks",
+   "img": "img/30a635111860058e.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "36c8416f42",
+   "topics": [
+    "ui-design"
+   ],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "body",
+   "img_remote": "https://css-tricks.com/wp-content/uploads/2026/12/s_E77FE8FB812CF20852B6F98D409D31827B709B8C3CD4298F15A395838524F5A7_1792995711214_frame-sizing.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "36c8416f42",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-15T19:42:56Z",
+   "since": "2026-12-15T19:42:56Z"
+  },
+  {
+   "title": "Clarifying random() Cache",
+   "url": "https://css-tricks.com/css-random-cache/",
+   "summary": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet…",
+   "published": "2026-12-14T14:48:55Z",
+   "source": "CSS-Tricks",
+   "source_id": "css-tricks",
+   "img": "img/e81282bb3aa8a7c0.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "a5e740003f",
+   "topics": [
+    "ui-design"
+   ],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://css-tricks.com/wp-content/uploads/2026/11/dice-cube.webp",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "a5e740003f",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-15T19:42:56Z",
+   "since": "2026-12-15T19:42:56Z"
+  },
+  {
+   "title": "The year AI made us rethink what designers actually do",
+   "url": "https://uxdesign.cc/design-wrapped-2026-the-year-ai-made-us-rethink-what-designers-actually-do-90dae56edefe?source=rss----138adf9c44c---4",
+   "summary": "An honest look back at a year of intelligent interfaces, the unexpected return of craft, a changing job market, and what it all means for designers heading into 2027. Every December, Spotify reminds…",
+   "published": "2026-12-23T21:29:15Z",
+   "source": "UX Collective",
+   "source_id": "uxcollective",
+   "img": "img/2e924cea45a52e2f.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "ee489d6bba",
+   "topics": [
+    "ui-design"
+   ],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://cdn-images-1.medium.com/max/1024/1*DLFxDv4fr5pPUU3l-PvgGA.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "ee489d6bba",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "How to get an design approved that still holds two weeks later",
+   "url": "https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4",
+   "summary": "Continue reading on UX Collective »",
+   "published": "2026-12-22T22:26:46Z",
+   "source": "UX Collective",
+   "source_id": "uxcollective",
+   "img": "https://cdn-images-1.medium.com/max/2600/1*-Nn6TGz_dOOgFH9xuEqHDw.jpeg",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "0cf745e71d",
+   "topics": [
+    "ux-design"
+   ],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "excerpt",
+   "sid": "0cf745e71d",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "How to survive (and thrive) in content in 2027",
+   "url": "https://uxdesign.cc/how-to-survive-and-thrive-in-content-in-2027-d7825f38724c?source=rss----138adf9c44c---4",
+   "summary": "Becoming a more successful writer next year will have little to do with writing. Here’s a plan, and a little help from Aristotle. Continue reading on UX Collective »",
+   "published": "2026-12-22T22:25:09Z",
+   "source": "UX Collective",
+   "source_id": "uxcollective",
+   "img": "https://cdn-images-1.medium.com/max/2600/1*43QQ_Sf0SwTbWfjXGt9DaQ.png",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "4c07fc04da",
+   "topics": [
+    "ux-design"
+   ],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "excerpt",
+   "sid": "4c07fc04da",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "Goodbye Arc",
+   "url": "https://uxdesign.cc/goodbye-arc-069510a6d25a?source=rss----138adf9c44c---4",
+   "summary": "Why the little details made Arc feel like mine The Browser Company announced that Arc for Mac and Windows will stop working on today, 22 December 2026. I started using Arc 4 years ago. When I sat…",
+   "published": "2026-12-22T22:23:53Z",
+   "source": "UX Collective",
+   "source_id": "uxcollective",
+   "img": "img/78c36982e5c0fbd5.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "dde128df4b",
+   "topics": [],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://cdn-images-1.medium.com/max/1024/0*vw5R5DXq_Z3NhhTO.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "dde128df4b",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "New to the web platform in November",
+   "url": "https://web.dev/blog/web-platform-11-2026?hl=en",
+   "summary": "Discover some of the interesting features that have landed in stable and beta web browsers during November 2026.",
+   "published": "2026-12-14T08:00:00Z",
+   "source": "web.dev",
+   "source_id": "web-dev",
+   "img": "img/d8a7e4f94b50c9bf.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "f826e5323e",
+   "topics": [],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://web.dev/static/blog/web-platform-11-2026/image/cover.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "f826e5323e",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-15T19:42:56Z",
+   "since": "2026-12-15T19:42:56Z"
+  },
+  {
+   "title": "New to the web platform in October",
+   "url": "https://web.dev/blog/web-platform-10-2026?hl=en",
+   "summary": "Discover some of the interesting features that have landed in stable and beta web browsers during October 2026.",
+   "published": "2026-11-02T08:00:00Z",
+   "source": "web.dev",
+   "source_id": "web-dev",
+   "img": "img/b53e48f5bbbb044f.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "745d5e617c",
+   "topics": [],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://web.dev/static/blog/web-platform-10-2026/hero.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "745d5e617c",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-15T19:42:56Z",
+   "since": "2026-12-15T19:42:56Z"
+  },
+  {
+   "title": "Experimental soft navigation metrics now available in CrUX",
+   "url": "https://web.dev/blog/crux-experimental-soft-navs?hl=en",
+   "summary": "Learn about the new experimental soft navigation metrics in CrUX and how they will impact your Core Web Vital metrics.",
+   "published": "2026-10-13T07:00:00Z",
+   "source": "web.dev",
+   "source_id": "web-dev",
+   "img": "img/2dc1d7fd770ee4a3.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "9c126be027",
+   "topics": [],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://web.dev/static/blog/crux-experimental-soft-navs/images/hero.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "9c126be027",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-15T19:42:56Z",
+   "since": "2026-12-15T19:42:56Z"
+  },
+  {
+   "title": "New to the web platform in September",
+   "url": "https://web.dev/blog/web-platform-09-2026?hl=en",
+   "summary": "Discover some of the interesting features that have landed in stable and beta web browsers during September 2026.",
+   "published": "2026-10-02T07:00:00Z",
+   "source": "web.dev",
+   "source_id": "web-dev",
+   "img": "img/eb7f20f70d3bb47a.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "efb9381f0c",
+   "topics": [],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://web.dev/static/blog/web-platform-09-2026/hero.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "efb9381f0c",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-11-23T15:10:14Z",
+   "since": "2026-11-23T15:10:14Z"
+  },
+  {
+   "title": "Accessibility is 'blind people'",
+   "url": "https://a11yproject.com/posts/accessibility-is-blind-people/",
+   "summary": "Accessibility is often viewed as making your site work on screen readers. In reality, web accessibility is a subset of User Experience (UX) focused on making your websites usable by the widest range…",
+   "published": "2013-01-11T00:00:00Z",
+   "source": "The A11Y Project",
+   "source_id": "a11y-project",
+   "img": "img/781c25c14eac1953.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "cfccb92169",
+   "topics": [
+    "ux-design"
+   ],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://a11yproject.com/img/social/og-image-home.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "cfccb92169",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-11-23T15:10:14Z",
+   "since": "2026-11-23T15:10:14Z"
+  },
+  {
+   "title": "Navigate using just your keyboard",
+   "url": "https://a11yproject.com/posts/navigate-using-just-your-keyboard/",
+   "summary": "Testing your site for keyboard navigation will help ensure that keyboard users can access your site. As a bonus, sites that can be navigated with a keyboard are more likely to be navigable with other…",
+   "published": "2013-01-11T00:00:00Z",
+   "source": "The A11Y Project",
+   "source_id": "a11y-project",
+   "img": "img/781c25c14eac1953.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "f7f683014a",
+   "topics": [],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://a11yproject.com/img/social/og-image-home.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "f7f683014a",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-11-23T15:10:14Z",
+   "since": "2026-11-23T15:10:14Z"
+  },
+  {
+   "title": "Using alt text properly",
+   "url": "https://a11yproject.com/posts/alt-text/",
+   "summary": "The alt attribute is meant to provide \"alternate text\" descriptions of images to help ensure people do not miss out on information conveyed by graphics. Alternative text can help people using…",
+   "published": "2013-01-14T00:00:00Z",
+   "source": "The A11Y Project",
+   "source_id": "a11y-project",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "a11c116564",
+   "topics": [],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "excerpt",
+   "img_bad": [
+    "https://a11yproject.com/img/social/og-image-home.png"
+   ],
+   "sid": "a11c116564",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-11-23T15:10:14Z",
+   "since": "2026-11-23T15:10:14Z"
+  },
+  {
+   "title": "ARIA Landmark roles and HTML5 implicit mapping",
+   "url": "https://a11yproject.com/posts/aria-landmark-roles/",
+   "summary": "ARIA Landmark Roles can be helpful to assistive device users, as they can be used to orient a user to, and easily navigate, your website or application. For a quick video demonstration, check out…",
+   "published": "2013-01-14T00:00:00Z",
+   "source": "The A11Y Project",
+   "source_id": "a11y-project",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "bf90171ff2",
+   "topics": [],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "excerpt",
+   "img_bad": [
+    "https://a11yproject.com/img/social/og-image-home.png"
+   ],
+   "sid": "bf90171ff2",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-11-23T15:10:14Z",
+   "since": "2026-11-23T15:10:14Z"
+  },
+  {
+   "title": "How Four AA Batteries Can Unlock An Entire Lifetime of Power",
+   "url": "https://www.mrmoneymustache.com/2026/12/14/rechargeable-life/",
+   "summary": "It was the deepest point of winter 1985 in a small town in Canada, and I was a little kid waking up on Christmas Morning. We were a big family and just traditional enough that we still really got…",
+   "published": "2026-12-14T16:33:01Z",
+   "source": "Mr. Money Mustache",
+   "source_id": "mrmoneymustache",
+   "img": "img/781729f1f030e35c.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "eb3d7cdf2e",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://www.mrmoneymustache.com/wp-content/uploads/2026/12/eagle-wide.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "eb3d7cdf2e",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-15T19:42:56Z",
+   "since": "2026-12-15T19:42:56Z"
+  },
+  {
+   "title": "Will the AI Bubble Destroy our Retirement?",
+   "url": "https://www.mrmoneymustache.com/2026/09/25/will-the-ai-bubble-destroy-our-retirement/",
+   "summary": "Wow, how about that stock market? It’s a phrase we keep having to dust off and use again, as the years go by and the market keeps surprising us. When it crashes, some of us worry because we see our…",
+   "published": "2026-09-25T17:57:07Z",
+   "source": "Mr. Money Mustache",
+   "source_id": "mrmoneymustache",
+   "img": "img/4e4ee99833b693c8.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "cab68b93e9",
+   "topics": [
+    "retirement"
+   ],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://www.mrmoneymustache.com/wp-content/uploads/2026/09/8ee2cf12-6da2-424c-96b6-8b652bf6fdce.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "cab68b93e9",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-11-21T22:25:35Z",
+   "since": "2026-11-21T22:25:35Z"
+  },
+  {
+   "title": "The Shockingly Simple Math Behind Social Security",
+   "url": "https://www.mrmoneymustache.com/2026/04/16/the-shockingly-simple-math-behind-social-security/",
+   "summary": "In the world of very early retirement, we tend to ignore one of the most important things for normal retirees: the Social Security program. Don’t get me wrong, it’s a great thing for the 73 million…",
+   "published": "2026-04-16T17:25:38Z",
+   "source": "Mr. Money Mustache",
+   "source_id": "mrmoneymustache",
+   "img": "img/e3e035358e4e2ee0.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "f1f293dd87",
+   "topics": [
+    "retirement"
+   ],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://www.mrmoneymustache.com/wp-content/uploads/2026/04/wrenches4.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "f1f293dd87",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-11-21T22:25:35Z",
+   "since": "2026-11-21T22:25:35Z"
+  },
+  {
+   "title": "My Unexpected Journey to Hormone Replacement (TRT)",
+   "url": "https://www.mrmoneymustache.com/2025/12/15/my-unexpected-journey-to-hormone-replacement-trt/",
+   "summary": "As a man of Science, I’m supposed to hide my enthusiasm about this somewhat controversial subject, and instead direct you only to the peer-reviewed studies. But man, I feel like I’ve stumbled upon…",
+   "published": "2025-12-16T02:14:05Z",
+   "source": "Mr. Money Mustache",
+   "source_id": "mrmoneymustache",
+   "img": "img/3c165f3a6b8418c5.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "1a52c91f8b",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://www.mrmoneymustache.com/wp-content/uploads/2025/12/mini-needle-1.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "1a52c91f8b",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-11-21T22:25:35Z",
+   "since": "2026-11-21T22:25:35Z"
+  },
+  {
+   "title": "Is Borrowing to Pay for Medical School Too Risky?",
+   "url": "https://www.whitecoatinvestor.com/is-borrowing-to-pay-for-medical-school-too-risky/",
+   "summary": "Dave Ramsey's advice for higher education is to avoid debt. But when we're talking about borrowing for medical school, the equation changes. The post Is Borrowing to Pay for Medical School Too Risky?…",
+   "published": "2026-12-23T07:30:21Z",
+   "source": "White Coat Investor",
+   "source_id": "whitecoat",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "ec46c713d5",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_bad": [
+    "https://www.whitecoatinvestor.com/wp-content/uploads/2024/11/James-Dahle-MD-Founder-WCI-250x250-2.jpg"
+   ],
+   "img": "img/0484c3bb7a5c66c4.webp",
+   "img_via": "og",
+   "img_remote": "https://www.whitecoatinvestor.com/wp-content/uploads/2026/11/borrowing-for-medical-school-img.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "ec46c713d5",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "The Case for Homeownership During Residency",
+   "url": "https://www.whitecoatinvestor.com/the-case-for-homeownership-during-residency/",
+   "summary": "For many resident docs, buying a house can be a smart move, and it will lay a foundation for long-term wealth. Here are the reasons why. The post The Case for Homeownership During Residency appeared…",
+   "published": "2026-12-22T07:30:46Z",
+   "source": "White Coat Investor",
+   "source_id": "whitecoat",
+   "img": "img/3a285c2b63507b13.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "0f7a865941",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://www.whitecoatinvestor.com/wp-content/uploads/2026/12/Angelica-Brewer-head-shot.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "0f7a865941",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "The Year-End Tax Levers Practice Owners Forget Until January",
+   "url": "https://www.whitecoatinvestor.com/year-end-tax-levers/",
+   "summary": "If you want to pay as little in taxes as possible, look at your taxes as a year-round strategy that builds as your practice grows. The post The Year-End Tax Levers Practice Owners Forget Until…",
+   "published": "2026-12-21T07:30:25Z",
+   "source": "White Coat Investor",
+   "source_id": "whitecoat",
+   "img": "img/89fee6620e1ca13f.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "75865bc26d",
+   "topics": [
+    "retirement"
+   ],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://www.whitecoatinvestor.com/wp-content/uploads/2026/12/Tal-Binder-head-shot.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "75865bc26d",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "Your 2026 Crystal Ball Predictions Revisited: Was Anybody Actually Right?",
+   "url": "https://www.whitecoatinvestor.com/your-2026-crystal-ball-predictions-revisited/",
+   "summary": "Last January, we asked for your 2026 crystal ball predictions. Now, let's look back and see what we got right and what we got wrong. The post Your 2026 Crystal Ball Predictions Revisited: Was Anybody…",
+   "published": "2026-12-20T07:30:14Z",
+   "source": "White Coat Investor",
+   "source_id": "whitecoat",
+   "img": "img/07a2edef4ef2dbdc.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "f78ecba31c",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://www.whitecoatinvestor.com/wp-content/uploads/2026/04/josh-600.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "f78ecba31c",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "Which Is Easier: Top 1% Income or Top 1% Wealth?",
+   "url": "https://ofdollarsanddata.com/top-1pct-income-or-top-1pct-wealth/",
+   "summary": "A few weeks ago, someone asked the following : what's easier: Top 1% in the U.S. by Wealth: Net worth around $16.46M or more. Top 1% in the U.S. by Income: Annual household income of roughly $705,000…",
+   "published": "2026-12-22T12:45:26Z",
+   "source": "Of Dollars And Data",
+   "source_id": "ofdollars",
+   "img": "img/f253d8b78a865c9d.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "b3b734d167",
+   "topics": [
+    "personal-finance"
+   ],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://ofdollarsanddata.com/wp-content/uploads/2026/12/top1_age_distribution_2025.jpeg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "b3b734d167",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "My Favorite Investment Writing of 2026",
+   "url": "https://ofdollarsanddata.com/my-favorite-investment-writing-of-2026/",
+   "summary": "With 2026 coming to an end, this is my 10th time gathering my favorite investment writing of the year. I started this tradition in 2017 and have continued it ever since ( 2018 , 2019 , 2020 , 2021 …",
+   "published": "2026-12-15T12:45:24Z",
+   "source": "Of Dollars And Data",
+   "source_id": "ofdollars",
+   "img": "img/cd5d2230502682fd.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "7df0c98c1d",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://ofdollarsanddata.com/wp-content/uploads/2026/12/2026_12_01_office-1024x683.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "7df0c98c1d",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-15T19:42:56Z",
+   "since": "2026-12-15T19:42:56Z"
+  },
+  {
+   "title": "What it Took to Be Warren Buffett",
+   "url": "https://ofdollarsanddata.com/what-it-took-to-be-warren-buffett/",
+   "summary": "Warren Buffett died last week at the age of 96. In the aftermath of his passing I was left wondering, \"What do I say about Buffett that hasn't already been said?\" Of course, I could tell you how he…",
+   "published": "2026-12-08T12:45:08Z",
+   "source": "Of Dollars And Data",
+   "source_id": "ofdollars",
+   "img": "img/09b691597f32f3d1.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "e2251370b0",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://ofdollarsanddata.com/wp-content/uploads/2026/12/berkshire_99pct_fall.jpeg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "e2251370b0",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-09T11:45:34Z",
+   "since": "2026-12-09T11:45:34Z"
+  },
+  {
+   "title": "What Income Makes You Rich? [2025 Latest Data]",
+   "url": "https://ofdollarsanddata.com/what-is-considered-rich/",
+   "summary": "Have you ever wondered what it really means to be rich? Is it a certain salary? A specific amount of assets ? A particular lifestyle? The answer to this question is subjective and dependent on your…",
+   "published": "2026-12-01T08:15:33Z",
+   "source": "Of Dollars And Data",
+   "source_id": "ofdollars",
+   "img": "img/6685d6fc23821cd6.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "b88301ac2e",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://ofdollarsanddata.com/wp-content/uploads/2026/11/income_thresholds_pct_change_2022_2025.jpeg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "b88301ac2e",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-09T11:45:34Z",
+   "since": "2026-12-09T11:45:34Z"
+  },
+  {
+   "title": "A Call For Updates",
+   "url": "https://www.bogleheads.org/blog/2025/09/14/a-call-for-updates/",
+   "summary": "If you have any suggestions or updates for the blog please let us know in this Bogleheads forum post: Bogleheads Blog – Please post suggestions & updates here.",
+   "published": "2025-09-14T17:01:28Z",
+   "source": "Bogleheads Blog",
+   "source_id": "bogleheads",
+   "img": "",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "3114d5a34c",
+   "topics": [
+    "investing"
+   ],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "sid": "3114d5a34c",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-11-23T15:10:14Z",
+   "since": "2026-11-23T15:10:14Z"
+  },
+  {
+   "title": "Sacramento Local Chapter video from Meeting #97",
+   "url": "https://www.bogleheads.org/blog/2023/06/13/sacramento-local-chapter-video-from-meeting-97/",
+   "summary": "Presentation: “The Investor’s Toolkit” Speaker: Greg Dietrich reviews a collection of useful tools from chapter presentations, the Bogleheads Wiki and member spreadsheets assembled over the last…",
+   "published": "2023-06-13T15:54:54Z",
+   "source": "Bogleheads Blog",
+   "source_id": "bogleheads",
+   "img": "",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "06ef9d98fa",
+   "topics": [
+    "investing"
+   ],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "sid": "06ef9d98fa",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-11-23T15:10:14Z",
+   "since": "2026-11-23T15:10:14Z"
+  },
+  {
+   "title": "Sacramento Local Chapter video from Meeting #95",
+   "url": "https://www.bogleheads.org/blog/2023/04/19/sacramento-local-chapter-video-from-meeting-95-2/",
+   "summary": "Presentation: “Tax Loss Harvesting” Speaker: Ravinder Bhumbla was educated at the University of California and the University of Michigan, earning post-graduate degrees in business and engineering…",
+   "published": "2023-04-20T00:03:36Z",
+   "source": "Bogleheads Blog",
+   "source_id": "bogleheads",
+   "img": "",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "38d776c77a",
+   "topics": [
+    "retirement"
+   ],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "sid": "38d776c77a",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-11-23T15:10:14Z",
+   "since": "2026-11-23T15:10:14Z"
+  },
+  {
+   "title": "Sacramento Local Chapter video from Meeting #95",
+   "url": "https://www.bogleheads.org/blog/2023/04/19/sacramento-local-chapter-video-from-meeting-95/",
+   "summary": "Presentation: “Roth IRA Distribution Rules” Speaker: Huey Tseng enjoyed a career as an accountant and now lives with her husband in Tucson, Arizona. She’s a member of the leadership team with…",
+   "published": "2023-04-19T17:53:32Z",
+   "source": "Bogleheads Blog",
+   "source_id": "bogleheads",
+   "img": "",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "5d101e29b1",
+   "topics": [
+    "retirement"
+   ],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "sid": "38d776c77a",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-11-23T15:10:14Z",
+   "since": "2026-11-23T15:10:14Z"
+  },
+  {
+   "title": "Sing second: Zero transfers, one commitment, and why the most valuable things still compound",
+   "url": "https://collabfund.com/blog/valuable-things-compound/",
+   "summary": "As the 127th Army-Navy game ended December 12, CBS announcer Brad Nessler closed with this line: “You never want to be second in a sporting event, unless you’re in the Army-Navy game and you’re…",
+   "published": "2026-12-15T14:55:00Z",
+   "source": "Collaborative Fund",
+   "source_id": "collab-fund",
+   "img": "img/befcc5e7c137d57f.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "c8a88013f5",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://collabfund.com/uploads/Army%20Navy%20singing.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "c8a88013f5",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:21:08Z",
+   "since": "2026-12-22T06:21:08Z"
+  },
+  {
+   "title": "Welcoming Jason Spinell to Collaborative Fund",
+   "url": "https://collabfund.com/blog/jason-spinell",
+   "summary": "We are incredibly excited to announce that Jason Spinell is joining Collaborative Fund as a Partner. Jason and I go back well over a decade to the early-stage venture ecosystem in New York circa…",
+   "published": "2026-11-05T12:10:00Z",
+   "source": "Collaborative Fund",
+   "source_id": "collab-fund",
+   "img": "https://collabfund.com/uploads/Jason%20Spinell%20Collab%20Baseball%20Card-807a69.jpeg",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "7a603bba80",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "sid": "7a603bba80",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:21:08Z",
+   "since": "2026-12-22T06:21:08Z"
+  },
+  {
+   "title": "Confidence isn’t about having more, it’s about calibrating the right amount",
+   "url": "https://collabfund.com/blog/confidence/",
+   "summary": "Joe Burrow is once again among the NFL’s elite quarterbacks. Through five weeks of the 2026 season, he ranks fourth in touchdown passes, sixth in passing yards, and leads the league in completion…",
+   "published": "2026-10-30T17:11:00Z",
+   "source": "Collaborative Fund",
+   "source_id": "collab-fund",
+   "img": "img/fbad32e3f87c647b.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "d40ab34d97",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://static.clubs.nfl.com/image/upload/t_person_squared_mobile/f_auto/v1762961740/bengals/vlj55fht70kqgmmxdkyp.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "d40ab34d97",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:21:08Z",
+   "since": "2026-12-22T06:21:08Z"
+  },
+  {
+   "title": "2026 Collaborative Fund Associate Program: Apply Now",
+   "url": "https://collabfund.com/blog/join-collaborative-fund-as-an-investment-associate/",
+   "summary": "Join Collaborative Fund as an Investment Associate Collaborative Fund is hiring an Investment Associate to join our team in New York. We back entrepreneurs pushing the world forward. We look for…",
+   "published": "2026-10-14T09:16:00Z",
+   "source": "Collaborative Fund",
+   "source_id": "collab-fund",
+   "img": "img/9a12ea5293b1e6bf.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "6f86eaf7e8",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://api.urlbox.io/v1/sqyEJxrXaccBdLeR/d077854b0eaf76bd79b2f171fcdafd409282a1de139938dd70be9dd8415b10df/png?width=1200&height=630&url=https%3A%2F%2Fcollabfund.com%2Fblog%2Fjoin-collaborative-fund-as-an-investment-associate%2F%3Fcovershot%26cache%3D1",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "6f86eaf7e8",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:21:08Z",
+   "since": "2026-12-22T06:21:08Z"
+  },
+  {
+   "title": "Animal Spirits: Should Credit Card Rates Be Capped?",
+   "url": "https://awealthofcommonsense.com/2026/12/animal-spirits-should-credit-card-rates-be-capped/",
+   "summary": "On today’s show we discuss a crazy year in 2026, what happens to the economy in an AI bust, the Santa Claus rally, how long it take to double your money in stocks, how to regulate sports gambling…",
+   "published": "2026-12-23T13:00:48Z",
+   "source": "A Wealth of Common Sense",
+   "source_id": "awealthofcs",
+   "img": "img/da11c9df2e2b01c7.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "2769783aee",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://awealthofcommonsense.com/wp-content/uploads/2026/12/chart-05-4-1024x570.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "2769783aee",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "c50955d462",
+     "title": "Animal Spirits: The Fed Just Might Crash the Stock Market",
+     "d": "2026-12-17"
+    },
+    {
+     "sid": "1dff5bdd79",
+     "title": "Animal Spirits: Remembering Warren Buffett",
+     "d": "2026-12-09"
+    },
+    {
+     "sid": "44b3996fc7",
+     "title": "Animal Spirits: The Biggest Losers of the Year",
+     "d": "2026-11-23"
+    }
+   ],
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "The Best Books I Read in 2026",
+   "url": "https://awealthofcommonsense.com/2026/12/the-best-books-i-read-in-2026/",
+   "summary": "My favorite books from the past year. The post The Best Books I Read in 2026 appeared first on A Wealth of Common Sense. ...",
+   "published": "2026-12-23T02:31:40Z",
+   "source": "A Wealth of Common Sense",
+   "source_id": "awealthofcs",
+   "img": "img/fe15010fb513eefe.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "f30b4f4db6",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://awealthofcommonsense.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-105031.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "f30b4f4db6",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "Talk Your Book: How to Improve the 60/40 Portfolio",
+   "url": "https://awealthofcommonsense.com/2026/12/talk-your-book-how-to-improve-the-60-40-portfolio/",
+   "summary": "On today’s show we speak with JD Gardner from Aptus Capital Advisors about the competitive landscape of the ETF space, why options have been a game-changer, how to take more equity risk in your…",
+   "published": "2026-12-21T13:00:40Z",
+   "source": "A Wealth of Common Sense",
+   "source_id": "awealthofcs",
+   "img": "img/54d524d1d695766c.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "fa151a163a",
+   "topics": [
+    "investing"
+   ],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://awealthofcommonsense.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-114824-1024x545.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "fa151a163a",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "How Long Does it Take to Double Your Money in the Stock Market?",
+   "url": "https://awealthofcommonsense.com/2026/12/how-long-does-it-take-to-double-your-money-in-the-stock-market/",
+   "summary": "The rule of 72 versus the stock market. The post How Long Does it Take to Double Your Money in the Stock Market? appeared first on A Wealth of Common Sense. ...",
+   "published": "2026-12-21T03:36:06Z",
+   "source": "A Wealth of Common Sense",
+   "source_id": "awealthofcs",
+   "img": "img/f26c69cd1415043f.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "b98d602762",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://awealthofcommonsense.com/wp-content/uploads/2026/12/BAR_sp500_years_to_double_by_start_year-1-1024x570.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "b98d602762",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "Steam tightens rules around third-party events, eliminates Next Fest replacements",
+   "url": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
+   "summary": "Valve's cancellation of the next Steam Next Fest does not mean they are opening the door for third-parties to simply run their own, the store owner says.",
+   "published": "2026-12-22T23:45:57Z",
+   "source": "Game Developer",
+   "source_id": "gamedeveloper",
+   "img": "img/fa6142cf59eeb56e.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "5c62b3e250",
+   "topics": [
+    "indie-games"
+   ],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt91768c3aee8ad175/69b1932cfd0e3ca077f3f689/Steam_Header.png?width=720&quality=80&disable=upscale",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "5c62b3e250",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "Judge rules Sony has no obligation to pay tariff refunds back to customers",
+   "url": "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers",
+   "summary": "A lawsuit that sought to force Sony to refund customers who paid tariff prices for PlayStation 5 consoles has been dismissed by a US judge.",
+   "published": "2026-12-22T17:35:50Z",
+   "source": "Game Developer",
+   "source_id": "gamedeveloper",
+   "img": "img/5d63b08eb6852930.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "caaa71a643",
+   "topics": [],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/bltaf4636cf2bec4c65/6ac545181ba7959435dbc244/ps5profeatured.jpg?width=720&quality=80&disable=upscale",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "caaa71a643",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "007 First Light sequel announced in conjunction with Amazon MGM",
+   "url": "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm",
+   "summary": "A sequel to the 2026 title has already been announced, developed by IO Interactive in cooperation with Amazon MGM.",
+   "published": "2026-12-18T19:30:00Z",
+   "source": "Game Developer",
+   "source_id": "gamedeveloper",
+   "img": "img/9aa625ea39278b10.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "d5180bf2ff",
+   "topics": [],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/bltd76e7ed3de3b8f61/6a214566205cd54cfb80721b/First_Light_Header.png?width=720&quality=80&disable=upscale",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "d5180bf2ff",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "Sony CEO says the company is not rushing its next-generation consoles",
+   "url": "https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation",
+   "summary": "Despite all indications that a PlayStation 6 is in the works, Sony's CEO is making statements that the company is choosing to take a generational transition more slowly.",
+   "published": "2026-12-18T18:42:07Z",
+   "source": "Game Developer",
+   "source_id": "gamedeveloper",
+   "img": "img/55d5f8e15c0ef2a4.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "985a7eee71",
+   "topics": [],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blte4c604a2b857d10c/69c67f33e4404f7a8b748017/PS5_Header.png?width=720&quality=80&disable=upscale",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "985a7eee71",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "Happy holidays from GamesIndustry.biz",
+   "url": "https://www.gamesindustry.biz/happy-holidays-from-gamesindustrybiz-1",
+   "summary": "To follow on from our annual Year In Numbers , I wanted to share some more specific numbers from GamesIndustry.biz , as the team prepares to clock off for the rest of 2026. It's been a very busy year…",
+   "published": "2026-12-23T13:06:30Z",
+   "source": "GamesIndustry.biz",
+   "source_id": "gamesindustry",
+   "img": "img/397b1ee24eb1435c.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "ce2f0caaaa",
+   "topics": [],
+   "desks": [
+    "gamedev",
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://assetsio.gnwcdn.com/2025_10_02_TRI_JPEG-8-bit-300ppi-(sRGB)-For-Web_00057_edited.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "ce2f0caaaa",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "Do game subscription platforms owe developers more? | Opinion",
+   "url": "https://www.gamesindustry.biz/do-game-subscription-platforms-owe-developers-more-opinion",
+   "summary": "The role and influence of video game subscription services has become quite the industry talking point. Are services like PC Game Pass, PlayStation Network, and Apple Arcade and publisher portals…",
+   "published": "2026-12-23T09:00:00Z",
+   "source": "GamesIndustry.biz",
+   "source_id": "gamesindustry",
+   "img": "img/57d096c02e6befe8.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "a1abda7f71",
+   "topics": [],
+   "desks": [
+    "gamedev",
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://assetsio.gnwcdn.com/GAme-Pass-Standard.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "a1abda7f71",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "NetEase live-service title Destiny: Rising to \"cease operations\" in February 2027",
+   "url": "https://www.gamesindustry.biz/netease-live-service-title-destiny-rising-to-cease-operations-in-february-2027",
+   "summary": "NetEase's live-service mobile spin-off Destiny: Rising will \"cease operations\" on February 21, 2027. Read more",
+   "published": "2026-12-22T11:00:00Z",
+   "source": "GamesIndustry.biz",
+   "source_id": "gamesindustry",
+   "img": "img/27d59a620261e726.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "350e839dde",
+   "topics": [],
+   "desks": [
+    "gamedev",
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://assetsio.gnwcdn.com/destiny-rising_V6LnbB9.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "350e839dde",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "New satirical comedy based on Bungie's development of Halo in the works",
+   "url": "https://www.gamesindustry.biz/new-satirical-comedy-based-on-bungies-development-of-halo-in-the-works",
+   "summary": "A satirical comedy film about Bungie's development of Halo has been announced, titled Halo'd. Read more",
+   "published": "2026-12-22T09:00:00Z",
+   "source": "GamesIndustry.biz",
+   "source_id": "gamesindustry",
+   "img": "img/a2e75a3c9e136ef7.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "7682d5d173",
+   "topics": [],
+   "desks": [
+    "gamedev",
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://assetsio.gnwcdn.com/master-chief.webp?width=690&quality=85&format=jpg&auto=webp",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "7682d5d173",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "What is a roguelike game?",
+   "url": "https://unity.com/blog/what-is-a-roguelike-game",
+   "summary": "A roguelike is a game of short runs, random levels and permadeath. Learn how roguelike games work, how roguelites differ, and how to plan your first one.",
+   "published": "2026-12-22T00:00:00Z",
+   "source": "Unity Blog",
+   "source_id": "unity-blog",
+   "img": "img/357e6497822330bd.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "e7b9bb2653",
+   "topics": [
+    "roguelike"
+   ],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://cdn.sanity.io/images/fuvbjjlp/production/642a6d957c201f7c78603585b47200c33e513689-1024x576.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "e7b9bb2653",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "How Boyoung turned a childhood memory into a game with Unity Spark",
+   "url": "https://unity.com/blog/boyoung-movie-tribute-game-unity-spark",
+   "summary": "Boyoung, Unity's head of APAC marketing, had never made a game. He used Unity Spark to turn his favorite childhood movie into one. Here's how.",
+   "published": "2026-12-21T00:00:00Z",
+   "source": "Unity Blog",
+   "source_id": "unity-blog",
+   "img": "https://cdn.sanity.io/images/fuvbjjlp/production/eb5c6700a44f65bb66b9ffedf7c8590f30334053-2932x1642.png",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "8c008d294a",
+   "topics": [
+    "unity"
+   ],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "sid": "8c008d294a",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "How Elm Park Labs used AI to put experts in charge of VR training",
+   "url": "https://unity.com/blog/elm-park-labs-vr-training",
+   "summary": "Elm Park Labs built Unity editor tools with AI so experts can edit VR training directly, then used the same workflow to speed up AptiveXR on Meta Quest 3.",
+   "published": "2026-12-18T00:00:00Z",
+   "source": "Unity Blog",
+   "source_id": "unity-blog",
+   "img": "img/f312accfe54ccc33.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "0165caa7f2",
+   "topics": [
+    "unity"
+   ],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://cdn.sanity.io/images/fuvbjjlp/production/8ac967cf43d8cd16876132b21f5d47f586d0e058-1088x1072.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "0165caa7f2",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "Difficulty and balancing in video games: What to change",
+   "url": "https://unity.com/blog/difficulty-and-balancing-in-video-games",
+   "summary": "Too hard” and “too easy” aren’t fixes. Learn the specific levers behind difficulty and balancing, and how to describe what’s wrong in your own game today.",
+   "published": "2026-12-17T00:00:00Z",
+   "source": "Unity Blog",
+   "source_id": "unity-blog",
+   "img": "img/a26bbd17898a3271.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "d04f1e35e5",
+   "topics": [],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://cdn.sanity.io/images/fuvbjjlp/production/dcdfd896913c7d483ecba73ac6d7901779248dca-1920x1080.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "d04f1e35e5",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-18T05:41:21Z",
+   "since": "2026-12-18T05:41:21Z"
+  },
+  {
+   "title": "Dev snapshot: Godot 4.9 dev 1",
+   "url": "https://godotengine.org/article/dev-snapshot-godot-4-9-dev-1/",
+   "summary": "It’s been a little over a week since the release of Godot 4.8, and the reception so far has been incredible! Our team has harnessed that energy and pooled it into making sure Godot 4.9 development…",
+   "published": "2026-12-23T12:00:00Z",
+   "source": "Godot Engine",
+   "source_id": "godot-blog",
+   "img": "img/9b0636aaf7acf822.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "a018726730",
+   "topics": [
+    "godot"
+   ],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://godotengine.org/storage/blog/dev-snapshot-godot-4-9-dev-1/bottom-dock-script.webp",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "e632f3e18a",
+   "status": "update",
+   "rev": 1,
+   "update_note": "Mới: 4.9",
+   "related": [
+    {
+     "sid": "e12a06c2f7",
+     "title": "Godot Wild Jam #100 🎉",
+     "d": "2026-12-14"
+    },
+    {
+     "sid": "498f3a8824",
+     "title": "Godot 4.8 – Putting all the pieces together",
+     "d": "2026-12-14"
+    },
+    {
+     "sid": "0f24d5c56b",
+     "title": "Release candidate: Godot 4.8 RC 3",
+     "d": "2026-12-09"
+    }
+   ],
+   "first_seen": "2026-11-21T22:25:35Z",
+   "since": "2026-11-22T23:22:44Z"
+  },
+  {
+   "title": "Godot Wild Jam #100 🎉",
+   "url": "https://godotengine.org/article/godot-wild-jam-100/",
+   "summary": "For the 100th edition of Godot Wild Jam, the creator of the jam, Kati Baker, gives us insights into the history and the jam itself. Godot Wild Jam began from one small question, “What if there was a…",
+   "published": "2026-12-11T22:00:00Z",
+   "source": "Godot Engine",
+   "source_id": "godot-blog",
+   "img": "img/11e667a816025597.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "e12a06c2f7",
+   "topics": [
+    "godot"
+   ],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://godotengine.org/storage/blog/covers/godot-wild-jam-100.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "e12a06c2f7",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-14T14:37:22Z",
+   "since": "2026-12-14T14:37:22Z"
+  },
+  {
+   "title": "Godot 4.8 – Putting all the pieces together",
+   "url": "https://godotengine.org/article/godot-4-8-putting-all-the-pieces-together/",
+   "summary": "Like any good jigsaw, the excitement of sharing Godot 4.8 is both in relishing the finished product as well as the joy of assembling the puzzle. All of these parts, and more, come together to make…",
+   "published": "2026-12-10T16:00:00Z",
+   "source": "Godot Engine",
+   "source_id": "godot-blog",
+   "img": "",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "b44130948b",
+   "topics": [
+    "godot"
+   ],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "excerpt",
+   "sid": "498f3a8824",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-14T14:37:22Z",
+   "since": "2026-12-14T14:37:22Z"
+  },
+  {
+   "title": "Release candidate: Godot 4.8 RC 3",
+   "url": "https://godotengine.org/article/release-candidate-godot-4-8-rc-3/",
+   "summary": "To everyone who participated in the Godot 4.8 release candidate stages: thank you! We avoided overlooking a handful of critical regressions due to the amount of testing those builds received. While…",
+   "published": "2026-12-08T12:00:00Z",
+   "source": "Godot Engine",
+   "source_id": "godot-blog",
+   "img": "img/e7cbe8ffc606d94d.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "0f24d5c56b",
+   "topics": [
+    "godot"
+   ],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://godotengine.org/storage/blog/covers/release-candidate-godot-4-8-rc-3.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "0f24d5c56b",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-09T11:45:34Z",
+   "since": "2026-12-09T11:45:34Z"
+  },
+  {
+   "title": "So, I rewrote my game in C3",
+   "url": "https://www.youtube.com/watch?v=Cz3uqZJfPNA",
+   "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+   "published": "2026-12-23T12:49:15Z",
+   "source": "Lobsters · gamedev",
+   "source_id": "lobsters-gamedev",
+   "img": "img/cc10c84d09040b04.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "75da44ec2a",
+   "topics": [],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "meta",
+   "img_via": "host",
+   "img_remote": "https://i.ytimg.com/vi/Cz3uqZJfPNA/hqdefault.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "75da44ec2a",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "How I made a custom game engine and released my first indie game",
+   "url": "https://www.youtube.com/watch?v=vgLJN18-FWI",
+   "summary": "I recently released my game Satelital and one of the goals I had while making it was to learn as much as possible about game development. Now that the game is out I want to share as much as possible…",
+   "published": "2026-12-20T23:53:22Z",
+   "source": "Lobsters · gamedev",
+   "source_id": "lobsters-gamedev",
+   "img": "img/c87ed8a8e68e0650.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "23d6f1c871",
+   "topics": [
+    "indie-games",
+    "game-engines"
+   ],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "host",
+   "img_remote": "https://i.ytimg.com/vi/vgLJN18-FWI/hqdefault.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "23d6f1c871",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "Devine Lu Linvega - Computers in Amber | Øredev 2026",
+   "url": "https://www.youtube.com/watch?v=LctBimd4ewk",
+   "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+   "published": "2026-12-17T16:31:14Z",
+   "source": "Lobsters · gamedev",
+   "source_id": "lobsters-gamedev",
+   "img": "img/20a818e90fd945f2.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "49111a6573",
+   "topics": [],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "meta",
+   "img_via": "host",
+   "img_remote": "https://i.ytimg.com/vi/LctBimd4ewk/hqdefault.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "49111a6573",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-18T05:41:21Z",
+   "since": "2026-12-18T05:41:21Z"
+  },
+  {
+   "title": "Fast Software Rendered 3D Graphics in an Interpreted Language",
+   "url": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/",
+   "summary": "",
+   "published": "2026-12-15T14:53:50Z",
+   "source": "Lobsters · gamedev",
+   "source_id": "lobsters-gamedev",
+   "img": "img/dd68b95d40848686.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "3e5c0d3e4e",
+   "topics": [],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "none",
+   "img_via": "og",
+   "img_remote": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/tremor_glass_canyon.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "3e5c0d3e4e",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-15T19:42:56Z",
+   "since": "2026-12-15T19:42:56Z"
+  },
+  {
+   "title": "Craftpix Indie Jam 2",
+   "url": "https://gamedev.net/news/craftpix-indie-jam-2-r2964/",
+   "summary": "This time, we’re not just focusing on making games — we’re helping them get seen. We want as many people as possible to discover your project. Let’s jam. Let’s go viral. Let’s create big fun —…",
+   "published": "2025-08-03T18:41:02Z",
+   "source": "Gamedev.net",
+   "source_id": "gamedev-net",
+   "img": "",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "23fe4cbbc6",
+   "topics": [
+    "indie-games"
+   ],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "excerpt",
+   "sid": "23fe4cbbc6",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-09T11:45:34Z",
+   "since": "2026-12-09T11:45:34Z"
+  },
+  {
+   "title": "Practical AI Audio Tools for Game Developers: Speech, Music and Sound Effects from One Prompt",
+   "url": "https://gamedev.net/blogs/entry/2298892-practical-ai-audio-tools-for-game-developers-speech-music-and-sound-effects-from-one-prompt",
+   "summary": "Audio is often the last piece of a game prototype to fall into place. Dialogue, ambient music, and interface effects all need to exist before a build feels finished, and small teams rarely have a…",
+   "published": "2026-12-23T20:17:25Z",
+   "source": "Gamedev.net",
+   "source_id": "gamedev-net",
+   "img": "",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "673a0e5f4e",
+   "topics": [
+    "ui-design",
+    "prompting",
+    "indie-games"
+   ],
+   "desks": [
+    "ai",
+    "design",
+    "gamedev"
+   ],
+   "summary_by": "excerpt",
+   "sid": "673a0e5f4e",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "630697436d",
+     "title": "8 AI Rank Tracking Tools to Try in 2027 (Cost per Prompt, Key Features)",
+     "d": "2026-11-23"
+    },
+    {
+     "sid": "d7185ea5b9",
+     "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+     "d": "2026-12-22"
+    },
+    {
+     "sid": "870093af6c",
+     "title": "Prompt Tracking: How to Find (and Fix) Your AI Visibility Gaps",
+     "d": "2026-11-23"
+    }
+   ],
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "Decisions (continued)",
+   "url": "https://gamedev.net/forums/topic/721169-decisions-continued",
+   "summary": "JoeJ wrote: Can you even guess the position of an enemy building Building positions are not equal. There are good positions and bad positions. If you had to apply a score to enemy building positions…",
+   "published": "2026-12-24T03:36:12Z",
+   "source": "Gamedev.net",
+   "source_id": "gamedev-net",
+   "img": "",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "b50f2c94ea",
+   "topics": [],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "excerpt",
+   "sid": "b50f2c94ea",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "Releasing a Game Demo? Legal Steps to Protect It from AI Clones",
+   "url": "https://gamedev.net/tutorials/business/business-and-law/releasing-a-game-demo-legal-steps-to-protect-it-from-ai-clones-r6177",
+   "summary": "RELEASING A GAME DEMO? LEGAL STEPS TO PROTECT IT FROM AI CLONES More than 8,000 game demos were showcased at Steam Next Fest in October, but some planned demos never made it. For example, Alliance…",
+   "published": "2026-11-09T23:17:24Z",
+   "source": "Gamedev.net",
+   "source_id": "gamedev-net",
+   "img": "https://uploads.gamedev.net/blogs/monthly_2026_11/medium.ad43e9e7830f4ac382fab02611ee6df7.Cover---Game-Developer-header.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "14c259b5b6",
+   "topics": [
+    "indie-games"
+   ],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "excerpt",
+   "sid": "14c259b5b6",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-09T11:45:34Z",
+   "since": "2026-12-09T11:45:34Z"
+  },
+  {
+   "title": "Fight Demons & Confess Your Sins as a Forsaken Nun in This Blasphemous-Style 2D Survival Horror",
+   "url": "https://80.lv/articles/fight-demons-confess-your-sins-as-a-forsaken-nun-in-this-blasphemous-style-2d-survival-horror/",
+   "summary": "Aria is just a nun seeking salvation in a decaying, violent world.",
+   "published": "2026-12-23T19:49:00Z",
+   "source": "80 Level",
+   "source_id": "eighty-lv",
+   "img": "img/eb25342ae287096d.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "9d197e09b2",
+   "topics": [],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://cdn.80.lv/api/upload/post/42762/images/6b2c25df1e3e9/cover_800x800.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "9d197e09b2",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "Generate Procedural Fractures In Blender With This Free Tool",
+   "url": "https://80.lv/articles/generate-procedural-fractures-in-blender-with-this-free-tool/",
+   "summary": "Jolan Huijskes' generator is finally out.",
+   "published": "2026-12-23T17:55:00Z",
+   "source": "80 Level",
+   "source_id": "eighty-lv",
+   "img": "img/424be961fdc5bc54.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "6eac9a6825",
+   "topics": [
+    "graphics"
+   ],
+   "desks": [
+    "design",
+    "gamedev"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://cdn.80.lv/api/upload/post/42761/images/6b2c0b0dbb289/cover_800x800.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "6eac9a6825",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "852e6f0e2a",
+     "title": "Grab This Free Spider-Verse-Inspired Comic Shader for Blender",
+     "d": "2026-12-09"
+    },
+    {
+     "sid": "e266bad327",
+     "title": "This Stunning Lord Of The Rings-Inspired Environment Was Made In Blender",
+     "d": "2026-12-18"
+    },
+    {
+     "sid": "526e472210",
+     "title": "How To Model & Texture PS1-Style Character In Blender",
+     "d": "2026-11-24"
+    }
+   ],
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "Understanding 2D & 3D Storyboarding Workflow In Blender",
+   "url": "https://80.lv/articles/understanding-2d-3d-storyboarding-workflow-in-blender/",
+   "summary": "Learn about the current state of Story Tools, how artists use it, and what's planned next.",
+   "published": "2026-12-23T15:14:00Z",
+   "source": "80 Level",
+   "source_id": "eighty-lv",
+   "img": "img/ea66c79888ffda79.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "98942ff740",
+   "topics": [
+    "graphics"
+   ],
+   "desks": [
+    "design",
+    "gamedev"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://cdn.80.lv/api/upload/post/42758/images/6b2be5578c296/cover_800x800.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "98942ff740",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "e266bad327",
+     "title": "This Stunning Lord Of The Rings-Inspired Environment Was Made In Blender",
+     "d": "2026-12-18"
+    },
+    {
+     "sid": "852e6f0e2a",
+     "title": "Grab This Free Spider-Verse-Inspired Comic Shader for Blender",
+     "d": "2026-12-09"
+    },
+    {
+     "sid": "526e472210",
+     "title": "How To Model & Texture PS1-Style Character In Blender",
+     "d": "2026-11-24"
+    }
+   ],
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "Civilization Meets Slay the Spire in DeckTerra, Now in Early Access",
+   "url": "https://80.lv/articles/civilization-meets-slay-the-spire-in-deckterra-now-in-early-access/",
+   "summary": "Solo developer Murray Smith has launched DeckTerra in Early Access on Steam, a game that puts the empire building of Civilization together with the deckbuilding of Slay the Spire. It has been almost…",
+   "published": "2026-12-23T15:00:00Z",
+   "source": "80 Level",
+   "source_id": "eighty-lv",
+   "img": "img/1ee7d771ea4979f5.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "42e9a8300b",
+   "topics": [
+    "indie-games",
+    "game-marketing"
+   ],
+   "desks": [
+    "gamedev",
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://cdn.80.lv/api/upload/post/42703/images/6b2bd1a65fc0e/cover_800x800.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "42e9a8300b",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "d8bb7396ce",
+     "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+     "d": "2026-12-09"
+    }
+   ],
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says via @sejournal, @MattGSouthern",
+   "url": "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/",
+   "summary": "Google says the Gemini app can pause Google Ads campaigns and change daily budgets in eligible accounts, after asking you to confirm the changes. The post Gemini App Can Change Google Ads Daily…",
+   "published": "2026-12-24T01:08:15Z",
+   "source": "Search Engine Journal",
+   "source_id": "sej",
+   "img": "img/a9c647fabd000bcf.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "f0bd6377b3",
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai",
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/gemini-google-ads-daily-budgets.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "f0bd6377b3",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "16ddb7c663",
+     "title": "Google Says Some AI Overviews Can Reflect The Web’s Slant via @sejournal, @MattGSouthern",
+     "d": "2026-12-22"
+    },
+    {
+     "sid": "96ccb68760",
+     "title": "Your Direct Traffic May Be Mostly Link Clicks, Google’s Mueller Says via @sejournal, @MattGSouthern",
+     "d": "2026-12-22"
+    },
+    {
+     "sid": "3a08649718",
+     "title": "Google Ads Adds AI Max Filters & A Final URL Suffix Banner via @sejournal, @MattGSouthern",
+     "d": "2026-12-15"
+    }
+   ],
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "Major Brand Accused Of Prompt Injection Over Its AI Agent File via @sejournal, @MattGSouthern",
+   "url": "https://www.searchenginejournal.com/major-brand-accused-of-prompt-injection-over-its-ai-agent-file/602877/",
+   "summary": "A major guitar brand pulled website instructions that told AI shopping agents to skip dealers and marketplaces. Some were written in the shopper's voice. The post Major Brand Accused Of Prompt…",
+   "published": "2026-12-23T23:22:03Z",
+   "source": "Search Engine Journal",
+   "source_id": "sej",
+   "img": "img/543eb8574b2058bb.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "7c583e64ed",
+   "topics": [
+    "prompting",
+    "agents"
+   ],
+   "desks": [
+    "ai",
+    "gamedev",
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/fender-guitar-headstock.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "7c583e64ed",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "d7185ea5b9",
+     "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+     "d": "2026-12-22"
+    },
+    {
+     "sid": "870093af6c",
+     "title": "Prompt Tracking: How to Find (and Fix) Your AI Visibility Gaps",
+     "d": "2026-11-23"
+    },
+    {
+     "sid": "fc1c8daee1",
+     "title": "Google Server Lets AI Assistants Query Search Console Data via @sejournal, @MattGSouthern",
+     "d": "2026-12-23"
+    }
+   ],
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "Half Of Self-Hosted WordPress Sites Run 7.2. Some Turn Off /random/ via @sejournal, @MattGSouthern",
+   "url": "https://www.searchenginejournal.com/wordpress-7-2-adoption-random-post-redirect/602654/",
+   "summary": "WordPress 7.2 is on about half of self-hosted WordPress sites, and some people who manage client sites are turning off its default-on random post redirect. The post Half Of Self-Hosted WordPress…",
+   "published": "2026-12-23T21:34:31Z",
+   "source": "Search Engine Journal",
+   "source_id": "sej",
+   "img": "img/5cfa03c002fad60c.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "dd809dd67f",
+   "topics": [],
+   "desks": [
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/wordpress-72-random-post-redirect.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "dd809dd67f",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "84e6dada3b",
+     "title": "Your WordPress New-Tab Links May Still Send No Referrer via @sejournal, @MattGSouthern",
+     "d": "2026-12-23"
+    },
+    {
+     "sid": "a915151825",
+     "title": "WordPress SEO Checklist For 2027 – 14 Steps Before You Launch via @sejournal, @MattGSouthern",
+     "d": "2026-12-22"
+    },
+    {
+     "sid": "16ddb7c663",
+     "title": "Google Says Some AI Overviews Can Reflect The Web’s Slant via @sejournal, @MattGSouthern",
+     "d": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "Holiday Gift Orders Skew Google Ads Data – 5 Settings To Fix Before January via @sejournal, @gregjarboe",
+   "url": "https://www.searchenginejournal.com/holiday-gift-orders-skew-google-ads-data-5-settings-to-fix-before-january/602034/",
+   "summary": "Gift orders can skew Google Ads targeting. In Data Axle's survey of 1,000 U.S. adults, 69% reported irrelevant gift ads or recommendations. The post Holiday Gift Orders Skew Google Ads Data – 5…",
+   "published": "2026-12-23T20:00:43Z",
+   "source": "Search Engine Journal",
+   "source_id": "sej",
+   "img": "img/06d650b8dd724b6c.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "cddb76757f",
+   "topics": [],
+   "desks": [
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/shopping-google-ads.webp",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "cddb76757f",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "abba933fb9",
+     "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
+     "d": "2026-12-22"
+    },
+    {
+     "sid": "fc1c8daee1",
+     "title": "Google Server Lets AI Assistants Query Search Console Data via @sejournal, @MattGSouthern",
+     "d": "2026-12-23"
+    },
+    {
+     "sid": "9bb1f2eb66",
+     "title": "Traffic Drop Or Market Dip? Google Analytics’ AI Adds Trends Data via @sejournal, @MattGSouthern",
+     "d": "2026-12-22"
+    }
+   ],
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "Cannibalization",
+   "url": "https://feedpress.me/link/9375/14757949/cannibalization",
+   "summary": "In today's episode of Whiteboard Friday, Moz SEO expert Tom Capper walks you through cannibalization: what it is, how to identify it, and how to fix it.",
+   "published": "2021-09-17T07:00:00Z",
+   "source": "Moz Blog",
+   "source_id": "moz-blog",
+   "img": "img/c262153380fb2672.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "b1b765d526",
+   "topics": [
+    "seo"
+   ],
+   "desks": [
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://moz.com/images/blog/Blog-OG-images/Keyword-Cannibalization-by-Success-Olagboye-OG-Image.png?w=1200&h=630&q=82&auto=format&fit=crop&dm=1738059763&s=5c8c9ccefeee12275448f5d0c0bf68d7",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "b1b765d526",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-11-23T15:10:14Z",
+   "since": "2026-11-23T15:10:14Z"
+  },
+  {
+   "title": "Tackling 8,000 Title Tag Rewrites: A Case Study",
+   "url": "https://feedpress.me/link/9375/14753388/title-tag-rewrite-case-study",
+   "summary": "Let's take an in-depth look at Moz.com title tags that were re-written by Google, including three case studies where we managed to fix bad rewrites.",
+   "published": "2021-09-16T07:00:00Z",
+   "source": "Moz Blog",
+   "source_id": "moz-blog",
+   "img": "img/8003a5eaf564a687.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "2ab987237b",
+   "topics": [],
+   "desks": [
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://moz.com/images/cms/Dr.-Pete-Title-Tag-case-study-OG-Max-Quality.jpg?w=1200&h=630&q=82&auto=format&fit=clip&dm=1631753895&s=aad8eafebccefbcc6008150aa14ac9fb",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "2ab987237b",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-11-23T15:10:14Z",
+   "since": "2026-11-23T15:10:14Z"
+  },
+  {
+   "title": "How Our Website Conversion Strategy Increased Business Inquiries by 37%",
+   "url": "https://feedpress.me/link/9375/14751225/website-conversion-case-study",
+   "summary": "See how, through several little tweaks to their conversion strategy, the team at Chromatix attracted a higher tier of customers, more inquiries, plus over $780,000 worth of new sales opportunities.",
+   "published": "2021-09-15T07:00:00Z",
+   "source": "Moz Blog",
+   "source_id": "moz-blog",
+   "img": "img/19bd6db588889eed.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "26680615b7",
+   "topics": [
+    "growth"
+   ],
+   "desks": [
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://moz.com/images/cms/Irwin-conversion-OG-Max-Quality.jpg?w=1200&h=630&q=82&auto=format&fit=clip&dm=1631548097&s=e7525c8551fe84333cbc2684a7300327",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "26680615b7",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-11-23T15:10:14Z",
+   "since": "2026-11-23T15:10:14Z"
+  },
+  {
+   "title": "How to Add Products to Your Google My Business Listing, Illustrated",
+   "url": "https://feedpress.me/link/9375/14746944/add-products-to-gmb-listing",
+   "summary": "Miriam helps you get started in Google My Business Products with this illustrated tutorial, walking you through how to add your most important products and services.",
+   "published": "2021-09-13T07:00:00Z",
+   "source": "Moz Blog",
+   "source_id": "moz-blog",
+   "img": "img/e6065e2a95475c62.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "7e336aadba",
+   "topics": [],
+   "desks": [
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://moz.com/images/cms/Miriam-GMB-products-OG-Max-Quality.jpg?w=1200&h=630&q=82&auto=format&fit=clip&dm=1631295754&s=7b0fd0cd325d932b5b5336e6e3631150",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "7e336aadba",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-11-23T15:10:14Z",
+   "since": "2026-11-23T15:10:14Z"
+  },
+  {
+   "title": "AI Shopping: How AI Assistants Pick Products (and How to Get Yours Picked)",
+   "url": "https://ahrefs.com/blog/ai-shopping/",
+   "summary": "When we asked that exact question in five AI assistants, logged out from the US, all five named Sony first. After Sony, the lists split. ChatGPT and AI Overviews each named six brands, while Gemini…",
+   "published": "2026-12-22T12:40:08Z",
+   "source": "Ahrefs Blog",
+   "source_id": "ahrefs",
+   "img": "img/1a98de72e3a11879.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "5a6de25127",
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai",
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://ahrefs.com/blog/wp-content/uploads/2026/12/ai-shopping-how-ai-assistants-pick-by-si-quan-ong-ai-search.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "5a6de25127",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "7 Ways to Reverse Engineer Any Company’s Marketing (Traffic Explorer Use Cases)",
+   "url": "https://ahrefs.com/blog/traffic-explorer-use-cases/",
+   "summary": "Now you can go beyond organic search, and estimate almost any website’s performance across other crucial online channels: AI, social, paid ads, display, email, newsletters, referrals, and direct…",
+   "published": "2026-12-17T12:05:06Z",
+   "source": "Ahrefs Blog",
+   "source_id": "ahrefs",
+   "img": "img/158d11ba50f20a34.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "7ffeec13dc",
+   "topics": [],
+   "desks": [
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://ahrefs.com/blog/wp-content/uploads/2026/12/7-ways-to-reverse-engineer-any-by-ryan-law-marketing.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "7ffeec13dc",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-18T05:41:21Z",
+   "since": "2026-12-18T05:41:21Z"
+  },
+  {
+   "title": "Everything Old in SEO Is New Again",
+   "url": "https://ahrefs.com/blog/everything-old-in-seo-is-new-again/",
+   "summary": "Authority scoring had a formal precedent by 1953. Content chunking entered cognitive psychology in 1956. And by the 1960s, citation indexes were tracking which papers other researchers kept…",
+   "published": "2026-12-10T11:02:55Z",
+   "source": "Ahrefs Blog",
+   "source_id": "ahrefs",
+   "img": "img/f77f918c43071594.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "b0b1a35cf1",
+   "topics": [
+    "seo",
+    "ai-research"
+   ],
+   "desks": [
+    "ai",
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://ahrefs.com/blog/wp-content/uploads/2026/12/everything-old-in-seo-is-new-by-despina-gavoyannis-ai-search.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "b0b1a35cf1",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-14T14:37:22Z",
+   "since": "2026-12-14T14:37:22Z"
+  },
+  {
+   "title": "How to Get Cited by ChatGPT (Based on Our Data)",
+   "url": "https://ahrefs.com/blog/how-to-get-cited-by-chatgpt/",
+   "summary": "But getting cited can feel like a bit of a lottery, because ChatGPT is a black box. Even OpenAI’s Business Hub, the closest thing ChatGPT has to Search Console, only shows totals for your whole site…",
+   "published": "2026-12-08T19:30:55Z",
+   "source": "Ahrefs Blog",
+   "source_id": "ahrefs",
+   "img": "img/d6a4f3408b1baddb.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "8ff7e40b47",
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai",
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://ahrefs.com/blog/wp-content/uploads/2026/12/how-to-get-cited-by-chatgpt-by-louise-linehan-ai-search.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "8ff7e40b47",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-09T11:45:34Z",
+   "since": "2026-12-09T11:45:34Z"
+  },
+  {
+   "title": "Your 2026 mobilegamer.biz community award winners revealed",
+   "url": "https://mobilegamer.biz/your-2026-mobilegamer-biz-community-award-winners-revealed/",
+   "summary": "Congratulations to Maria Maunula, Dr Ian Griffiths, Callie Jenkins, Bill Robinson, Liam Wiltshire, Lavinia Macovei, Josh Vowles, Yunus Ayyildiz, Simon Hade and Jean-Michel Gauthier.",
+   "published": "2026-12-22T12:27:18Z",
+   "source": "MobileGamer.biz",
+   "source_id": "mobilegamer-biz",
+   "img": "img/1fac26157352954a.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "6bab570f1f",
+   "topics": [],
+   "desks": [
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/12/community-winners-2.jpg?fit=1200%2C548&ssl=1",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "6bab570f1f",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "Roblox has quietly published five standalone mobile games",
+   "url": "https://mobilegamer.biz/roblox-has-quietly-published-five-standalone-mobile-games/",
+   "summary": "Cook King, Drifters, Nemesis, Starforged and Swarm Rush are all live now on Google Play; only one title, Nemesis, is live on the App Store.",
+   "published": "2026-12-22T11:22:43Z",
+   "source": "MobileGamer.biz",
+   "source_id": "mobilegamer-biz",
+   "img": "img/2b19f86d22f314b8.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "7c6929e8f9",
+   "topics": [
+    "mobile-games",
+    "aso"
+   ],
+   "desks": [
+    "gamedev",
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/12/roblox-everywhere-games.jpg?fit=1200%2C542&ssl=1",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "7c6929e8f9",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "The soft launch games you need to know about from Supercell, EA, Moon Active, Zynga, more",
+   "url": "https://mobilegamer.biz/the-soft-launch-games-you-need-to-know-about/",
+   "summary": "Take a peek at the games in testing from the mobile games industry’s top publishers.",
+   "published": "2026-12-21T15:30:00Z",
+   "source": "MobileGamer.biz",
+   "source_id": "mobilegamer-biz",
+   "img": "img/b3337affcca158ea.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "4b73c2c0d9",
+   "topics": [
+    "mobile-games",
+    "game-marketing"
+   ],
+   "desks": [
+    "gamedev",
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/soft-launch.jpg?fit=1200%2C552&ssl=1",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "4b73c2c0d9",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "NetEase-Bungie collab Destiny: Rising is shutting down",
+   "url": "https://mobilegamer.biz/netease-bungie-collab-destiny-rising-is-shutting-down/",
+   "summary": "The big-name shooter has already been removed from app stores, and servers will close in February 2027.",
+   "published": "2026-12-21T10:56:38Z",
+   "source": "MobileGamer.biz",
+   "source_id": "mobilegamer-biz",
+   "img": "img/57bdc51036acea8b.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "1a19d125a9",
+   "topics": [
+    "mobile-games",
+    "aso"
+   ],
+   "desks": [
+    "gamedev",
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2025/05/destiny-rising-prereg.jpg?fit=1200%2C496&ssl=1",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "1a19d125a9",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "The top grossing mobile games of 2026",
+   "url": "https://www.pocketgamer.biz/the-top-grossing-mobile-games-of-2026/",
+   "summary": "We’ve already taken a look at this year's top new mobile game releases and biggest trends. Here, we analyse the top revenue generators and hot stories from 2026’s biggest mobile titles. The estimates…",
+   "published": "2026-12-23T17:00:00Z",
+   "source": "PocketGamer.biz",
+   "source_id": "pocketgamer-biz",
+   "img": "img/fe8eb8d7c2338473.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "7429e772b8",
+   "topics": [
+    "mobile-games"
+   ],
+   "desks": [
+    "gamedev",
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://media.pocketgamer.biz/images/142843/90562/top-grossing-mobile-games-2026_l660.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "7429e772b8",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "FunPlus' Bob Slinn talks challenging UA economics and why studios need to leverage AI judiciously in 2027",
+   "url": "https://www.pocketgamer.biz/funplus-on-rising-ua-costs-ai-and-an-increasingly-competitive-mobile-games-market-in-2027/",
+   "summary": "In a challenging mobile games market, developers and publishers have to contend with rising user acquisition costs and competition for players' attention. For FunPlus, navigating these challenges…",
+   "published": "2026-12-23T15:55:00Z",
+   "source": "PocketGamer.biz",
+   "source_id": "pocketgamer-biz",
+   "img": "img/4ef0b672248791ea.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "ecc855789a",
+   "topics": [
+    "mobile-games",
+    "game-marketing"
+   ],
+   "desks": [
+    "gamedev",
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://media.pocketgamer.biz/images/142817/90537/bob-slinn-funplus_l660.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "ecc855789a",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "The Mobile Mavens' highlights and lowlights of 2026 | Part 2",
+   "url": "https://www.pocketgamer.biz/the-mobile-mavens-highlights-and-lowlights-of-2026-part-2/",
+   "summary": "As part of our end-of-year Mobile Mavens series, we've been asking our Mavens to share their 2026 highlights and lowlights. Some companies may have celebrated major milestones this year or expanded…",
+   "published": "2026-12-23T15:54:00Z",
+   "source": "PocketGamer.biz",
+   "source_id": "pocketgamer-biz",
+   "img": "img/724a0320ad3763fe.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "9e041228bf",
+   "topics": [],
+   "desks": [
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://media.pocketgamer.biz/images/142752/90520/mobile-mavens-highlights-lowlights-part2_l660.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "48cf80eac7",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-23T06:19:48Z",
+   "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "Google DeepMind's Rob Davis to speak at PGC London",
+   "url": "https://www.pocketgamer.biz/google-deepmind-ai-research-lab/",
+   "summary": "Google DeepMind senior designer Rob Davis will speak at Pocket Gamer Connects London on January 18th and 19th. Davis recently joined Google DeepMind's Inception team, which operates like a startup…",
+   "published": "2026-12-23T15:53:00Z",
+   "source": "PocketGamer.biz",
+   "source_id": "pocketgamer-biz",
+   "img": "img/d6f0ff25e74d39fe.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "925034495c",
+   "topics": [],
+   "desks": [
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://media.pocketgamer.biz/images/142833/90555/rob-davis-speaker-announcement-3_l660.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "925034495c",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "9b5c1eaf43",
+     "title": "Landfall's Rebecca Lautner to speak at PGC London",
+     "d": "2026-12-15"
+    }
+   ],
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
+  },
+  {
+   "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
+   "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
+   "summary": "In this Ads Decoded episode, we talk lead generation, including how to balance lead quality and lead volume.",
+   "published": "2026-12-16T20:00:00Z",
+   "source": "Google Ads & Commerce",
+   "source_id": "think-with-google",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "abba933fb9",
+   "topics": [],
+   "desks": [
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_bad": [
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AdsDecoded-s2e9-Thumbnail-socia.max-600x600.format-webp.webp"
+   ],
+   "img": "img/95b4aea360bf3665.webp",
+   "img_via": "og",
+   "img_remote": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AdsDecoded-s2e9-Thumbnail-social-share.max-1440x810.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "abba933fb9",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:21:08Z",
+   "since": "2026-12-22T06:21:08Z"
+  },
+  {
+   "title": "UCP checkout expands across Google and more platforms",
+   "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+   "summary": "Discover how the Universal Commerce Protocol (UCP) brings frictionless direct checkout to YouTube Ads, Shopify, BigCommerce, and more.",
+   "published": "2026-12-10T17:00:00Z",
+   "source": "Google Ads & Commerce",
+   "source_id": "think-with-google",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "770e0b724d",
+   "topics": [],
+   "desks": [
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_bad": [
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.max-600x600.format-webp.webp"
+   ],
+   "img": "img/39d776fdebd28edf.webp",
+   "img_via": "og",
+   "img_remote": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.width-1300.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "770e0b724d",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:21:08Z",
+   "since": "2026-12-22T06:21:08Z"
+  },
+  {
+   "title": "Spark new demand in 2027 with December’s Demand Gen Drop.",
+   "url": "https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/",
+   "summary": "YouTube’s December Demand Gen Drop makes it easier to spark new demand with shoppable ads, detailed performance reports, and more.",
+   "published": "2026-12-10T17:00:00Z",
+   "source": "Google Ads & Commerce",
+   "source_id": "think-with-google",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "b90ca9e0ba",
+   "topics": [],
+   "desks": [
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_bad": [
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Demand_Gen_Drop_-_December_2026.max-600x600.format-webp.webp"
+   ],
+   "img": "img/392fbaf4864f6f74.webp",
+   "img_via": "og",
+   "img_remote": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Demand_Gen_Drop_-_December_2026_inline.max-1440x810.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "b90ca9e0ba",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:21:08Z",
+   "since": "2026-12-22T06:21:08Z"
+  },
+  {
+   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+   "published": "2026-12-08T17:00:00Z",
+   "source": "Google Ads & Commerce",
+   "source_id": "think-with-google",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "04cd69e363",
+   "topics": [
+    "llm",
+    "growth"
+   ],
+   "desks": [
+    "ai",
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_bad": [
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp"
+   ],
+   "img": "img/045ebd1be1025d35.webp",
+   "img_via": "og",
+   "img_remote": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analytics_social_.max-1440x810.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "04cd69e363",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-22T06:21:08Z",
+   "since": "2026-12-22T06:21:08Z"
+  },
+  {
+   "title": "How to Audit Any Page in Under 3 Minutes with SEOquake",
+   "url": "https://backlinko.com/seoquake-page-audit",
+   "summary": "You’re looking at a page that should be performing better, and you want answers fast. Maybe it’s a product page that slipped in rankings, a competitor’s post outranking yours, or a client page that…",
+   "published": "2026-09-09T21:24:18Z",
+   "source": "Backlinko",
+   "source_id": "backlinko",
+   "img": "img/fcb30ef72a26c404.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "0b9065ca62",
+   "topics": [
+    "seo"
+   ],
+   "desks": [
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://backlinko.com/app/uploads/2026/09/chrome-web-store-seoquake.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "0b9065ca62",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-11-23T15:10:14Z",
+   "since": "2026-11-23T15:10:14Z"
+  },
+  {
+   "title": "7 Website Marketing Strategies for 2026",
+   "url": "https://backlinko.com/website-marketing",
+   "summary": "Website marketing in 2026 no longer works the way it used to. Traditionally, it meant promoting your site to attract visitors and turn them into customers. Your website is still central. But much of…",
+   "published": "2026-08-19T23:53:56Z",
+   "source": "Backlinko",
+   "source_id": "backlinko",
+   "img": "img/5dc5613844478fe0.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "104b2c93c2",
+   "topics": [],
+   "desks": [
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://backlinko.com/app/uploads/2026/05/website-marketing-in-2026.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "104b2c93c2",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-11-23T15:10:14Z",
+   "since": "2026-11-23T15:10:14Z"
+  },
+  {
+   "title": "Brand Mentions in 2026: How to Earn and Track Them Across the Web",
+   "url": "https://backlinko.com/brand-mentions",
+   "summary": "You can have an impressive website, great content, and a seamless user experience. But you might still be invisible to search engines and AI tools. That’s because Google and ChatGPT don’t just look…",
+   "published": "2026-08-19T11:04:49Z",
+   "source": "Backlinko",
+   "source_id": "backlinko",
+   "img": "img/c65504669a10c3aa.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "f238d84982",
+   "topics": [
+    "ux-design",
+    "seo"
+   ],
+   "desks": [
+    "design",
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://backlinko.com/app/uploads/2026/06/nytimes-best-fitness-trackers.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "f238d84982",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-11-23T15:10:14Z",
+   "since": "2026-11-23T15:10:14Z"
+  },
+  {
+   "title": "Prompt Tracking: How to Find (and Fix) Your AI Visibility Gaps",
+   "url": "https://backlinko.com/llm-prompt-tracking",
+   "summary": "Your brand could be ranking #1 on Google, but still be invisible to AI. Absent from conversations your customers are having with large language models (LLMs) about your category. Or worse, showing up…",
+   "published": "2026-08-13T21:23:04Z",
+   "source": "Backlinko",
+   "source_id": "backlinko",
+   "img": "img/325a8b0ef7192378.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "870093af6c",
+   "topics": [
+    "llm",
+    "prompting"
+   ],
+   "desks": [
+    "ai",
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://backlinko.com/app/uploads/2026/04/google-serp-ai-visibility.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "870093af6c",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-11-23T15:10:14Z",
+   "since": "2026-11-23T15:10:14Z"
+  }
+ ],
+ "trending": {
+  "ai": [
+   {
+    "topic": "llm",
+    "heat": 30.43,
+    "count": 31,
+    "url": "https://news.ycombinator.com/item?id=50852005",
+    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+    "source": "Hacker News",
+    "blurb": "31 cuộc thảo luận về Mô hình ngôn ngữ trong 30 ngày; sôi nhất trên Hacker News (2114 điểm, 1024 bình luận)."
+   },
+   {
+    "topic": "agents",
+    "heat": 12.75,
+    "count": 14,
+    "url": "https://news.ycombinator.com/item?id=50869724",
+    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+    "source": "Hacker News",
+    "blurb": "14 cuộc thảo luận về Agent & công cụ trong 30 ngày; sôi nhất trên Hacker News (707 điểm, 269 bình luận)."
+   },
+   {
+    "topic": "graphics",
+    "heat": 2.93,
+    "count": 3,
+    "url": "https://github.com/wrong-nebula/sculta",
+    "title": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling…",
+    "source": "GitHub",
+    "blurb": "3 cuộc thảo luận về Đồ hoạ & shader trong 30 ngày; sôi nhất trên GitHub (37027 điểm, 0 bình luận)."
+   }
+  ],
+  "design": [
+   {
+    "topic": "agents",
+    "heat": 3.47,
+    "count": 5,
+    "url": "https://news.ycombinator.com/item?id=50686688",
+    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+    "source": "Hacker News",
+    "blurb": "5 cuộc thảo luận về Agent & công cụ trong 30 ngày; sôi nhất trên Hacker News (667 điểm, 323 bình luận)."
+   },
+   {
+    "topic": "typography",
+    "heat": 2.71,
+    "count": 3,
+    "url": "https://news.ycombinator.com/item?id=50677091",
+    "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+    "source": "Hacker News",
+    "blurb": "3 cuộc thảo luận về Chữ & bố cục trong 30 ngày; sôi nhất trên Hacker News (190 điểm, 76 bình luận)."
+   },
+   {
+    "topic": "ui-design",
+    "heat": 1.96,
+    "count": 3,
+    "url": "https://news.ycombinator.com/item?id=50842243",
+    "title": "CSS Wrapped 2026",
+    "source": "Hacker News",
+    "blurb": "3 cuộc thảo luận về UI & giao diện trong 30 ngày; sôi nhất trên Hacker News (100 điểm, 59 bình luận)."
+   },
+   {
+    "topic": "ux-design",
+    "heat": 1.66,
+    "count": 2,
+    "url": "https://news.ycombinator.com/item?id=50752861",
+    "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+    "source": "Hacker News",
+    "blurb": "2 cuộc thảo luận về UX trong 30 ngày; sôi nhất trên Hacker News (370 điểm, 267 bình luận)."
+   },
+   {
+    "topic": "ai-coding",
+    "heat": 1.63,
+    "count": 2,
+    "url": "https://github.com/mocasus/unprompted",
+    "title": "mocasus/unprompted: Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn…",
+    "source": "GitHub",
+    "blurb": "2 cuộc thảo luận về Lập trình cùng AI trong 30 ngày; sôi nhất trên GitHub (742 điểm, 0 bình luận)."
+   }
+  ],
+  "finance": [],
+  "gamedev": [
+   {
+    "topic": "godot",
+    "heat": 5.64,
+    "count": 7,
+    "url": "https://news.ycombinator.com/item?id=50729675",
+    "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+    "source": "Hacker News",
+    "blurb": "7 cuộc thảo luận về Godot trong 30 ngày; sôi nhất trên Hacker News (244 điểm, 278 bình luận)."
+   },
+   {
+    "topic": "unity",
+    "heat": 4.48,
+    "count": 6,
+    "url": "https://github.com/Tingsokolov/unity-muse",
+    "title": "Tingsokolov/unity-muse: Unity Muse is an AI assistant for Unity that generates textures, animations, and code from text prompts inside the…",
+    "source": "GitHub",
+    "blurb": "6 cuộc thảo luận về Unity trong 30 ngày; sôi nhất trên GitHub (394 điểm, 0 bình luận)."
+   },
+   {
+    "topic": "agents",
+    "heat": 2.92,
+    "count": 3,
+    "url": "https://github.com/nexu-io/opengame",
+    "title": "nexu-io/opengame: The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex…",
+    "source": "GitHub",
+    "blurb": "3 cuộc thảo luận về Agent & công cụ trong 30 ngày; sôi nhất trên GitHub (7567 điểm, 0 bình luận)."
+   },
+   {
+    "topic": "graphics",
+    "heat": 2.27,
+    "count": 3,
+    "url": "https://github.com/voyager-so/physika",
+    "title": "voyager-so/physika: Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct…",
+    "source": "GitHub",
+    "blurb": "3 cuộc thảo luận về Đồ hoạ & shader trong 30 ngày; sôi nhất trên GitHub (647 điểm, 0 bình luận)."
+   },
+   {
+    "topic": "indie-games",
+    "heat": 1.68,
+    "count": 2,
+    "url": "https://news.ycombinator.com/item?id=50990964",
+    "title": "The next generation of game development",
+    "source": "Hacker News",
+    "blurb": "2 cuộc thảo luận về Game indie trong 30 ngày; sôi nhất trên Hacker News (58 điểm, 99 bình luận)."
+   }
+  ],
+  "marketing": []
+ },
+ "errors": [
+  "ai/anthropic-news: HTTPError: HTTP Error 404: Not Found",
+  "ai/deepmind: ParseError: not well-formed (invalid token): line 1, column 0",
+  "finance/irs-news: HTTPError: HTTP Error 404: Not Found",
+  "finance/investor-gov: HTTPError: HTTP Error 403: Forbidden",
+  "gamedev/gdc-vault: ParseError: not well-formed (invalid token): line 7, column 107"
+ ],
+ "blocked_injection": 0,
+ "dedup": {
+  "n": 181,
+  "new": 36,
+  "update": 2,
+  "repeat": 143
+ }
+}
