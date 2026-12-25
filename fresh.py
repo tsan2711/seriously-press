@@ -44,7 +44,7 @@ def stamp(arts, days, now):
         for a in d.get("articles", []): old[a.get("sid") or a["id"], a.get("rev") or 0] = a["since"]; old.setdefault(a.get("sid") or a["id"], a["first_seen"])
     for a in arts:
         k, r = a.get("sid") or a["id"], a.get("rev") or 0
-        a["published"] = norm(a.get("published")); a["first_seen"] = old.get(k) or now; a["since"] = old.get((k, r)) or (now if r else a["first_seen"])
+        a["published"] = norm(a.get("published")); a["first_seen"] = old.get(k) or a.get("first_seen") or now; a["since"] = old.get((k, r)) or (now if r else a["first_seen"])
     return arts
 
 def day_vn(s):
@@ -54,7 +54,7 @@ def score(a, now):
     """Tươi (nửa đời ~17 giờ) + độ nổi có trần. Không ngày đăng → tính theo giờ thấy lần đầu, trừ nhẹ."""
     t = parse(a.get("published")); known = bool(t); t = t or parse(a.get("first_seen")) or now
     h = max(0.0, (now - t).total_seconds() / 3600)
-    return math.exp(-h / 24) - (0 if known else .15) + .6 * min(1, math.log10(1 + max(0, a.get("points") or 0)) / 3)
+    return math.exp(-h / 24) - (0 if known else .15) + .6 * min(1, math.log10(1 + max(0, a.get("weight") or a.get("points") or 0)) / 3)
 
 AI_WORD = re.compile(r"\b(AI|LLMs?|AGI|Opus|Sonnet|chatbots?|neural)\b")
 def hn_desks(a, topics):

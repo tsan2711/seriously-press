@@ -2,7 +2,7 @@
 # Chạy thật ở repo công khai seriously-press (đẩy bằng publish_sync.sh). Trang cũ quá 30 giờ → fresh-watch.yml chạy lại + báo đỏ.
 name: press-daily
 on:
-  schedule: [{ cron: "30 0 * * *" }]   # 00:30 UTC = 07:30 giờ VN
+  schedule: [{ cron: "17 1 * * *" }, { cron: "17 7 * * *" }]   # 08:17 + 14:17 giờ VN; Talking Fingers ra số khoảng 00:36 UTC, lượt hai vớt khi số ra muộn hoặc GitHub bỏ lượt
   workflow_dispatch: {}
   push: { branches: [main], paths: ["config/**", "web/**", "*.py", "tests/**", "requirements.txt"] }
 permissions: { contents: write, pages: write, id-token: write }
@@ -31,7 +31,7 @@ jobs:
         continue-on-error: ${{ github.event_name == 'schedule' }}
         run: |
           rc=0
-          for t in test_share test_run sim_personalize test_engagement test_freshness test_labels test_home_order; do
+          for t in test_briefing test_share test_run sim_personalize test_engagement test_freshness test_labels test_home_order; do
             python3 tests/$t.py || { echo "::error::$t đỏ"; rc=1; }
           done
           exit $rc

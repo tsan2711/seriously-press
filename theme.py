@@ -1,7 +1,7 @@
 """Theme BẢNG TIN (art theme C v2 = depts/art/out/press/themes/c_v2_review: bảng ghim, thẻ rách, ảnh halftone, dây đỏ), không 3D. Dữ liệu thật qua Ctx(day, topics, desks).
 CSS web/style.css, JS web/app.js. Không ảnh minh hoạ sinh bằng PIL (art có, site thì không)."""
 import math, html, re, random, hashlib, os, json, glob, datetime as dt
-import fresh
+import briefing, fresh
 
 NAME = "Bản Tin"
 e = lambda s: html.escape(str(s or ""), quote=True)
@@ -74,6 +74,7 @@ class Ctx:
     def when(s, a):
         """Giờ đăng dạng <time>: HTML ghi ngày tuyệt đối, app.js đổi thành "3 giờ trước" theo giờ máy người đọc."""
         d = fresh.day_vn(a.get("published"))
+        if d and a.get("day_only"): return f'<time datetime="{a["published"][:10]}">{d.day}/{d.month}</time>'   # nguồn chỉ ghi ngày → không bịa giờ
         return f'<time datetime="{a["published"]}">{d.day}/{d.month}</time>' if d else '<span class="nd">không rõ ngày</span>'
     def why(s, a):
         t = s.tl(s.topic(a))
@@ -194,6 +195,8 @@ def foot():
 def page(name, title, body, cur=None):
     return head(name, title) + mast(cur or name) + body + foot() + "</body></html>\n"
 
+def sec_of(a): return a.get("sec") if a.get("sec") in briefing.GROUPS else ""
+
 def desk_of(a):
     """Ban chính của bài (đầu danh sách desks có trong cấu hình)."""
     return next((d for d in a.get("desks", []) if d in B.DN), None)
@@ -271,7 +274,7 @@ def ex_of(a):
 def card(a, i=0, photo=None, cls="", lead=False):
     """Một hàng tin. Nhãn Mới/Cập nhật/Đã đọc tuỳ NGƯỜI ĐỌC nên app.js gắn từ các data-*, không in sẵn ở đây."""
     st = a.get("status", "new"); t = B.topic(a); note = f'<p class="upn">{e(a["update_note"])}</p>' if st == "update" and a.get("update_note") else ""
-    return f"""<article class="card {cls}"{desk_attr(a, f"--i:{i}")} data-id="{e(a['id'])}" data-sid="{e(a.get('sid', ''))}" data-rev="{a.get('rev', 0)}" data-st="{st}" data-topic="{e(t)}" data-since="{e(a.get('since', ''))}" data-pts="{a.get('pts', 0)}" data-src="{e(a['source'])}">
+    return f"""<article class="card {cls}"{desk_attr(a, f"--i:{i}")} data-id="{e(a['id'])}" data-sid="{e(a.get('sid', ''))}" data-rev="{a.get('rev', 0)}" data-st="{st}" data-topic="{e(t)}" data-since="{e(a.get('since', ''))}" data-pts="{a.get('weight') or a.get('pts', 0)}"{f' data-sec="{sec_of(a)}"' if sec_of(a) else ''} data-src="{e(a['source'])}">
 {thumb(a, lead, i)}<div class="cb"><h3><a href="{e(a['url'])}" rel="noopener">{e(a['title'])}</a></h3>{note}{ex_of(a)}
 <p class="meta"><span class="sr-n">{e(a['source'])}</span> · {B.when(a)}{(" " + B.tlink(t)) if t in getattr(B, "TPAGES", {}) else ""}</p></div></article>"""
 
@@ -329,9 +332,17 @@ def repo_section(d=None):
             f'<p>GitHub đáng xem{" · lấy ngày " + day if day else ""}</p></div><div class="rgrid">{"".join(repo_note(r) for r in pick)}</div>'
             f'<p class="rall"><a class="btn" href="repos.html">Xem tất cả {len(rs)} repo →</a></p></section>')
 
-HOME_N, HOME_DESK = 24, 3
+HOME_N, HOME_DESK, BRIEF_MIN = 24, 3, 6
+def credit():
+    """Ghi công nguồn chính, nói rõ cách nó được làm."""
+    b = max((a["brief"] for a in B.ARTS if a.get("brief")), default="")
+    return f'<p class="credit" data-credit>Tin chọn từ <a href="{briefing.HOME}news/{b}/" rel="noopener">bản điểm tin {int(b[8:])}/{int(b[5:7])} của Talking Fingers</a>: AI viết, máy kiểm tra, mỗi tin dẫn thẳng nguồn gốc.</p>' if b else ""
 def home_arts():
     """24 bài của số báo: mỗi ban ≥3 bài điểm cao nhất (nếu có), còn lại theo điểm; xếp theo điểm, không quá 2 bài liền cùng nguồn."""
+    tf = [a for a in B.ARTS if a.get("brief")]
+    if len(tf) >= BRIEF_MIN:   # nguồn chính còn sống → trang chủ chỉ gồm tin của nó; chết quá 3 ngày → tự về cách chọn cũ
+        tf = fresh.spread(sorted(tf, key=lambda a: -fresh.score(a, B.NOW))[:HOME_N])
+        return fresh.highlights(tf, sec_of, lambda a: bool(a.get("img")))[0]
     rank = sorted([a for a in B.ARTS if a["desks"]] or B.ARTS, key=lambda a: -fresh.score(a, B.NOW)); pick = {}
     for d in B.DESK_ORDER:
         for a in [a for a in rank if d in a["desks"]][:HOME_DESK]: pick.setdefault(a["id"], a)
@@ -358,7 +369,7 @@ def rest_line(shown):
 
 def home():
     arts = home_arts(); d = dt.date.fromisoformat(B.DAY)
-    return f"""<main id="main"><h1 class="vh">Bảng tin hôm nay</h1><div class="home"><section class="gen-sec" data-general data-ed="{B.GEN}" data-day="{B.DAY}" aria-labelledby="gn"><h2 id="gn" class="sec-h gen-h">Tin mới nhất</h2><p class="readall"><span class="stl" data-stl role="status" aria-live="polite">Số ngày {d.day}/{d.month}, {len(arts)} tin</span> <button class="btn" type="button" data-readall>Đánh dấu đã đọc</button> <span class="ra-undo" data-readall-undo role="status" aria-live="polite" hidden><span data-readall-msg></span> <button class="btn" type="button" data-readall-undo-btn>Hoàn tác</button></span></p><p class="stale" data-stale role="status" hidden></p>{board(arts, hl=5).replace('class="grid"', 'class="grid" data-gen', 1)}{rest_line(len(arts))}</section>{FORYOU}{SHAREFEED}{repo_section()}</div></main>"""
+    return f"""<main id="main"><h1 class="vh">Bảng tin hôm nay</h1><div class="home"><section class="gen-sec" data-general data-ed="{B.GEN}" data-day="{B.DAY}" aria-labelledby="gn"><h2 id="gn" class="sec-h gen-h">Tin mới nhất</h2><p class="readall"><span class="stl" data-stl role="status" aria-live="polite">Số ngày {d.day}/{d.month}, {len(arts)} tin</span> <button class="btn" type="button" data-readall>Đánh dấu đã đọc</button> <span class="ra-undo" data-readall-undo role="status" aria-live="polite" hidden><span data-readall-msg></span> <button class="btn" type="button" data-readall-undo-btn>Hoàn tác</button></span></p><p class="stale" data-stale role="status" hidden></p>{credit() if arts and arts[0].get("brief") else ""}{board(arts, hl=5).replace('class="grid"', 'class="grid" data-gen', 1)}{rest_line(len(arts))}</section>{FORYOU}{SHAREFEED}{repo_section()}</div></main>"""
 
 def issue_json(by="tự động"):
     """Số báo của một ngày (cron) dạng gọn cho trình duyệt: ≤24 bài; trả (mục trong issues.json, nội dung)."""

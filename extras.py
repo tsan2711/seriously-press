@@ -25,7 +25,7 @@ def _rows(root, topics, desks):
             s = json.loads(line)
             if s['sid'] in by: continue
             e = s['entries'][-1]
-            by[s['sid']] = [s['sid'], e['title'], e['url'], e['src'], e['d'], s.get('topics', [])[:3], '', '', 0, s['sid']]
+            by[s['sid']] = [s['sid'], e.get('title', s['title']), e['url'], e['src'], e['d'], s.get('topics', [])[:3], '', '', 0, s['sid']]
     return sorted(by.values(), key=lambda r: r[4], reverse=True)
 
 
@@ -39,8 +39,8 @@ def build_search(root, topics, desks):
     if os.path.exists(kb):
         for line in open(kb, encoding='utf8'):
             s = json.loads(line)
-            if len({e['d'] + e['title'] for e in s['entries']}) > 1:
-                st[s['sid']] = [[e['d'], e['title'][:120], e['src'], e['url']] for e in s['entries']][-12:]
+            if len({e['d'] + e.get('title', s['title']) for e in s['entries']}) > 1:
+                st[s['sid']] = [[e['d'], e.get('title', s['title'])[:120], e['src'], e['url']] for e in s['entries']][-12:]
     json.dump(st, open(f'{pub}/stories.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
     return len(rows)
 

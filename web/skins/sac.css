@@ -269,10 +269,15 @@ select{appearance:none;-webkit-appearance:none;min-height:44px;padding:0 32px 0 
 }
 @media (min-width:1000px){[data-page=desk] main:has(.desk-h[data-desk]){max-width:var(--max)}.desk-h[data-desk]+.grid>.card:not(:first-child) .thumb{width:120px;height:88px}}
 /* nhiều ô cùng ban trong một ngày: xen sắc để không dính thành mảng */
-.home .grid[data-gen]>.hl:nth-child(even):not(.read):is([data-desk=ai]~[data-desk=ai],[data-desk=finance]~[data-desk=finance]){background:color-mix(in srgb,var(--dc) 58%,#05070f)}
-.home .grid[data-gen]>.hl:nth-child(even):not(.read):is([data-desk=gamedev]~[data-desk=gamedev],[data-desk=design]~[data-desk=design],[data-desk=marketing]~[data-desk=marketing]){background:color-mix(in srgb,var(--dc) 55%,#fff)}
+.home .grid[data-gen]>.hl:nth-child(even):not(.read):is([data-desk=ai]:not([data-sec])~[data-desk=ai]:not([data-sec]),[data-sec=model]~[data-sec=model],[data-sec=infra]~[data-sec=infra],[data-desk=finance]~[data-desk=finance]){background:color-mix(in srgb,var(--dc) 58%,#05070f)}
+.home .grid[data-gen]>.hl:nth-child(even):not(.read):is([data-sec=agent]~[data-sec=agent],[data-sec=study]~[data-sec=study],[data-sec=policy]~[data-sec=policy],[data-desk=gamedev]~[data-desk=gamedev],[data-desk=design]~[data-desk=design],[data-desk=marketing]~[data-desk=marketing]){background:color-mix(in srgb,var(--dc) 55%,#fff)}
 .mast .mp .isu,.mast .mp .schemes{box-sizing:border-box!important;width:auto!important;min-width:0!important;max-width:100%!important;margin-inline:0!important}
 .pc-row{display:flex!important;align-items:center;justify-content:flex-start;gap:10px;min-height:44px;width:auto;text-align:left}
 .mast .mp .isu,.mast .mp .isu-c{grid-template-columns:minmax(0,1fr)}.mast .mp .isu>*{min-width:0;max-width:100%;box-sizing:border-box}
 .mast .mp .isu-c:not([hidden]){display:flex!important;gap:8px;width:100%}.mast .mp .isu-c .btn{flex:0 0 44px;min-width:0!important}.mast .mp .isu-c select{flex:1 1 0!important;min-width:0!important;width:0!important;padding-left:8px}
 .frow .pc-row input[type=checkbox]{flex:0 0 20px!important;width:20px!important;min-width:0!important;aspect-ratio:1;margin:0!important}
+/* nhóm mục của bản điểm tin (nguồn chính): mỗi nhóm một màu */
+.card[data-sec=model]{--dc:#2b46f0;--dt:#fff}.card[data-sec=agent]{--dc:#ff6338;--dt:#1a0d08}.card[data-sec=study]{--dc:#ff9fc8;--dt:#1f0a14}.card[data-sec=infra]{--dc:#0b7a4b;--dt:#fff}.card[data-sec=policy]{--dc:#ffcb2e;--dt:#1a1503}
+.card[data-sec=model] .cb::before{content:"Mô hình mới"}.card[data-sec=agent] .cb::before{content:"Agent & lập trình"}.card[data-sec=study] .cb::before{content:"Nghiên cứu & kinh nghiệm"}.card[data-sec=infra] .cb::before{content:"Hạ tầng & chi phí"}.card[data-sec=policy] .cb::before{content:"Chính sách"}
+.credit{margin:4px 0 16px;font-size:.95rem;line-height:1.5;color:var(--ink2)}.credit a{color:inherit;font-weight:600}
+.home .gen-sec:has(.credit) .readall{margin-bottom:0}.home .gen-sec:has(.credit) .stale[hidden]{display:none}

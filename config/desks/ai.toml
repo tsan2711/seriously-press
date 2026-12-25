@@ -2,7 +2,13 @@ id = "ai"
 name = "AI & Agent"
 accent = "#3b4fb8"
 tagline = "Mô hình, agent và cách làm việc cùng chúng."
-hn_queries = ["LLM", "AI agent", "Claude", "MCP model context protocol", "prompt engineering", "open weights model", "diffusion model"]
+# 12-23: bỏ tìm Hacker News ở ban AI, tin chính lấy từ Talking Fingers (mỗi tin có link nguồn gốc)
+hn_queries = []
+[[feed]]
+id = "talkingfingers"
+name = "Talking Fingers"
+kind = "briefing"
+url = "https://talkingfingers.net/news.xml"
 [[feed]]
 id = "simonw"
 name = "Simon Willison"

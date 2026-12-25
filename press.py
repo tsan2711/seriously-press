@@ -173,7 +173,7 @@ def feed_img(it, desc, link):
         if m and (u := good_img(m.group(1), link)): return u
     return ''
 
-import ogimg
+import ogimg, briefing
 
 def parse_feed(raw, feed):
     out = []
@@ -351,9 +351,11 @@ def fetch(date):
             jobs.append((did, 'feed', f))
         for q in d.get('hn_queries', []):
             jobs.append((did, 'hn', q))
+    jobs.sort(key=lambda j: not (j[1] == 'feed' and j[2].get('kind') == 'briefing'))   # trùng link → giữ bản của nguồn chính
     net_start(); PHASES.clear(); WARNS.clear(); fcache = feed_cache_load()
     def run(j):
         did, k, x = j
+        if k == 'feed' and x.get('kind') == 'briefing': return briefing.parse(http_cond(x['url'], fcache), date)
         return parse_feed(http_cond(x['url'], fcache), x) if k == 'feed' else hn(x)
     seen, arts, errs, blocked = {}, [], [], 0
     with phase('nguồn'):
@@ -376,9 +378,10 @@ def fetch(date):
                 continue
             a['engagement'] = eng_norm(a.get('points', 0), a.get('comments', 0), 'hn', cfg) if a['source_id'] == 'hn' else 0.0
             tl, dl = classify(a, topics, did)
+            if a.get('brief'): tl, dl = [t for t in tl if did in topics[t]['desks']], [did]   # bản điểm tin chỉ nói về AI: 'tax', 'market' trong câu không kéo sang ban khác
             a.update(id=hashlib.sha1(key.encode()).hexdigest()[:10], topics=tl, desks=sorted(set(dl) | {did}), summary_by='excerpt' if a['summary'] else 'none')
             seen[key] = a; arts.append(a)
-    arts.sort(key=lambda a: -a.get('engagement', 0))
+    arts.sort(key=lambda a: (-(a.get('weight') or 0), -a.get('engagement', 0)))   # nguồn chính trước: được tìm ảnh/tóm tắt trước khi hết trần mạng
     import imgcache
     # trending chạy TRƯỚC giai đoạn ảnh (trần riêng) để ảnh dùng phần còn lại của 90 s
     with phase('bàn tán'):
@@ -435,7 +438,7 @@ MIN_FRESH = 8
 def fresh_only(arts):
     """Ngày mới LOẠI tin lặp (status=repeat, K2); chỉ giữ new + update. Quá ít tin mới → bù vài tin lặp nổi nhất, gắn 'repeat' để UI ghi 'Đã thấy'."""
     for a in arts: a['title'] = strip_quotes(a.get('title'))   # kể cả số báo cũ trong store
-    fresh = [a for a in arts if a.get('status', 'new') != 'repeat']
+    fresh = [a for a in arts if a.get('status', 'new') != 'repeat' or a.get('brief')]   # tin của bản điểm tin ở lại đủ KEEP_DAYS; nhãn mới/đã thấy do trình duyệt gắn
     if len(fresh) < MIN_FRESH:
         fresh += sorted([a for a in arts if a.get('status') == 'repeat'], key=lambda a: -a.get('engagement', 0))[:MIN_FRESH - len(fresh)]
     return fresh
