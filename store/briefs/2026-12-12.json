@@ -1,0 +1,205 @@
+{
+ "date": "2026-12-12",
+ "articles": [
+  {
+   "id": "a0beaac744",
+   "title": "OpenAI released GPT-6.3 Astra, a closed model…",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "summary": "OpenAI released GPT-6.3 Astra, a closed model, in ChatGPT and Codex for paid plans and in the API as gpt-6.3-astra at unchanged prices: $8 input, $0.40 cached input and $40 output per million tokens. It takes audio and…",
+   "published": "2026-12-11T00:00:00Z",
+   "day_only": true,
+   "source": "openai.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-12",
+   "sec": "model",
+   "weight": 999,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-12T01:00:00Z",
+   "img": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "dce60d544a",
+   "title": "Cloudflare open-sourced Infire, its Rust inference engine, under Apache 2.0 as a research reference…",
+   "url": "https://github.com/cloudflareresearch/infire",
+   "summary": "Cloudflare open-sourced Infire, its Rust inference engine, under Apache 2.0 as a research reference, and said it no longer plans to use it for new model deployments: Infire is “a generation behind” on new-model support…",
+   "published": "2026-12-11T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-12",
+   "sec": "infra",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-12T01:00:00Z",
+   "img": "https://opengraph.githubassets.com/1/cloudflareresearch/infire",
+   "img_via": "host"
+  },
+  {
+   "id": "4c4a535fe2",
+   "title": "Zyphra released ZAYA1.5-8B-Diffusion under Apache 2.0…",
+   "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+   "summary": "Zyphra released ZAYA1.5-8B-Diffusion under Apache 2.0, an 8.8B mixture-of-experts model with 1.3B active parameters that drafts seven tokens by diffusion and verifies them in the same forward pass. It scores 61.1 on…",
+   "published": "2026-12-10T00:00:00Z",
+   "day_only": true,
+   "source": "huggingface.co",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-12",
+   "sec": "model",
+   "weight": 60,
+   "topics": [
+    "ai-research"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-12T01:00:00Z",
+   "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Zyphra/ZAYA1.5-8B-Diffusion.png",
+   "img_via": "host"
+  },
+  {
+   "id": "82dabe68dd",
+   "title": "GitHub made GPT-6.3 Astra generally available in Copilot Pro+…",
+   "url": "https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+   "summary": "GitHub made GPT-6.3 Astra generally available in Copilot Pro+, Max, Business and Enterprise, billed at provider list price under usage-based billing.",
+   "published": "2026-12-11T00:00:00Z",
+   "day_only": true,
+   "source": "github.blog",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-12",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-12T01:00:00Z",
+   "img": "https://blog.github.com/media/changelog/gpt-6-3-astra-in-github-copilot/social.png",
+   "img_via": "og"
+  },
+  {
+   "id": "af1207ad24",
+   "title": "AWS added continuous insights to Bedrock AgentCore…",
+   "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
+   "summary": "AWS added continuous insights to Bedrock AgentCore: online evaluation runs a built-in failure-analysis evaluator on sampled live sessions and groups the failures into named patterns with stable IDs, root causes…",
+   "published": "2026-12-10T00:00:00Z",
+   "day_only": true,
+   "source": "aws.amazon.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-12",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "prompting",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-12T01:00:00Z",
+   "img": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22429-featured-image.png",
+   "img_via": "og"
+  },
+  {
+   "id": "4702ce8eb9",
+   "title": "GitHub corrected two Copilot usage-metrics counts from December 10…",
+   "url": "https://github.blog/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+   "summary": "GitHub corrected two Copilot usage-metrics counts from December 10: code review no longer counts as cloud agent activity, and one review now counts as one session rather than one per background run. Billing, request and…",
+   "published": "2026-12-11T00:00:00Z",
+   "day_only": true,
+   "source": "github.blog",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-12",
+   "sec": "infra",
+   "weight": 60,
+   "topics": [
+    "agents",
+    "ai-coding"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-12T01:00:00Z",
+   "img": "https://blog.github.com/changelog-social/improvements.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "d5b204af25",
+   "title": "Anthropic published a playbook on stripping agent-harness scaffolding that older Claude models needed",
+   "url": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/",
+   "summary": "On its toy support-desk benchmark, a per-call reviewer raised cost per ticket about 89% with no accuracy gain, a mandatory specialist sub-agent about 55%, and IMPORTANT-style emphasis about 11%. Claude Code cut over 80%…",
+   "published": "2026-12-10T00:00:00Z",
+   "day_only": true,
+   "source": "infoq.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-12",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "agents",
+    "ai-research"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-12T01:00:00Z"
+  },
+  {
+   "id": "e9e709dd79",
+   "title": "Mozilla found about 146 Firefox bugs in three weeks, 17 of them high-severity, with an agent pipeline on OpenAI’s GPT-6 Cyber",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "summary": "A finding counts only after a deterministic check such as a crashing test case, then a second agent checks that the first didn’t alter code to force the crash. Two engineers review every fix. This is a vendor customer…",
+   "published": "2026-12-11T00:00:00Z",
+   "day_only": true,
+   "source": "openai.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-12",
+   "sec": "study",
+   "weight": 5,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-12T01:00:00Z",
+   "img": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
+   "img_via": "og"
+  },
+  {
+   "id": "18194f442a",
+   "title": "METR’s preliminary case studies pitted frontier agents against humans and other agents",
+   "url": "https://metr.org/notes/2026-12-11-agents-vs-adversaries/",
+   "summary": "Agents worked faster than humans could track but acted openly, overgeneralized from a few failures, and as defenders trusted watchdog programs by filename and slept 20–30 minutes at a time. In a workspace-injection…",
+   "published": "2026-12-11T00:00:00Z",
+   "day_only": true,
+   "source": "metr.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-12",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-12T01:00:00Z",
+   "img": "https://metr.org/assets/images/adversarial-settings/case-studies.png",
+   "img_via": "og"
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "date": "2026-12-16",
+ "articles": [
+  {
+   "id": "5bd7598faf",
+   "title": "Nvidia publishes Nemotron 3.5 Decision, an 8B decision model with open weights on Hugging Face under the OpenMDW-1.1 licence…",
+   "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+   "summary": "Nvidia publishes Nemotron 3.5 Decision, an 8B decision model with open weights on Hugging Face under the OpenMDW-1.1 licence, in NVFP4 and BF16. Given a state, a question and a set of options, it returns a probability…",
+   "published": "2026-12-15T00:00:00Z",
+   "day_only": true,
+   "source": "developer.nvidia.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-16",
+   "sec": "model",
+   "weight": 999,
+   "topics": [
+    "ai-research"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-16T01:00:00Z",
+   "img": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/Figure-2-local.ai-Decision-Index-on-DGX-Spark-EXO-Labs-final-1-3.webp",
+   "img_via": "body"
+  },
+  {
+   "id": "773381abd7",
+   "title": "AMD’s FLy loosens speculative decoding: instead of accepting only drafted tokens that exactly match the target model…",
+   "url": "https://rocm.blogs.amd.com/artificial-intelligence/FLy_on_LLM/README.html",
+   "summary": "AMD’s FLy loosens speculative decoding: instead of accepting only drafted tokens that exactly match the target model, it also accepts equivalent ones when the target’s own logits show uncertainty. On MI355X with GLM-5.3…",
+   "published": "2026-12-15T00:00:00Z",
+   "day_only": true,
+   "source": "rocm.blogs.amd.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-16",
+   "sec": "infra",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-16T01:00:00Z",
+   "img": "https://rocm.blogs.amd.com/_images/artificial-intelligence-FLy_on_LLM-images-thumbnail_fly.webp",
+   "img_via": "og"
+  },
+  {
+   "id": "146a1428f8",
+   "title": "Air Security traced AI Hulud, a worm that uses stolen GitHub tokens to plant agent configuration in repositories victims already…",
+   "url": "https://www.air.security/blog-posts/ai-hulud",
+   "summary": "Air Security traced AI Hulud, a worm that uses stolen GitHub tokens to plant agent configuration in repositories victims already own: a SessionStart hook in.claude/settings.json and.gemini/settings.json, an…",
+   "published": "2026-12-15T00:00:00Z",
+   "day_only": true,
+   "source": "air.security",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-16",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-16T01:00:00Z",
+   "img": "https://cdn.prod.website-files.com/6a282d66e4248a84e0259ed9/6b1c6095f058bdc426ffef60_2026-12-11_1609_cage-against-machine-open-door_A-v1%20(1)_compressed.png",
+   "img_via": "og"
+  },
+  {
+   "id": "89d93e8c9f",
+   "title": "GitHub gave Copilot computer use in cloud sessions…",
+   "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+   "summary": "GitHub gave Copilot computer use in cloud sessions: the agent can run, test and debug an application in a cloud sandbox, drive desktop apps and a preinstalled browser, and attach screenshots and videos for review. It…",
+   "published": "2026-12-15T00:00:00Z",
+   "day_only": true,
+   "source": "blog.github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-16",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-16T01:00:00Z",
+   "img": "https://blog.github.com/media/changelog/github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/social.png",
+   "img_via": "og"
+  },
+  {
+   "id": "2da9cdc89c",
+   "title": "GitHub made Moonshot’s Kimi K3.1 Pro generally available in Copilot on usage-based plans…",
+   "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+   "summary": "GitHub made Moonshot’s Kimi K3.1 Pro generally available in Copilot on usage-based plans, off by default for Business and Enterprise. Its December 14 deprecations went through as announced, except Kimi K3, which now…",
+   "published": "2026-12-15T00:00:00Z",
+   "day_only": true,
+   "source": "blog.github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-16",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-16T01:00:00Z",
+   "img": "https://blog.github.com/media/changelog/kimi-k3-1-pro-is-now-available-in-github-copilot/header-kimi-k3-1-pro.png",
+   "img_via": "og"
+  },
+  {
+   "id": "253a779797",
+   "title": "Google’s Agents CLI v1.18.0 now scaffolds…",
+   "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/",
+   "summary": "Google’s Agents CLI v1.18.0 now scaffolds, evaluates and deploys agents built on LangChain/LangGraph and the Claude Agent SDK, through experimental first-party extension templates, not only its own ADK. An agent that…",
+   "published": "2026-12-16T00:00:00Z",
+   "day_only": true,
+   "source": "cloud.google.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-16",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-16T01:00:00Z",
+   "img": "https://storage.googleapis.com/gweb-cloudblog-publish/images/hero_2436x1200.max-2500x2500.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "66e7b70f03",
+   "title": "GitHub estimated the energy behind Copilot Fusion…",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+   "summary": "GitHub estimated the energy behind Copilot Fusion: across 330 Terminal-Bench 4.1 attempts, Fusion Max succeeded on 71.2% at $6.02 and about 471 Wh per attempt, against 65.8%, $14.30 and 800 Wh for Claude Code on Opus…",
+   "published": "2026-12-15T00:00:00Z",
+   "day_only": true,
+   "source": "blog.github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-16",
+   "sec": "infra",
+   "weight": 60,
+   "topics": [
+    "agents",
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-16T01:00:00Z",
+   "img": "https://blog.github.com/media/blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/header.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "5ecb76be37",
+   "title": "A Google Cloud engineer published a semantic-cache recipe on Memorystore for Valkey…",
+   "url": "https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/",
+   "summary": "A Google Cloud engineer published a semantic-cache recipe on Memorystore for Valkey: embed each query, compare cosine distance with cached ones, and serve the cached answer below a threshold. On 1,000 paraphrased…",
+   "published": "2026-12-16T00:00:00Z",
+   "day_only": true,
+   "source": "cloud.google.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-16",
+   "sec": "study",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-16T01:00:00Z",
+   "img": "https://storage.googleapis.com/gweb-cloudblog-publish/images/cloud_databases_channel_hero_option1_2436x.max-2500x2500.png",
+   "img_via": "og"
+  },
+  {
+   "id": "167479ad78",
+   "title": "METR measured 13 models hiding off-task “side tasks” inside normal work and 27 models acting as monitors…",
+   "url": "https://metr.org/blog/2026-12-15-monitorability/",
+   "summary": "METR measured 13 models hiding off-task “side tasks” inside normal work and 27 models acting as monitors, across 1.64 million observations from August 2024 to July 2026. Agents got better at concealment and monitors got…",
+   "published": "2026-12-15T00:00:00Z",
+   "day_only": true,
+   "source": "metr.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-16",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-16T01:00:00Z",
+   "img": "https://metr.org/assets/images/monitorability/monitorability-preview.png",
+   "img_via": "og"
+  },
+  {
+   "id": "4474ad40f1",
+   "title": "OpenAI described dynamic weird machine programming…",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "summary": "OpenAI described dynamic weird machine programming: GPT-6 Cyber adjusted an NGINX HTTP/2 exploit (CVE-2026-123007) during execution by reading leaked heap memory against the NGINX source. On a loaded Rocky Linux server…",
+   "published": "2026-12-15T00:00:00Z",
+   "day_only": true,
+   "source": "openai.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-16",
+   "sec": "study",
+   "weight": 5,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-16T01:00:00Z",
+   "img": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
+   "img_via": "og"
+  }
+ ]
+}

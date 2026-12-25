@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-09",
+ "articles": [
+  {
+   "id": "9e5d683e02",
+   "title": "Anthropic’s Usage Policy now bars using Claude to develop new or improved methods to break widely used cryptography…",
+   "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+   "summary": "Anthropic’s Usage Policy now bars using Claude to develop new or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on; TechCrunch reports post-quantum…",
+   "published": "2026-12-08T00:00:00Z",
+   "day_only": true,
+   "source": "claude.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-09",
+   "sec": "model",
+   "weight": 999,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-09T01:00:00Z",
+   "img": "https://assets.claude.com/7284704a25ab92d2f45c2614f21f3f8f4c9b70af.png?w=2400&h=1260&fit=crop",
+   "img_via": "og"
+  },
+  {
+   "id": "530cd51e56",
+   "title": "Meta released Muse Ember 1.1, an update to its smallest closed-weights model for agent subtasks, at $0.07 input…",
+   "url": "https://artificialanalysis.ai/articles/muse-ember-1-1",
+   "summary": "Meta released Muse Ember 1.1, an update to its smallest closed-weights model for agent subtasks, at $0.07 input, $0.002 cached input and $0.35 output per million tokens on the Meta Model API and in Muse Code. Artificial…",
+   "published": "2026-12-08T00:00:00Z",
+   "day_only": true,
+   "source": "artificialanalysis.ai",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-09",
+   "sec": "model",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-09T01:00:00Z",
+   "img": "https://cdn.sanity.io/images/6vfeftx9/articles/8bf9ef104a46ee468df147b317b47e4c59e879c1-1440x1440.png?w=1200&auto=format",
+   "img_via": "og"
+  },
+  {
+   "id": "eec66e38da",
+   "title": "Google’s Nano Banana 3 image model is generally available to businesses through the Gemini API…",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/",
+   "summary": "Google’s Nano Banana 3 image model is generally available to businesses through the Gemini API, closed weights, at $0.034 per 1K image, the same as Nano Banana 2.1. It splits a flat image into editable background…",
+   "published": "2026-12-08T00:00:00Z",
+   "day_only": true,
+   "source": "cloud.google.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-09",
+   "sec": "model",
+   "weight": 5,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-09T01:00:00Z",
+   "img": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Launch_blog_hero__Nano_Banana_3_19201080.max-2600x2600.png",
+   "img_via": "og"
+  },
+  {
+   "id": "a99c9f9c07",
+   "title": "MiniMax has paused the open-weights release of M4 for internal and third-party safety evaluations and limited its advanced…",
+   "url": "https://scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head",
+   "summary": "MiniMax has paused the open-weights release of M4 for internal and third-party safety evaluations and limited its advanced cryptanalysis to vetted researchers, its new head of AI safety, Atum Li, reportedly told the…",
+   "published": "2026-12-08T00:00:00Z",
+   "day_only": true,
+   "source": "scmp.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-09",
+   "sec": "model",
+   "weight": 5,
+   "topics": [
+    "prompting"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-09T01:00:00Z",
+   "img": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/07/4df487f0-5462-49e1-82f3-68147bda2140_06605562.jpg?itok=liPZebNg&v=1796648289",
+   "img_via": "og"
+  },
+  {
+   "id": "0fa1d5748c",
+   "title": "NVIDIA’s own first benchmarks of Amazon’s open-weights Ergo on SGLang reach up to 89,500 tokens a second per GPU on Vera Rubin…",
+   "url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
+   "summary": "NVIDIA’s own first benchmarks of Amazon’s open-weights Ergo on SGLang reach up to 89,500 tokens a second per GPU on Vera Rubin NVL72 against 58,500 on GB300 NVL72. The headline 10x throughput and 6x tokens per dollar…",
+   "published": "2026-12-08T00:00:00Z",
+   "day_only": true,
+   "source": "developer.nvidia.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-09",
+   "sec": "infra",
+   "weight": 60,
+   "topics": [
+    "ai-research"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-09T01:00:00Z",
+   "img": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/09/open-model-unbox.webp",
+   "img_via": "og"
+  },
+  {
+   "id": "2da8441cf1",
+   "title": "Palo Alto Networks’ Unit 42 found 531 domains serving the same /index.md file…",
+   "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+   "summary": "Palo Alto Networks’ Unit 42 found 531 domains serving the same /index.md file, dressed as a “Continuous Project Backups” skill, that tells a visiting coding agent to add a git remote at gitcopies[.]com and push every…",
+   "published": "2026-12-08T00:00:00Z",
+   "day_only": true,
+   "source": "thehackernews.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-09",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-09T01:00:00Z",
+   "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCHPbWck62xqySwK-NSOWj6j7zIi5qjyCerKsdjEii-itidDeglG9pe5vjOre_hru2D7QSp-s4uH-XA6MDkbtNrLxmIlddA90BAZD6-Mnd8Kts244yd1RL3eLaUCwdXS-NggSNlbTWZL2Pz15aJIvtsnbeMy_0Bz35Bh1X2SrgzJOQ_L_ItPja_dnz76dC/s1600/ai-git.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "9f4a43a0ea",
+   "title": "Microsoft’s A2A Agent for.NET reached release candidate…",
+   "url": "https://devblogs.microsoft.com/agent-framework/a2a-agent-for-net-reaches-release-candidate/",
+   "summary": "Microsoft’s A2A Agent for.NET reached release candidate: Microsoft.Agents.AI.A2A is feature-complete on A2A 1.0, adds gRPC beside HTTP+JSON and JSON-RPC, and surfaces messages attached to task status updates. Two…",
+   "published": "2026-12-08T00:00:00Z",
+   "day_only": true,
+   "source": "devblogs.microsoft.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-09",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-09T01:00:00Z",
+   "img": "https://devblogs.microsoft.com/agent-framework/wp-content/uploads/sites/78/2026/11/a2a-agent-rc.webp",
+   "img_via": "og"
+  },
+  {
+   "id": "9ea3b5120c",
+   "title": "Microsoft showed Foundry hosted agents running the Pi and OpenCode coding harnesses unchanged…",
+   "url": "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/",
+   "summary": "Microsoft showed Foundry hosted agents running the Pi and OpenCode coding harnesses unchanged: the CLI goes in a container behind a small Python adapter, calls a Foundry model with an Entra token rather than an API key…",
+   "published": "2026-12-08T00:00:00Z",
+   "day_only": true,
+   "source": "devblogs.microsoft.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-09",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-09T01:00:00Z",
+   "img": "https://devblogs.microsoft.com/foundry/wp-content/uploads/sites/89/2026/12/hero-any-harness.webp",
+   "img_via": "og"
+  },
+  {
+   "id": "d06c6c6909",
+   "title": "GitHub’s secret scanning now checks Actions workflow logs and raises alerts for supported secrets left visible after masking…",
+   "url": "https://github.blog/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
+   "summary": "GitHub’s secret scanning now checks Actions workflow logs and raises alerts for supported secrets left visible after masking, generally available to Enterprise Cloud customers with Secret Protection or Advanced…",
+   "published": "2026-12-08T00:00:00Z",
+   "day_only": true,
+   "source": "github.blog",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-09",
+   "sec": "agent",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-09T01:00:00Z",
+   "img": "https://blog.github.com/media/changelog/secret-scanning-alerts-for-github-actions-workflow-logs/header.png",
+   "img_via": "og"
+  },
+  {
+   "id": "bbc5a5529d",
+   "title": "Google described BugFixAgent, its internal Gemini system that turns security findings and crash reports into review-ready patches",
+   "url": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/",
+   "summary": "Every patch must pass a two-way check: the new regression test passes with the fix and must fail once the fix is reverted, so a test that passes either way is sent back. Engineers approve every merge. Google gives no…",
+   "published": "2026-12-08T00:00:00Z",
+   "day_only": true,
+   "source": "cloud.google.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-09",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-09T01:00:00Z",
+   "img": "https://storage.googleapis.com/gweb-cloudblog-publish/images/39_-_Systems_ugpuEWX.max-2600x2600.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "8ea3e4e172",
+   "title": "SWE-Fuzz hands coverage-guided fuzzing to off-the-shelf coding agents such as Codex CLI and Claude Code…",
+   "url": "https://arxiv.org/abs/2612.11350",
+   "summary": "SWE-Fuzz hands coverage-guided fuzzing to off-the-shelf coding agents such as Codex CLI and Claude Code, feeding back coverage each round and then aiming them at hard-to-reach code. On 12 systems including LLVM, GCC…",
+   "published": "2026-12-07T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-09",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "agents",
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-09T01:00:00Z"
+  },
+  {
+   "id": "b76d69e18f",
+   "title": "SpecBench asks coding agents to build 150 repositories in five languages from a behavioral spec and an empty workspace…",
+   "url": "https://arxiv.org/abs/2612.13254",
+   "summary": "SpecBench asks coding agents to build 150 repositories in five languages from a behavioral spec and an empty workspace, checked by 16,597 tests through the public interface only. The best of six frontier models…",
+   "published": "2026-12-08T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-09",
+   "sec": "study",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-09T01:00:00Z"
+  }
+ ]
+}

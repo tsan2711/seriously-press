@@ -1,0 +1,291 @@
+{
+ "date": "2026-12-08",
+ "articles": [
+  {
+   "id": "a309e17eed",
+   "title": "Cohere released Transcribe 2 (about 2B parameters) and Transcribe 2 Nano (about 450M) as open weights under Apache 2.0…",
+   "url": "https://cohere.com/blog/transcribe-2",
+   "summary": "Cohere released Transcribe 2 (about 2B parameters) and Transcribe 2 Nano (about 450M) as open weights under Apache 2.0, covering 14 languages. Transcribe 2 averages 4.39% word error rate on the Open ASR Leaderboard’s…",
+   "published": "2026-12-07T00:00:00Z",
+   "day_only": true,
+   "source": "cohere.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-08",
+   "sec": "model",
+   "weight": 60,
+   "topics": [
+    "ai-research"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-08T01:00:00Z",
+   "img": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/37b39b4dbc602a7cf4db2d5034439fec63629787-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
+   "img_via": "og"
+  },
+  {
+   "id": "309b68ace4",
+   "title": "CausalFlow’s Petit MegaMoE is a mixture-of-experts kernel for AMD Instinct GPUs that overlaps expert compute with GPU-to-GPU…",
+   "url": "https://rocm.blogs.amd.com/ecosystems-and-partners/petit-megamoe/README.html",
+   "summary": "CausalFlow’s Petit MegaMoE is a mixture-of-experts kernel for AMD Instinct GPUs that overlaps expert compute with GPU-to-GPU transfers. On eight MI350X cards serving DeepSeek V4 Pro, CausalFlow’s published result shows…",
+   "published": "2026-12-07T00:00:00Z",
+   "day_only": true,
+   "source": "rocm.blogs.amd.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-08",
+   "sec": "infra",
+   "weight": 60,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-08T01:00:00Z",
+   "img": "https://rocm.blogs.amd.com/_images/ecosystems-and-partners-petit-megamoe-images-petit-megamoe-cover.webp",
+   "img_via": "og"
+  },
+  {
+   "id": "87b3c0e846",
+   "title": "Fujitsu’s PHOTON architecture arranges the KV cache hierarchically and fetches only the entries each token needs",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120",
+   "summary": "Fujitsu says converted open-weights transformers, including Inkling 2 Small, ran 9.3x to 11.4x faster on about one million tokens of context on the same hardware. It is a customer proof of concept, with no weights or…",
+   "published": "2026-12-04T00:00:00Z",
+   "day_only": true,
+   "source": "theregister.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-08",
+   "sec": "model",
+   "weight": 60,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-08T01:00:00Z",
+   "img": "https://image.theregister.com/257169.jpg?imageId=257169&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+   "img_via": "og"
+  },
+  {
+   "id": "630df206d1",
+   "title": "GitHub made Copilot Fusion generally available on every Copilot plan",
+   "url": "https://github.blog/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "summary": "It picks the model, workflow and reasoning effort per agent turn: one model for most turns, a cheap model checked by a judge, or a draft reviewed by critics from another model family. On Artificial Analysis’ Coding…",
+   "published": "2026-12-07T00:00:00Z",
+   "day_only": true,
+   "source": "github.blog",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-08",
+   "sec": "agent",
+   "weight": 999,
+   "topics": [
+    "agents",
+    "ai-research"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-08T01:00:00Z",
+   "img": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
+   "img_via": "og"
+  },
+  {
+   "id": "a2ba13b6c5",
+   "title": "OpenAI, Microsoft, NVIDIA and Notion launched Interoperable Context, a group pledging that skills, plugins…",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/07/ai-giants-try-to-solve-problem-of-too-many-agent-standards-by-creating-yet-another-standards-group/5315144",
+   "summary": "OpenAI, Microsoft, NVIDIA and Notion launched Interoperable Context, a group pledging that skills, plugins, instructions and knowledge bases should move between agent platforms. It builds on MCP, AGENTS.md, Agent Skills…",
+   "published": "2026-12-07T00:00:00Z",
+   "day_only": true,
+   "source": "theregister.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-08",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents",
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-08T01:00:00Z",
+   "img": "https://image.theregister.com/1681567.jpg?imageId=1681567&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+   "img_via": "og"
+  },
+  {
+   "id": "6b2485075b",
+   "title": "Microsoft Foundry’s hosted agents can now run on your own AKS cluster, in public preview",
+   "url": "https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/",
+   "summary": "Foundry keeps the APIs, deployment and routing; each session runs as its own pod in a Kata VM on a dedicated node pool. It needs Kubernetes 1.31 or later and workload identity; only container images deploy, and agent…",
+   "published": "2026-12-07T00:00:00Z",
+   "day_only": true,
+   "source": "devblogs.microsoft.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-08",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-08T01:00:00Z",
+   "img": "https://devblogs.microsoft.com/foundry/wp-content/uploads/sites/89/2026/12/hero-byo-aks.webp",
+   "img_via": "og"
+  },
+  {
+   "id": "c3c7da2eeb",
+   "title": "Anthropic and MIT gave 400 of 960 quantitative social scientists two months of free Claude Max and tracked them for six months",
+   "url": "https://www.anthropic.com/research/social-science-rct",
+   "summary": "Treated researchers started 14% more empirical projects, not statistically significant, and posted or submitted 4% more papers, an estimate whose interval crosses zero; an LLM grader found no quality difference…",
+   "published": "2026-12-07T00:00:00Z",
+   "day_only": true,
+   "source": "anthropic.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-08",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "ai-research"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-08T01:00:00Z",
+   "img": "https://assets.claude.com/01e815051b3b115d141746f140dfbfedf31cf49f.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "70725b8145",
+   "title": "AWS published the Agent Tokenomics Framework…",
+   "url": "https://aws.amazon.com/blogs/opensource/introducing-agent-tokenomics-framework-govern-and-optimize-agentic-ai-costs-on-amazon-bedrock-agentcore/",
+   "summary": "AWS published the Agent Tokenomics Framework, an Apache 2.0 reference for controlling agent token spend on Bedrock AgentCore with the Strands Agents SDK. It covers prompt-cache placement, context management and model…",
+   "published": "2026-12-07T00:00:00Z",
+   "day_only": true,
+   "source": "aws.amazon.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-08",
+   "sec": "infra",
+   "weight": 60,
+   "topics": [
+    "prompting",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-08T01:00:00Z",
+   "img": "https://d2908q01vomqb2.cloudfront.net/ca3512f4dfa95a03169c5a670a4c91a19b3077b4/2026/11/19/Screenshot-2026-11-19-at-10.46.37 AM-1148x630.png",
+   "img_via": "og"
+  },
+  {
+   "id": "018e26780b",
+   "title": "The European Commission designated AWS and Microsoft Azure as the first cloud gatekeepers under the Digital Markets Act…",
+   "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+   "summary": "The European Commission designated AWS and Microsoft Azure as the first cloud gatekeepers under the Digital Markets Act, ending an investigation opened in November 2025. Both have six months to comply. The Commission…",
+   "published": "2026-12-08T00:00:00Z",
+   "day_only": true,
+   "source": "digital-strategy.ec.europa.eu",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-08",
+   "sec": "policy",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-08T01:00:00Z"
+  },
+  {
+   "id": "00192d15d8",
+   "title": "Meta’s ads team runs an orchestrating agent whose subagents propose autoscaling…",
+   "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+   "summary": "Meta’s ads team runs an orchestrating agent whose subagents propose autoscaling, load-balancing and retirement changes for its inference fleet. Engineers approve every change and a separate system runs the canaries. In…",
+   "published": "2026-12-07T00:00:00Z",
+   "day_only": true,
+   "source": "engineering.fb.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-08",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-08T01:00:00Z",
+   "img": "https://engineering.fb.com/wp-content/uploads/2026/12/From-Domain-Expertise-to-AI-Agents.png",
+   "img_via": "og"
+  },
+  {
+   "id": "40bcf391c4",
+   "title": "Hugging Face published recipes for harness adapters…",
+   "url": "https://huggingface.co/blog/harness-adapters-for-all",
+   "summary": "Hugging Face published recipes for harness adapters: LoRA weights trained with GRPO so a frozen model works better inside one agent harness. An Inkling 2 Mini adapter for the Pi harness solved 70.8% of 89 Terminal-Bench…",
+   "published": "2026-12-07T00:00:00Z",
+   "day_only": true,
+   "source": "huggingface.co",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-08",
+   "sec": "study",
+   "weight": 5,
+   "topics": [
+    "ai-art",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-08T01:00:00Z",
+   "img": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png",
+   "img_via": "og"
+  },
+  {
+   "id": "aa117b6e9c",
+   "title": "Writer’s IntentBench sent 145 enterprise drafting prompts to 15 models to see which change instructions without saying so",
+   "url": "https://arxiv.org/abs/2612.03914",
+   "summary": "Claude Opus 5.5 silently overrode them in 42.8% of cases and Fable 5.2 in 29.7%, against 5.8% on average for the other models; one Opus draft rewrote a contract’s payment terms unprompted. Anthropic says Claude is built…",
+   "published": "2026-12-07T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-08",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "prompting"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-08T01:00:00Z"
+  },
+  {
+   "id": "84c676fec8",
+   "title": "Google and Kaggle run a free five-day AI Evaluation Intensive from January 25 to 29…",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "summary": "Google and Kaggle run a free five-day AI Evaluation Intensive from January 25 to 29, 2027, for developers who have already shipped an agent. Each day pairs a whitepaper and codelab with a case study of a real Kaggle…",
+   "published": "2026-12-07T00:00:00Z",
+   "day_only": true,
+   "source": "blog.google",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-08",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "prompting",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-08T01:00:00Z",
+   "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchmarks_Hero.width-1300.png",
+   "img_via": "og"
+  }
+ ]
+}

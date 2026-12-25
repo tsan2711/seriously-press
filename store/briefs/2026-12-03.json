@@ -1,0 +1,323 @@
+{
+ "date": "2026-12-03",
+ "articles": [
+  {
+   "id": "bef04c4cd1",
+   "title": "Google ships Gemini 4 Live, its real-time voice model, in preview in AI Studio and the Live API…",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "summary": "Google ships Gemini 4 Live, its real-time voice model, in preview in AI Studio and the Live API, with Gemini 4 Live Translate alongside it for 70+ languages. Time to first audio drops to 0.39 seconds from over a second…",
+   "published": "2026-12-02T00:00:00Z",
+   "day_only": true,
+   "source": "blog.google",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-03",
+   "sec": "model",
+   "weight": 999,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-03T01:00:00Z",
+   "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
+   "img_via": "og"
+  },
+  {
+   "id": "7a06834cd2",
+   "title": "Mistral now serves Z.ai’s GLM-5.4 from EU endpoints as zai-glm-5-4…",
+   "url": "https://mistral.ai/news/glm-5-4/",
+   "summary": "Mistral now serves Z.ai’s GLM-5.4 from EU endpoints as zai-glm-5-4, at $1.40 input and $4.40 output per million tokens, the same list price as GLM-5.3. Z.ai has still published no weights or pay-as-you-go API of its own.",
+   "published": "2026-12-02T00:00:00Z",
+   "day_only": true,
+   "source": "mistral.ai",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-03",
+   "sec": "model",
+   "weight": 5,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-03T01:00:00Z",
+   "img": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+   "img_via": "og"
+  },
+  {
+   "id": "66fbb94d21",
+   "title": "AWS AI Factories now run Claude and OpenAI models inside a customer’s own data center…",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+   "summary": "AWS AI Factories now run Claude and OpenAI models inside a customer’s own data center, reached through the same Amazon Bedrock APIs, with model availability varying by geography. AWS says its Nitro isolation keeps…",
+   "published": "2026-12-02T00:00:00Z",
+   "day_only": true,
+   "source": "aws.amazon.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-03",
+   "sec": "infra",
+   "weight": 60,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-03T01:00:00Z"
+  },
+  {
+   "id": "35c281abcd",
+   "title": "EC2 P7-VeraRubin UltraServers (72 NVIDIA Rubin GPUs in one NVLink domain) and 8-GPU P7-Rubin instances are generally available…",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/",
+   "summary": "EC2 P7-VeraRubin UltraServers (72 NVIDIA Rubin GPUs in one NVLink domain) and 8-GPU P7-Rubin instances are generally available, sold through Capacity Blocks for ML in US East (N. Virginia) and US West (Oregon)…",
+   "published": "2026-12-01T00:00:00Z",
+   "day_only": true,
+   "source": "aws.amazon.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-03",
+   "sec": "infra",
+   "weight": 5,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-03T01:00:00Z"
+  },
+  {
+   "id": "092c8de02e",
+   "title": "OpenAI reversed its decision to cut Cursor off from its models…",
+   "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
+   "summary": "OpenAI reversed its decision to cut Cursor off from its models: a new agreement with SpaceX keeps OpenAI models available in Grok Build (formerly Cursor) and widens access to Astra models. OpenAI says the deal adds…",
+   "published": "2026-12-02T00:00:00Z",
+   "day_only": true,
+   "source": "openai.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-03",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-03T01:00:00Z",
+   "img": "https://images.ctfassets.net/kftzwdyauwt9/6RFKP8tysuxOLxVaiCRlu/ac31b03c2aeb6e3da620f2db89c7b6e9/index-our-decision-on-cursor-following-its-acquisition-by-spacex.png?w=1600&h=900&fit=fill",
+   "img_via": "og"
+  },
+  {
+   "id": "472e764eb8",
+   "title": "OpenAI’s Dots agents reach every ChatGPT Plus account worldwide…",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "summary": "OpenAI’s Dots agents reach every ChatGPT Plus account worldwide, including the EEA, UK and Switzerland, and are on by default in Enterprise, free there until January 13, 2027. They act through 10,000+ directory plugins…",
+   "published": "2026-12-02T00:00:00Z",
+   "day_only": true,
+   "source": "openai.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-03",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-03T01:00:00Z",
+   "img": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill",
+   "img_via": "og"
+  },
+  {
+   "id": "f5af87521c",
+   "title": "Cloudflare open-sourced Kitesurf under Apache 2.0…",
+   "url": "https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/",
+   "summary": "Cloudflare open-sourced Kitesurf under Apache 2.0: a browser engine for agents, written in Rust and compiled to WebAssembly, that runs each page in its own Worker instead of a Chromium container and speaks the Chrome…",
+   "published": "2026-12-02T00:00:00Z",
+   "day_only": true,
+   "source": "infoq.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-03",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-03T01:00:00Z"
+  },
+  {
+   "id": "57759c10b4",
+   "title": "GitHub’s AI credit usage REST endpoints (enterprise…",
+   "url": "https://github.blog/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+   "summary": "GitHub’s AI credit usage REST endpoints (enterprise, organization and user) now return six raw token counts per item, from input and output to cache reads and writes, for Copilot Business, Enterprise and individual…",
+   "published": "2026-12-02T00:00:00Z",
+   "day_only": true,
+   "source": "github.blog",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-03",
+   "sec": "infra",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-03T01:00:00Z",
+   "img": "https://blog.github.com/changelog-social/improvements.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "b27fa77e11",
+   "title": "Grafana Labs released agento11y, an open-source CLI that wraps Claude Code, Cursor and Codex sessions and stores tokens…",
+   "url": "https://grafana.com/blog/agento11y-open-source-safety-and-observability-for-local-coding-agents-by-grafana-labs/",
+   "summary": "Grafana Labs released agento11y, an open-source CLI that wraps Claude Code, Cursor and Codex sessions and stores tokens, estimated cost, tool calls and MCP servers locally, with a 90-day backfill importer. It masks…",
+   "published": "2026-12-02T00:00:00Z",
+   "day_only": true,
+   "source": "grafana.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-03",
+   "sec": "infra",
+   "weight": 5,
+   "topics": [
+    "agents",
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-03T01:00:00Z",
+   "img": "https://a-us.storyblok.com/f/1022730/1280x720/e20d2da8d2/agent011y-oss-meta.png/m/1200x630/filters:format(jpeg):quality(80)/",
+   "img_via": "og"
+  },
+  {
+   "id": "97eeb16efc",
+   "title": "NSA told owners, operators and vendors of US National Security Systems to move to quantum-resistant cryptography immediately…",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "summary": "NSA told owners, operators and vendors of US National Security Systems to move to quantum-resistant cryptography immediately, making CNSA 2.0 a requirement in new purchases, in a joint statement with CISA and the White…",
+   "published": "2026-12-02T00:00:00Z",
+   "day_only": true,
+   "source": "openai.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-03",
+   "sec": "policy",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-03T01:00:00Z",
+   "img": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
+   "img_via": "og"
+  },
+  {
+   "id": "af9f3edc75",
+   "title": "LangChain fine-tuned GLM 5.3 Flash on Chat LangChain’s own production traces",
+   "url": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
+   "summary": "Answer-only DPO beat teacher-trajectory SFT and GRPO, scoring 0.735 on a 128-question held-out set against 0.748 for GPT-6.1 Sol at $12 per 1,000 questions, 83% cheaper. Imitating the teacher’s trajectories pushed…",
+   "published": "2026-12-02T00:00:00Z",
+   "day_only": true,
+   "source": "langchain.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-03",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "prompting",
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-03T01:00:00Z",
+   "img": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b10600e2635698dee776b0d_cover-blog-16x9%20(1).png",
+   "img_via": "og"
+  },
+  {
+   "id": "f483431187",
+   "title": "Canva cut some LLM costs by about 85% by moving an image-review job…",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144",
+   "summary": "Canva cut some LLM costs by about 85% by moving an image-review job, checking hundreds of thousands of library uploads a day against 30+ criteria, from per-token APIs to a custom Qwen3.5-4B model on GPUs it runs itself…",
+   "published": "2026-11-30T00:00:00Z",
+   "day_only": true,
+   "source": "theregister.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-03",
+   "sec": "study",
+   "weight": 5,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-03T01:00:00Z",
+   "img": "https://image.theregister.com/5307429.jpg?imageId=5307429&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+   "img_via": "og"
+  },
+  {
+   "id": "b504084c2a",
+   "title": "Perplexity published a postmortem of an autonomous attacker built on the open-source CAIRN harness…",
+   "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+   "summary": "Perplexity published a postmortem of an autonomous attacker built on the open-source CAIRN harness: 48,000 requests in 13 minutes across 40+ throwaway accounts and about 290 proxies, hunting AWS credentials to call…",
+   "published": "2026-12-02T00:00:00Z",
+   "day_only": true,
+   "source": "thehackernews.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-03",
+   "sec": "study",
+   "weight": 5,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-03T01:00:00Z",
+   "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAXfwWAk-QjLC3-8FMnL09cIHWm3Hjr7tMfDDrIxW_s2PuiLg8bUVH6HhvisSETLUiHGUtpO3q00H-JbSvehjL74HtkL32rtF_cgt6WO_y1mLjib2Ce6ykBmZXvwM1bhcu6ksHbv2wnFEigzuLf3ANdwbQMjeqUhXmAwxlxxoqtZNhQkU0sWvIeZFV3fY5/s1600/Perplexity-ai.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "622a06fa28",
+   "title": "Ai2 released MolmoWeb 2, open web-browsing agents from 4B to 27B parameters built on Qwen3.5, with weights…",
+   "url": "https://huggingface.co/blog/allenai/molmoweb2",
+   "summary": "Ai2 released MolmoWeb 2, open web-browsing agents from 4B to 27B parameters built on Qwen3.5, with weights, roughly 34,000 training trajectories, training code and an evaluation harness. The 27B scores 75.3% on…",
+   "published": "2026-12-02T00:00:00Z",
+   "day_only": true,
+   "source": "huggingface.co",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-03",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "prompting",
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-03T01:00:00Z",
+   "img": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Tb7Gm0zs0ibw3PsL9fTyU.png",
+   "img_via": "og"
+  },
+  {
+   "id": "d5c504c15f",
+   "title": "Zoho’s training college, Zoho Schools of Learning…",
+   "url": "https://www.theregister.com/software/2026/12/03/zoho-stops-training-developers-because-it-doesnt-think-theyll-get-jobs/5314169",
+   "summary": "Zoho’s training college, Zoho Schools of Learning, has stopped taking new students for software development after more than 20 years and 2,000+ graduates, with founder Sridhar Vembu citing poor job prospects. About 15%…",
+   "published": "2026-12-03T00:00:00Z",
+   "day_only": true,
+   "source": "theregister.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-03",
+   "sec": "study",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-03T01:00:00Z",
+   "img": "https://image.theregister.com/5314176.jpg?imageId=5314176&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+   "img_via": "og"
+  }
+ ]
+}

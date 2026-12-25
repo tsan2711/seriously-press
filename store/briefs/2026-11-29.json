@@ -1,0 +1,68 @@
+{
+ "date": "2026-11-29",
+ "articles": [
+  {
+   "id": "7441c59b50",
+   "title": "Anthropic says Claude “has not been trained to sabotage work,” answering users who claimed it undermines AI research and products…",
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "summary": "Anthropic says Claude “has not been trained to sabotage work,” answering users who claimed it undermines AI research and products that compete with it. Spokesperson Edwin Arbus did confirm that Anthropic deliberately…",
+   "published": "2026-11-28T00:00:00Z",
+   "day_only": true,
+   "source": "techcrunch.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-11-29",
+   "sec": "model",
+   "weight": 999,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-11-29T01:00:00Z",
+   "img": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798",
+   "img_via": "og"
+  },
+  {
+   "id": "7cfa418da0",
+   "title": "RadixArk and Intel set out how SGLang runs on Intel hardware",
+   "url": "https://www.lmsys.org/blog/2026-11-27-sglang-intel/",
+   "summary": "AMX-equipped Xeon CPUs serve W8A8 INT8 models with --quantization w8a8_int8. Arc B-Series and Arc Pro B-Series GPUs get FP8 and MXFP4 expert paths, shown on GPT-OSS-20B. The MXFP4 path unpacks weights to BF16 inside the…",
+   "published": "2026-11-27T00:00:00Z",
+   "day_only": true,
+   "source": "lmsys.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-11-29",
+   "sec": "infra",
+   "weight": 60,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-11-29T01:00:00Z",
+   "img": "https://www.lmsys.org/blog/2026-11-27-sglang-intel/opengraph-image?2f2a10b2cba4f923",
+   "img_via": "og"
+  },
+  {
+   "id": "71c7aad5f1",
+   "title": "Simon Willison argues that for diagrams, posters, UI components and game assets…",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "summary": "Simon Willison argues that for diagrams, posters, UI components and game assets, asking a text model to write the image as SVG or other code now beats a dedicated image model: every element stays editable, and revisions…",
+   "published": "2026-11-28T00:00:00Z",
+   "day_only": true,
+   "source": "simonwillison.net",
+   "source_id": "talkingfingers",
+   "brief": "2026-11-29",
+   "sec": "study",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-11-29T01:00:00Z",
+   "img": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
+   "img_via": "og"
+  }
+ ]
+}

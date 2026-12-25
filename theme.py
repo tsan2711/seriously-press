@@ -1,7 +1,8 @@
 """Theme BẢNG TIN (art theme C v2 = depts/art/out/press/themes/c_v2_review: bảng ghim, thẻ rách, ảnh halftone, dây đỏ), không 3D. Dữ liệu thật qua Ctx(day, topics, desks).
 CSS web/style.css, JS web/app.js. Không ảnh minh hoạ sinh bằng PIL (art có, site thì không)."""
 import math, html, re, random, hashlib, os, json, glob, datetime as dt
-import briefing, fresh
+import briefing, daily, fresh
+ROOT = os.path.dirname(os.path.abspath(__file__))
 
 NAME = "Bản Tin"
 e = lambda s: html.escape(str(s or ""), quote=True)
@@ -28,6 +29,8 @@ class Ctx:
     def __init__(s, day, topics, desks, act_desks=("gamedev", "design", "ai"), roles=None, share="", history=()):
         s.TOP, s.DESKS = topics, desks
         s.ROLES = (roles or {}).get("role", {}); s.SHARE = share
+        b = max((a["brief"] for a in day["articles"] if a.get("brief")), default="")
+        s.DAYS = ([x for x in daily.days(ROOT) if x < b][-daily.PAGES:] + [b]) if b else []   # các ngày có bản tin, cũ → mới; rỗng = nguồn chính đang im
         s.ACT = [d for d in act_desks if d in desks][:3]                 # 3 ban lên 3 tầng giữa
         s.DESK_ORDER = s.ACT + [d for d in desks if d not in s.ACT]      # ban còn lại: có trang riêng, link ở tầng V
         s.ARTS = [dict(a) for a in day["articles"]]
@@ -276,7 +279,7 @@ def card(a, i=0, photo=None, cls="", lead=False):
     st = a.get("status", "new"); t = B.topic(a); note = f'<p class="upn">{e(a["update_note"])}</p>' if st == "update" and a.get("update_note") else ""
     return f"""<article class="card {cls}"{desk_attr(a, f"--i:{i}")} data-id="{e(a['id'])}" data-sid="{e(a.get('sid', ''))}" data-rev="{a.get('rev', 0)}" data-st="{st}" data-topic="{e(t)}" data-since="{e(a.get('since', ''))}" data-pts="{a.get('weight') or a.get('pts', 0)}"{f' data-sec="{sec_of(a)}"' if sec_of(a) else ''} data-src="{e(a['source'])}">
 {thumb(a, lead, i)}<div class="cb"><h3><a href="{e(a['url'])}" rel="noopener">{e(a['title'])}</a></h3>{note}{ex_of(a)}
-<p class="meta"><span class="sr-n">{e(a['source'])}</span> · {B.when(a)}{(" " + B.tlink(t)) if t in getattr(B, "TPAGES", {}) else ""}</p></div></article>"""
+<p class="meta"><span class="sr-n">{e(a['source'])}</span>{"" if getattr(B, "ONEDAY", False) else " · " + B.when(a)}{(" " + B.tlink(t)) if t in getattr(B, "TPAGES", {}) else ""}</p></div></article>"""
 
 def hub(t, n, k):
     return f"""<header class="card hub zhead" data-hub="1" data-topic="{e(t)}" style="--r:{(-.4, .3, -.2)[k % 3]}deg">{PIN}
@@ -332,17 +335,18 @@ def repo_section(d=None):
             f'<p>GitHub đáng xem{" · lấy ngày " + day if day else ""}</p></div><div class="rgrid">{"".join(repo_note(r) for r in pick)}</div>'
             f'<p class="rall"><a class="btn" href="repos.html">Xem tất cả {len(rs)} repo →</a></p></section>')
 
-HOME_N, HOME_DESK, BRIEF_MIN = 24, 3, 6
-def credit():
-    """Ghi công nguồn chính, nói rõ cách nó được làm."""
-    b = max((a["brief"] for a in B.ARTS if a.get("brief")), default="")
-    return f'<p class="credit" data-credit>Tin chọn từ <a href="{briefing.HOME}news/{b}/" rel="noopener">bản điểm tin {int(b[8:])}/{int(b[5:7])} của Talking Fingers</a>: AI viết, máy kiểm tra, mỗi tin dẫn thẳng nguồn gốc.</p>' if b else ""
+HOME_N, HOME_DESK = 24, 3
+def credit(b):
+    """Ghi công nguồn chính, nói rõ cách nó được làm. b = ngày của bản tin."""
+    return f'<p class="credit" data-credit>Tin chọn từ <a href="{briefing.HOME}news/{b}/" rel="noopener">bản điểm tin {int(b[8:])}/{int(b[5:7])} của Talking Fingers</a>: AI viết, máy kiểm tra, mỗi tin dẫn thẳng nguồn gốc.</p>'
+def day_arts(tf):
+    """Tin của MỘT ngày (ngày mới nhất trong tf), tin chính trước."""
+    d = max(a["brief"] for a in tf); tf = [a for a in tf if a["brief"] == d]
+    return fresh.highlights(fresh.spread(sorted(tf, key=lambda a: -fresh.score(a, B.NOW))[:HOME_N]), sec_of, lambda a: bool(a.get("img")))[0]
 def home_arts():
     """24 bài của số báo: mỗi ban ≥3 bài điểm cao nhất (nếu có), còn lại theo điểm; xếp theo điểm, không quá 2 bài liền cùng nguồn."""
     tf = [a for a in B.ARTS if a.get("brief")]
-    if len(tf) >= BRIEF_MIN:   # nguồn chính còn sống → trang chủ chỉ gồm tin của nó; chết quá 3 ngày → tự về cách chọn cũ
-        tf = fresh.spread(sorted(tf, key=lambda a: -fresh.score(a, B.NOW))[:HOME_N])
-        return fresh.highlights(tf, sec_of, lambda a: bool(a.get("img")))[0]
+    if tf: return day_arts(tf)   # nguồn chính còn sống → trang chủ = bản tin ngày mới nhất của nó; im quá 3 ngày → tự về cách chọn cũ
     rank = sorted([a for a in B.ARTS if a["desks"]] or B.ARTS, key=lambda a: -fresh.score(a, B.NOW)); pick = {}
     for d in B.DESK_ORDER:
         for a in [a for a in rank if d in a["desks"]][:HOME_DESK]: pick.setdefault(a["id"], a)
@@ -354,10 +358,33 @@ def home_arts():
 
 def issue_no(d): return "Số " + f"{(d - dt.date(2026, 11, 20)).days + 1:04d}" if d >= dt.date(2026, 11, 20) else "Số 0001"
 
+def day_label(d): x = dt.date.fromisoformat(d); return f"{WD[x.weekday()]}, {x.day}/{x.month}"
+def day_nav(day, end=False):
+    """← ngày trước | ngày sau →. Liên kết thật: chạy không cần JS, nút Back của trình duyệt đúng, gửi link được."""
+    ds = B.DAYS; i = ds.index(day); sm = lambda d: f"{int(d[8:])}/{int(d[5:7])}"; href = lambda d: "index.html" if d == ds[-1] else daily.name(d)
+    p = f'<a class="btn dn-p" rel="prev" data-day-prev href="{href(ds[i - 1])}" aria-label="Ngày trước, {day_label(ds[i - 1])}">← {sm(ds[i - 1])}</a>' if i else ""
+    n = f'<a class="btn dn-n" rel="next" href="{href(ds[i + 1])}" aria-label="Ngày sau, {day_label(ds[i + 1])}">{sm(ds[i + 1])} →</a>' if i + 1 < len(ds) else ""
+    z = '<a class="dn-z" href="index.html">Về ngày mới nhất</a>' if i + 2 < len(ds) else ""
+    return f'<nav class="dnav" aria-label="{"Đổi ngày (cuối trang)" if end else "Đổi ngày"}">{p}{n}{z}</nav>' if p or n else ""
+
+def day_section(arts, day):
+    """Khối tin của một ngày. data-oneday: app.js chỉ gắn 'Đã đọc', KHÔNG xáo thứ tự hay trộn ngày khác."""
+    B.ONEDAY = True
+    try: grid = board(arts, hl=5).replace('class="grid"', 'class="grid" data-gen', 1)
+    finally: B.ONEDAY = False
+    latest = day == B.DAYS[-1]
+    return f"""<section class="gen-sec" data-general data-oneday{" data-latest" if latest else ""} data-ed="{B.GEN}" data-day="{day}" aria-labelledby="gn"><div class="dhead"><h2 id="gn" class="sec-h gen-h">{day_label(day)}</h2>{day_nav(day)}</div><p class="readall"><span class="stl" data-stl role="status" aria-live="polite">{len(arts)} tin</span> <button class="btn" type="button" data-readall>Đánh dấu đã đọc</button> <span class="ra-undo" data-readall-undo role="status" aria-live="polite" hidden><span data-readall-msg></span> <button class="btn" type="button" data-readall-undo-btn>Hoàn tác</button></span></p>{'<p class="stale" data-stale role="status" hidden></p>' if latest else ""}{credit(day)}{grid}{day_nav(day, True)}</section>"""
+
+def day_page(day):
+    """Trang của một ngày cũ: chỉ tin ngày đó, không 'Dành cho bạn', không Repo (hai khối đó là của hôm nay)."""
+    arts = [dict(a) for a in daily.load(ROOT, day)]
+    for a in arts: a["pts"] = 0; a.setdefault("topics", []); a.setdefault("desks", ["ai"]); a.setdefault("summary", ""); B.age(a)
+    return f"""<main id="main"><h1 class="vh">Bản tin {day_label(day)}</h1><div class="home">{day_section(day_arts(arts), day)}</div></main>"""
+
 def issue_bar():
     """Bộ chọn số báo: ◀ ngày ▶ + dòng 'ai chạy lúc nào'. Không JS thì chỉ còn dòng thông tin của số báo hôm nay."""
     n_up = sum(a.get("status") == "update" for a in B.ARTS); n_new = sum(a.get("status", "new") == "new" for a in B.ARTS)
-    line = f"{B.ISSUE} · {B.DATE_SHORT} · {n_new} tin mới, {n_up} cập nhật"
+    line = f"Lấy tin lúc {B.NOW.astimezone(fresh.VN):%H:%M %d.%m}" if B.DAYS else f"{B.ISSUE} · {B.DATE_SHORT} · {n_new} tin mới, {n_up} cập nhật"
     return (f'<div class="isu" data-issues data-today="{e(B.DAY)}"><div class="isu-c" hidden><button class="btn" type="button" data-isu-prev aria-label="Số báo cũ hơn">◀</button>'
             f'<select data-isu-sel aria-label="Chọn ngày hoặc lần chạy"><option>Hôm nay</option></select>'
             f'<button class="btn" type="button" data-isu-next aria-label="Số báo mới hơn">▶</button></div><button class="btn" type="button" data-b60>Tóm 60 giây</button><p class="isu-l" data-isu-line role="status" aria-live="polite">{e(line)}</p></div>')
@@ -369,7 +396,9 @@ def rest_line(shown):
 
 def home():
     arts = home_arts(); d = dt.date.fromisoformat(B.DAY)
-    return f"""<main id="main"><h1 class="vh">Bảng tin hôm nay</h1><div class="home"><section class="gen-sec" data-general data-ed="{B.GEN}" data-day="{B.DAY}" aria-labelledby="gn"><h2 id="gn" class="sec-h gen-h">Tin mới nhất</h2><p class="readall"><span class="stl" data-stl role="status" aria-live="polite">Số ngày {d.day}/{d.month}, {len(arts)} tin</span> <button class="btn" type="button" data-readall>Đánh dấu đã đọc</button> <span class="ra-undo" data-readall-undo role="status" aria-live="polite" hidden><span data-readall-msg></span> <button class="btn" type="button" data-readall-undo-btn>Hoàn tác</button></span></p><p class="stale" data-stale role="status" hidden></p>{credit() if arts and arts[0].get("brief") else ""}{board(arts, hl=5).replace('class="grid"', 'class="grid" data-gen', 1)}{rest_line(len(arts))}</section>{FORYOU}{SHAREFEED}{repo_section()}</div></main>"""
+    if arts and arts[0].get("brief"):
+        return f"""<main id="main"><h1 class="vh">Bản tin mới nhất</h1><div class="home">{day_section(arts, arts[0]["brief"])}{rest_line(len(arts))}{FORYOU}{SHAREFEED}{repo_section()}</div></main>"""
+    return f"""<main id="main"><h1 class="vh">Bảng tin hôm nay</h1><div class="home"><section class="gen-sec" data-general data-ed="{B.GEN}" data-day="{B.DAY}" aria-labelledby="gn"><h2 id="gn" class="sec-h gen-h">Tin mới nhất</h2><p class="readall"><span class="stl" data-stl role="status" aria-live="polite">Số ngày {d.day}/{d.month}, {len(arts)} tin</span> <button class="btn" type="button" data-readall>Đánh dấu đã đọc</button> <span class="ra-undo" data-readall-undo role="status" aria-live="polite" hidden><span data-readall-msg></span> <button class="btn" type="button" data-readall-undo-btn>Hoàn tác</button></span></p><p class="stale" data-stale role="status" hidden></p>{board(arts, hl=5).replace('class="grid"', 'class="grid" data-gen', 1)}{rest_line(len(arts))}</section>{FORYOU}{SHAREFEED}{repo_section()}</div></main>"""
 
 def issue_json(by="tự động"):
     """Số báo của một ngày (cron) dạng gọn cho trình duyệt: ≤24 bài; trả (mục trong issues.json, nội dung)."""
@@ -488,6 +517,7 @@ def render_all(ctx):
     bind(ctx)
     out = {"index.html": page("home", "Trang chủ", home()), "article.html": page("article", L["title"], article(), "none"), "picker.html": page("picker", "Chọn người đọc", picker(), "me"),
            "me.html": page("me", "Của tôi", me())}
+    for x in B.DAYS[:-1]: out[daily.name(x)] = page("home", f"Bản tin {day_label(x)}", day_page(x), "none")
     for old, tab in (("journal", "lich-su"), ("memory", "bo-nho"), ("settings", "cai-dat")): out[f"{old}.html"] = redirect(f"me.html#{tab}")
     out["topics.html"] = page("desk", "Chủ đề", topics_index(), "topics")
     for t in ctx.TPAGES: out[ctx.tpage(t)] = page("topic", ctx.tl(t), topic(t), "topics")

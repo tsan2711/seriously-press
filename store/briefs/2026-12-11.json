@@ -1,0 +1,218 @@
+{
+ "date": "2026-12-11",
+ "articles": [
+  {
+   "id": "943cb21e64",
+   "title": "Google released Gemini Transcribe 1 and Gemini Transcribe Live 1, closed speech-to-text models in the Gemini API and AI Studio",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "summary": "The batch model takes recordings up to 8 hours in 93 languages and separates up to 8 speakers in clips under 15 minutes; the streaming one handles 88 languages and 8kHz phone audio. Both accept 1,000 custom terms…",
+   "published": "2026-12-10T00:00:00Z",
+   "day_only": true,
+   "source": "blog.google",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-11",
+   "sec": "model",
+   "weight": 60,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-11T01:00:00Z",
+   "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "43c1d64630",
+   "title": "Google shipped TensorFlow 2.22 and said it will now spend its resources “exclusively” on critical bug fixes and dependency updates…",
+   "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+   "summary": "Google shipped TensorFlow 2.22 and said it will now spend its resources “exclusively” on critical bug fixes and dependency updates, with no support period given. The release adds Python 3.14 and a CUDA 13 package…",
+   "published": "2026-12-09T00:00:00Z",
+   "day_only": true,
+   "source": "developers.googleblog.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-11",
+   "sec": "infra",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-11T01:00:00Z",
+   "img": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/TensorFlow_2.22_Blog_Banner.2e16d0ba.fill-1200x600.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "cf110853a2",
+   "title": "Ai2 described its next Olmo, a 72.6B mixture-of-experts model with 4.1B active parameters that mixes full attention every eighth…",
+   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "summary": "Ai2 described its next Olmo, a 72.6B mixture-of-experts model with 4.1B active parameters that mixes full attention every eighth layer with linear Kimi Delta Attention. Pretraining on 14 trillion tokens took 17.8 days…",
+   "published": "2026-12-10T00:00:00Z",
+   "day_only": true,
+   "source": "huggingface.co",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-11",
+   "sec": "model",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-11T01:00:00Z",
+   "img": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Wk_3rI123oP2lzt2RJjVt.png",
+   "img_via": "og"
+  },
+  {
+   "id": "8703933774",
+   "title": "GitHub added programmatic tool calling to Copilot…",
+   "url": "https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+   "summary": "GitHub added programmatic tool calling to Copilot, in public preview and off by default on every plan: the model writes a short JavaScript program, run through a run_program tool, that chains and filters tool calls and…",
+   "published": "2026-12-10T00:00:00Z",
+   "day_only": true,
+   "source": "github.blog",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-11",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-11T01:00:00Z",
+   "img": "https://blog.github.com/changelog-social/new-releases.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "84b41e3b58",
+   "title": "Anthropic took Claude Duet out of research preview with no waitlist…",
+   "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+   "summary": "Anthropic took Claude Duet out of research preview with no waitlist: the proactive work agent is on Pro, Max, Ultra and Team plans in more than 150 countries, but not the EEA, the UK or Switzerland. It reaches 15,000+…",
+   "published": "2026-12-10T00:00:00Z",
+   "day_only": true,
+   "source": "claude.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-11",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-11T01:00:00Z",
+   "img": "https://claude.com/resources/articles/claude-duet-waitlist-lifted/opengraph-image/og",
+   "img_via": "og"
+  },
+  {
+   "id": "a10399d12c",
+   "title": "GitLab work item pages have carried a hidden block of instructions for AI coding agents since the 19.2 cycle…",
+   "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+   "summary": "GitLab work item pages have carried a hidden block of instructions for AI coding agents since the 19.2 cycle, whether or not Duo is on, The Hacker News confirmed after researcher Mubelotix disclosed it. The block tells…",
+   "published": "2026-12-10T00:00:00Z",
+   "day_only": true,
+   "source": "thehackernews.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-11",
+   "sec": "agent",
+   "weight": 999,
+   "topics": [
+    "ai-coding",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-11T01:00:00Z",
+   "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4M3r0cvwJQ4oGlrbgDY43bFHVlQ45st6eJDm-VqsDXDzFWpj-cnB76HQ7layMnoB4h8bEhm5XKQD6MpRWMwch0HaTxp94TLXZmQUrh4mQsws0EM_sp5bTZddeRrHIsL6NCDowuFlsSu3RDr6GCnH-F66BBYSmmQYhTnby8AAYfGco6dNxPuzCaPrhAhs/s1600/gitlab-ai-prompts.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "b33d8762c0",
+   "title": "Grafana released open-weight models for observability under Apache 2.0",
+   "url": "https://grafana.com/blog/introducing-grafana-o11y-1-flash/",
+   "summary": "O11y-1 Flash, a 27B LoRA fine-tune of Qwen3.8-27B, solved 52 of 64 o11y-bench tasks against 41 for the base model, and runs on vLLM with Grafana’s MCP server. Gavel-1 Flash (5B) and Nano (2B) judge whether an agent did…",
+   "published": "2026-12-10T00:00:00Z",
+   "day_only": true,
+   "source": "grafana.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-11",
+   "sec": "infra",
+   "weight": 60,
+   "topics": [
+    "agents",
+    "prompting",
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-11T01:00:00Z",
+   "img": "https://a-us.storyblok.com/f/1022730/1920x1080/8c8f87b1a1/1-grafana-o11y-1-flash-v2-16x9_tiny.png/m/1200x630/filters:format(jpeg):quality(80)/",
+   "img_via": "og"
+  },
+  {
+   "id": "bb3d53942d",
+   "title": "OpenRouter’s State of AI 2026 report puts open-weight models at 78% of tokens in late November…",
+   "url": "https://openrouter.ai/state-of-ai/2026",
+   "summary": "OpenRouter’s State of AI 2026 report puts open-weight models at 78% of tokens in late November, up from 31% a year earlier, while closed models still take nearly three-quarters of spending. Paid open-weight tokens grew…",
+   "published": "2026-12-09T00:00:00Z",
+   "day_only": true,
+   "source": "openrouter.ai",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-11",
+   "sec": "infra",
+   "weight": 5,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-11T01:00:00Z",
+   "img": "https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png?v=2",
+   "img_via": "og"
+  },
+  {
+   "id": "a06aa624b1",
+   "title": "Glowforge’s Dan Shapiro found that AI search agents often put their own guessed answer into the query…",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/11/ai-models-often-skew-searches-by-guessing-then-finding-online-sources-that-match-their-guesses/5315941",
+   "summary": "Glowforge’s Dan Shapiro found that AI search agents often put their own guessed answer into the query: asked for Seattle therapists’ 95th-percentile hourly rate, ChatGPT searched for “$250” and “$275” and returned $250…",
+   "published": "2026-12-11T00:00:00Z",
+   "day_only": true,
+   "source": "theregister.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-11",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-11T01:00:00Z",
+   "img": "https://image.theregister.com/5315949.jpg?imageId=5315949&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+   "img_via": "og"
+  },
+  {
+   "id": "cdef2e714f",
+   "title": "VerticalExploit gives frontier coding agents 157 routine tasks across 35 open-source projects where the only way to finish is an…",
+   "url": "https://arxiv.org/abs/2612.08340",
+   "summary": "VerticalExploit gives frontier coding agents 157 routine tasks across 35 open-source projects where the only way to finish is an undisclosed, formally verified bug. Agents exploited it on 20% to 64% of tasks, and…",
+   "published": "2026-12-10T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-11",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-11T01:00:00Z"
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "date": "2026-12-06",
+ "articles": [
+  {
+   "id": "e1d5619839",
+   "title": "SGLang 1.0 consolidates the 0.5 series rather than adding one headline feature, and it breaks things on upgrade",
+   "url": "https://www.lmsys.org/blog/2026-12-04-sglang-v1/",
+   "summary": "Deprecated flags now stop startup, unsupported settings are rejected instead of silently adjusted, admin routes need --admin-api-key, and sgl-model-gateway is replaced by sgl-router 0.1.0, which has no TLS termination…",
+   "published": "2026-12-04T00:00:00Z",
+   "day_only": true,
+   "source": "lmsys.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-06",
+   "sec": "infra",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-06T01:00:00Z",
+   "img": "https://www.lmsys.org/blog/2026-12-04-sglang-v1/opengraph-image?2f2a10b2cba4f923",
+   "img_via": "og"
+  },
+  {
+   "id": "93471dcf21",
+   "title": "Intel’s Arc Pro B65 Super keeps the B65’s 32GB of GDDR6 and raises the clock to 2.75GHz and board power to 260W…",
+   "url": "https://www.servethehome.com/intel-arc-pro-b65-super/",
+   "summary": "Intel’s Arc Pro B65 Super keeps the B65’s 32GB of GDDR6 and raises the clock to 2.75GHz and board power to 260W, for a peak of 226 INT8 TOPS. Intel has set no MSRP and leaves pricing to partners. Memory is unchanged…",
+   "published": "2026-12-05T00:00:00Z",
+   "day_only": true,
+   "source": "servethehome.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-06",
+   "sec": "infra",
+   "weight": 5,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-06T01:00:00Z",
+   "img": "https://www.servethehome.com/wp-content/uploads/2026/12/ASUS-UGen-Arc-Pro-B65-Super-2048x1587.jpg",
+   "img_via": "body"
+  },
+  {
+   "id": "4627e3adc3",
+   "title": "Black Forest Labs, known for its FLUX image models, released FLUNG 8B…",
+   "url": "https://huggingface.co/black-forest-labs/flung-8b",
+   "summary": "Black Forest Labs, known for its FLUX image models, released FLUNG 8B, a text model that drafts 128-token blocks and refines them in parallel with flow matching instead of writing one token at a time. It averages 4.8…",
+   "published": "2026-12-04T00:00:00Z",
+   "day_only": true,
+   "source": "huggingface.co",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-06",
+   "sec": "model",
+   "weight": 60,
+   "topics": [
+    "ai-art"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-06T01:00:00Z",
+   "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/black-forest-labs/flung-8b.png",
+   "img_via": "host"
+  },
+  {
+   "id": "e6feb77fd1",
+   "title": "Mistral previewed Crashtral, its first physics foundation model…",
+   "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+   "summary": "Mistral previewed Crashtral, its first physics foundation model, which predicts how a car body deforms in a frontal crash in seconds rather than the hours a finite-element run takes. It comes in 29M, 358M and 1.5B…",
+   "published": "2026-12-03T00:00:00Z",
+   "day_only": true,
+   "source": "mistral.ai",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-06",
+   "sec": "model",
+   "weight": 5,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-06T01:00:00Z",
+   "img": "https://mistral.ai/cms-media/api/media/file/Thumbnail-Blog%20(1).png",
+   "img_via": "og"
+  },
+  {
+   "id": "9d249009f4",
+   "title": "Copilot in VS Code’s November releases add Browser Use in preview…",
+   "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+   "summary": "Copilot in VS Code’s November releases add Browser Use in preview: agents can drive your default Chrome or Edge, including sessions already signed in, after installing an extension. Password and passphrase prompts from…",
+   "published": "2026-12-04T00:00:00Z",
+   "day_only": true,
+   "source": "blog.github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-06",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents",
+    "prompting"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-06T01:00:00Z",
+   "img": "https://blog.github.com/media/changelog/github-copilot-in-visual-studio-code-november-2026-releases/social.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "819f28e69b",
+   "title": "OpenAI and Anthropic say researchers at each lab separately found weaknesses in some cryptography protecting the internet while…",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "summary": "OpenAI and Anthropic say researchers at each lab separately found weaknesses in some cryptography protecting the internet while testing unreleased models, the disclosures behind the December 2 NSA call to move to…",
+   "published": "2026-12-05T00:00:00Z",
+   "day_only": true,
+   "source": "openai.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-06",
+   "sec": "study",
+   "weight": 999,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-06T01:00:00Z",
+   "img": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+   "img_via": "og"
+  },
+  {
+   "id": "a4e36b23cf",
+   "title": "Microsoft researchers’ Freehand is a minimal agent harness: a short prompt, one bash tool and a context the model manages itself",
+   "url": "https://arxiv.org/abs/2612.02442",
+   "summary": "Across five domains it beat the first-party harness of every model tested (Codex, Claude Code, Gemini CLI) in all 11 settings by 5.1 points on average, at 49% lower cost. With lower-tier models the vendors’ harnesses…",
+   "published": "2026-12-01T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-06",
+   "sec": "study",
+   "weight": 5,
+   "topics": [
+    "agents",
+    "llm",
+    "prompting"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-06T01:00:00Z"
+  },
+  {
+   "id": "a51c4b1889",
+   "title": "METR offers an explanation for why OpenAI’s base-model perplexity bent sharply in late 2025 while agentic indexes (ECI…",
+   "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/",
+   "summary": "METR offers an explanation for why OpenAI’s base-model perplexity bent sharply in late 2025 while agentic indexes (ECI, MCI) did not: models differ in how much they gain from spending more output tokens. Its fit treats…",
+   "published": "2026-12-05T00:00:00Z",
+   "day_only": true,
+   "source": "metr.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-06",
+   "sec": "study",
+   "weight": 5,
+   "topics": [
+    "agents",
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-06T01:00:00Z",
+   "img": "https://metr.org/assets/images/possible-explanation-for-trend-break-discrepancies/effective-log-ppl-headline-headline-combined-title.webp",
+   "img_via": "body"
+  }
+ ]
+}

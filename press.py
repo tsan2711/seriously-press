@@ -173,7 +173,7 @@ def feed_img(it, desc, link):
         if m and (u := good_img(m.group(1), link)): return u
     return ''
 
-import ogimg, briefing
+import ogimg, briefing, daily
 
 def parse_feed(raw, feed):
     out = []
@@ -353,9 +353,13 @@ def fetch(date):
             jobs.append((did, 'hn', q))
     jobs.sort(key=lambda j: not (j[1] == 'feed' and j[2].get('kind') == 'briefing'))   # trùng link → giữ bản của nguồn chính
     net_start(); PHASES.clear(); WARNS.clear(); fcache = feed_cache_load()
+    past, keep_from = [], (datetime.date.fromisoformat(date) - datetime.timedelta(days=briefing.KEEP_DAYS)).isoformat()   # nguồn im quá KEEP_DAYS ngày → trang chủ về cách chọn cũ
     def run(j):
         did, k, x = j
-        if k == 'feed' and x.get('kind') == 'briefing': return briefing.parse(http_cond(x['url'], fcache), date)
+        if k == 'feed' and x.get('kind') == 'briefing':
+            old = briefing.parse(http_cond(x['url'], fcache), date, daily.PAGES + 1); live = [a for a in old if a['brief'] > keep_from]
+            last = max((a['brief'] for a in live), default=''); past.extend(a for a in old if a['brief'] != last)
+            return [a for a in live if a['brief'] == last]   # số hôm nay chỉ gồm MỘT ngày; ngày trước nằm ở kho theo ngày
         return parse_feed(http_cond(x['url'], fcache), x) if k == 'feed' else hn(x)
     seen, arts, errs, blocked = {}, [], [], 0
     with phase('nguồn'):
@@ -415,6 +419,11 @@ def fetch(date):
     gen = fresh.now_iso(); fresh.stamp(arts, load_days(store_files()[-SEEN_DAYS:]), gen)
     PHASES['ảnh'] = time.monotonic() - t_img
     os.makedirs(f'{ROOT}/store', exist_ok=True)
+    for a in past:   # ngày cũ còn thiếu trong kho: gắn trường tối thiểu để vẽ được
+        a.update(id=hashlib.sha1(canon(a['url']).encode()).hexdigest()[:10], topics=[t for t in classify(a, topics, 'ai')[0] if 'ai' in topics[t]['desks']], desks=['ai'])
+    briefs = [a for a in arts if a.get('brief')]; past = [a for a in past if not injection_hits(a['title'] + ' ' + a['summary'])]
+    wrote = daily.save(ROOT, redact_pii(past + briefs), max((a['brief'] for a in briefs), default=None))
+    if wrote: print(f'kho theo ngày: ghi {len(wrote)} ngày, có {len(daily.days(ROOT))} ngày')
     payload = redact_pii(dict(date=date, generated=gen, articles=arts, trending=trend, errors=errs, blocked_injection=blocked, dedup=dstat))
     json.dump(payload, open(f'{ROOT}/store/{date}.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     print(f'fetch {date}: {len(arts)} bài ({dstat["new"]} mới, {dstat["update"]} cập nhật, {dstat["repeat"]} lặp), {len(errs)} nguồn lỗi, {blocked} bị chặn injection')
@@ -438,7 +447,7 @@ MIN_FRESH = 8
 def fresh_only(arts):
     """Ngày mới LOẠI tin lặp (status=repeat, K2); chỉ giữ new + update. Quá ít tin mới → bù vài tin lặp nổi nhất, gắn 'repeat' để UI ghi 'Đã thấy'."""
     for a in arts: a['title'] = strip_quotes(a.get('title'))   # kể cả số báo cũ trong store
-    fresh = [a for a in arts if a.get('status', 'new') != 'repeat' or a.get('brief')]   # tin của bản điểm tin ở lại đủ KEEP_DAYS; nhãn mới/đã thấy do trình duyệt gắn
+    fresh = [a for a in arts if a.get('status', 'new') != 'repeat' or a.get('brief')]   # tin của bản điểm tin luôn ở lại trang của ngày nó
     if len(fresh) < MIN_FRESH:
         fresh += sorted([a for a in arts if a.get('status') == 'repeat'], key=lambda a: -a.get('engagement', 0))[:MIN_FRESH - len(fresh)]
     return fresh
@@ -474,6 +483,8 @@ def _build():
     except Exception as ex: print('repos: không lấy được —', ex)
     pages = theme.render_all(theme.Ctx(day, topics, desks, roles=load_roles(), history=hist, share=tomllib.load(open(f'{ROOT}/config/share.toml', 'rb')).get('endpoint', '')))
     pages = credit_caption(pages, day['articles'])
+    for f in os.listdir(f'{ROOT}/public'):   # trang ngày đã ra khỏi khung PAGES
+        if re.fullmatch(r'ngay-\d{4}-\d\d-\d\d\.html', f) and f not in pages: os.remove(f'{ROOT}/public/{f}')
     for name, h in pages.items(): open(f'{ROOT}/public/{name}.tmp', 'w', encoding='utf8').write(h); os.replace(f'{ROOT}/public/{name}.tmp', f'{ROOT}/public/{name}')
     for f in ('rank.js', 'dedup.js', 'memory.js', 'journal.js', 'profiles.js', 'share-core.js', 'run-core.js', 'app.js', 'diary.js', 'community.js', 'settings.js', 'mempage.js', 'issues.js'):   # bỏ dòng chỉ có chú thích: người đọc không phải tải
         open(f'{ROOT}/public/{f}', 'w', encoding='utf-8').write(re.sub(r'(?m)^[ \t]*//.*\n', '', open(f'{ROOT}/web/{f}', encoding='utf-8').read()))

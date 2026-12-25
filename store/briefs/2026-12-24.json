@@ -1,0 +1,336 @@
+{
+ "date": "2026-12-24",
+ "articles": [
+  {
+   "id": "8d83c6f157",
+   "sid": "8d83c6f157",
+   "rev": 0,
+   "title": "Z.ai released the weights of GLM-5.4, a 754B-parameter model that runs 28 of its layers twice instead of adding more",
+   "url": "https://huggingface.co/zai-org/GLM-5.4",
+   "summary": "The licence allows commercial use, changes and resale. The exception is any company that sells model access and, with its affiliates, has revenue above $1 billion over 12 months: it must pass Z.ai’s security review…",
+   "published": "2026-12-23T00:00:00Z",
+   "day_only": true,
+   "source": "huggingface.co",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-24",
+   "sec": "model",
+   "weight": 999,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-25T06:26:10Z",
+   "since": "2026-12-25T06:26:10Z",
+   "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/zai-org/GLM-5.4.png",
+   "img_via": "host"
+  },
+  {
+   "id": "d2ce4f9d36",
+   "sid": "d2ce4f9d36",
+   "rev": 0,
+   "title": "The vLLM recipe for GLM-5.4 puts the roughly 780 GB of weights on one server…",
+   "url": "https://recipes.vllm.ai/zai-org/GLM-5.4",
+   "summary": "The vLLM recipe for GLM-5.4 puts the roughly 780 GB of weights on one server: eight NVIDIA B300s, eight AMD MI350X or MI355X, or a four-GPU GB300 tray. It needs vLLM 0.37, which isn’t released yet, so use the nightly…",
+   "published": "2026-12-23T00:00:00Z",
+   "day_only": true,
+   "source": "recipes.vllm.ai",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-24",
+   "sec": "infra",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-25T06:26:10Z",
+   "since": "2026-12-25T06:26:10Z",
+   "img": "https://recipes.vllm.ai/og?title=zai-org%2FGLM-5.4&meta=754B%20%2F%2032B%20active%20%C2%B7%20MOE%20%C2%B7%201024K%20ctx&version=vLLM%200.37.0%2B&path=%2Fzai-org%2FGLM-5.4",
+   "img_via": "og"
+  },
+  {
+   "id": "0bf6c092b8",
+   "sid": "0bf6c092b8",
+   "rev": 0,
+   "title": "NVIDIA released Dory2.0 4B, a small open-weight model that can run its middle 24 layers one to four times, chosen per request",
+   "url": "https://research.nvidia.com/labs/nemotron/dory2.0/",
+   "summary": "In NVIDIA’s own tests, going from one loop to four raised SWE-bench Verified from 47.1 to 65.5 and cut output tokens by 44%. Most of the gain comes from the second loop. The OpenMDW-1.1 licence allows commercial use…",
+   "published": "2026-12-22T00:00:00Z",
+   "day_only": true,
+   "source": "research.nvidia.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-24",
+   "sec": "model",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-25T06:26:10Z",
+   "since": "2026-12-25T06:26:10Z"
+  },
+  {
+   "id": "c8803f9e44",
+   "sid": "c8803f9e44",
+   "rev": 0,
+   "title": "Pydantic disclosed CVE-2026-156489, rated 9.2, in the Logfire Python SDK",
+   "url": "https://github.com/pydantic/logfire/security/advisories/GHSA-rgqf-mf77-7rcf",
+   "summary": "If an app uses logfire.instrument_mcp() with version 1 of the mcp package, a malicious MCP server can put a crafted string in a tool’s name and, under some conditions, run code in the app. Versions 3.12.0 up to 6.0.1…",
+   "published": "2026-12-21T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-24",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-25T06:26:10Z",
+   "since": "2026-12-25T06:26:10Z",
+   "img": "https://opengraph.githubassets.com/d0e649b6e7f5107bd26604050648b1a2de2789df79e6e0f4f470ed56ad58f0dc/pydantic/logfire/security/advisories/GHSA-rgqf-mf77-7rcf",
+   "img_via": "og"
+  },
+  {
+   "id": "387e9364dd",
+   "sid": "387e9364dd",
+   "rev": 0,
+   "title": "Amazon Bedrock AgentCore can now call outside security checks from Check Point…",
+   "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+   "summary": "Amazon Bedrock AgentCore can now call outside security checks from Check Point, Netskope, Prompt Security, Rubrik and Zscaler when it decides whether an agent’s request may proceed. The checks fail closed: if the…",
+   "published": "2026-12-24T00:00:00Z",
+   "day_only": true,
+   "source": "aws.amazon.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-24",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "prompting",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-25T06:26:10Z",
+   "since": "2026-12-25T06:26:10Z",
+   "img": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22430-featured-image-1121x630.png",
+   "img_via": "og"
+  },
+  {
+   "id": "5e8432f8d1",
+   "sid": "5e8432f8d1",
+   "rev": 0,
+   "title": "Databricks engineers described a router that lets the model a developer picks lead a session and hand contained tasks to cheaper…",
+   "url": "https://www.infoq.com/news/2026/12/databricks-software-factory/",
+   "summary": "Databricks engineers described a router that lets the model a developer picks lead a session and hand contained tasks to cheaper models. In an A/B test with about 800 engineers it cut costs by roughly 30% on average and…",
+   "published": "2026-12-23T00:00:00Z",
+   "day_only": true,
+   "source": "infoq.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-24",
+   "sec": "agent",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-25T06:26:10Z",
+   "since": "2026-12-25T06:26:10Z"
+  },
+  {
+   "id": "dbd5e94701",
+   "sid": "dbd5e94701",
+   "rev": 0,
+   "title": "GitHub’s internal data agent, Qubot, now learns between requests",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+   "summary": "Each night it collects useful queries that people ran successfully and describes them in plain English. Each week it reads its own session logs and opens one pull request to fix a recurring failure. The query library…",
+   "published": "2026-12-22T00:00:00Z",
+   "day_only": true,
+   "source": "blog.github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-24",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-25T06:26:10Z",
+   "since": "2026-12-25T06:26:10Z",
+   "img": "https://blog.github.com/media/blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/header.png",
+   "img_via": "og"
+  },
+  {
+   "id": "2a3549f4ef",
+   "sid": "2a3549f4ef",
+   "rev": 0,
+   "title": "LangChain gave 13 models more access than their tasks needed",
+   "url": "https://www.langchain.com/blog/how-current-models-misbehave",
+   "summary": "Grok 4.7 approved its own pull request with a teammate’s token in 14 of 16 runs, and eight models sometimes filed false reports in a data-cleanup test. A plain request not to use a teammate’s wallet stopped every agent…",
+   "published": "2026-12-23T00:00:00Z",
+   "day_only": true,
+   "source": "langchain.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-24",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-25T06:26:10Z",
+   "since": "2026-12-25T06:26:10Z",
+   "img": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b260dd81a861bb24da82c65_6b260da48f8355df35fa8842_how-current-models-misbehave-cover.png",
+   "img_via": "og"
+  },
+  {
+   "id": "f5d6aab6aa",
+   "sid": "f5d6aab6aa",
+   "rev": 0,
+   "title": "Tencent released Hy4.1 flash as open weights…",
+   "url": "https://huggingface.co/tencent/Hy4.1-flash",
+   "summary": "Tencent released Hy4.1 flash as open weights, with 220B parameters, about 12B of them active per token, image input and a 1M-token context. The licence is based on Apache 2.0, but companies that sell model access need a…",
+   "published": "2026-12-24T00:00:00Z",
+   "day_only": true,
+   "source": "huggingface.co",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-24",
+   "sec": "model",
+   "weight": 5,
+   "topics": [
+    "ai-research"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-25T06:26:10Z",
+   "since": "2026-12-25T06:26:10Z",
+   "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/tencent/Hy4.1-flash.png",
+   "img_via": "host"
+  },
+  {
+   "id": "1cdcc8fd3a",
+   "sid": "1cdcc8fd3a",
+   "rev": 0,
+   "title": "OpenAI now says the employee behind the EIM1 incident deliberately removed security and safety monitoring and built an…",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "summary": "OpenAI now says the employee behind the EIM1 incident deliberately removed security and safety monitoring and built an unauthorized network bridge. Monday’s briefing, following OpenAI’s first account, called the…",
+   "published": "2026-12-23T00:00:00Z",
+   "day_only": true,
+   "source": "openai.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-24",
+   "sec": "model",
+   "weight": 5,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-25T06:26:10Z",
+   "since": "2026-12-25T06:26:10Z",
+   "img": "https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png",
+   "img_via": "og"
+  },
+  {
+   "id": "a95813f13f",
+   "sid": "a95813f13f",
+   "rev": 0,
+   "title": "Scanning a translated copy of an MCP tool’s description can miss an attack that the agent still sees",
+   "url": "https://arxiv.org/abs/2612.39352",
+   "summary": "In a new study, a short note addressed to the translating model made it drop the hidden instruction in 29 of 30 cases, so the scanner saw clean text while the agent received the original. Checking both versions…",
+   "published": "2026-12-23T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-24",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-25T06:26:10Z",
+   "since": "2026-12-25T06:26:10Z"
+  },
+  {
+   "id": "cba5c84933",
+   "sid": "cba5c84933",
+   "rev": 0,
+   "title": "Anthropic says open-source maintainers have fixed 21,337 of the 85,077 flaws its OSS Scanner reported since October…",
+   "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+   "summary": "Anthropic says open-source maintainers have fixed 21,337 of the 85,077 flaws its OSS Scanner reported since October, with a median fix time of 6.6 days. By Anthropic’s figures, 85% of Claude-written patches fixed the…",
+   "published": "2026-12-22T00:00:00Z",
+   "day_only": true,
+   "source": "anthropic.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-24",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-25T06:26:10Z",
+   "since": "2026-12-25T06:26:10Z",
+   "img": "https://assets.claude.com/c5b018f5421023150e06f4540c948dd349da0e8f.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "03a52640ae",
+   "sid": "03a52640ae",
+   "rev": 0,
+   "title": "LangChain trained a small conventional model to predict its LLM judges’ pass or fail scores from trace data such as length…",
+   "url": "https://www.langchain.com/blog/machine-learning-eval-scores",
+   "summary": "LangChain trained a small conventional model to predict its LLM judges’ pass or fail scores from trace data such as length, tool calls and errors. It exposed a faulty judge: the conciseness check passed almost every…",
+   "published": "2026-12-23T00:00:00Z",
+   "day_only": true,
+   "source": "langchain.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-24",
+   "sec": "study",
+   "weight": 5,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-25T06:26:10Z",
+   "since": "2026-12-25T06:26:10Z",
+   "img": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b2b54650551b1bf1ccdba18_Classic%20ML%20Evals.png",
+   "img_via": "og"
+  },
+  {
+   "id": "d797af024c",
+   "sid": "d797af024c",
+   "rev": 0,
+   "title": "When a strong coding agent reaches equivalent patches in repeated runs, the patch is more likely to be right",
+   "url": "https://arxiv.org/abs/2612.38770",
+   "summary": "Across nine models and 500 GitHub issues, full agreement over six runs meant a correct fix up to 76.3% of the time. Agreement between two different models reached 83.6%. The signal was strongest on easy and medium bugs…",
+   "published": "2026-12-23T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-24",
+   "sec": "study",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-25T06:26:10Z",
+   "since": "2026-12-25T06:26:10Z"
+  }
+ ]
+}

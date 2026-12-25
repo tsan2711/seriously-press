@@ -1,0 +1,287 @@
+{
+ "date": "2026-12-04",
+ "articles": [
+  {
+   "id": "dbb2285f26",
+   "title": "Alibaba releases Qwen4-35B-A3B, the first open-weights Qwen4 model, under Apache 2.0",
+   "url": "https://huggingface.co/blog/qwen4",
+   "summary": "It is a mixture-of-experts with 35 billion main parameters and about 3 billion active per token, plus roughly 20 billion n-gram embedding parameters, and reads text, images and video across a native 1,048,576-token…",
+   "published": "2026-12-04T00:00:00Z",
+   "day_only": true,
+   "source": "huggingface.co",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-04",
+   "sec": "model",
+   "weight": 999,
+   "topics": [
+    "prompting",
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-04T01:00:00Z",
+   "img": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+   "img_via": "og"
+  },
+  {
+   "id": "386f9e1a00",
+   "title": "MiniMax launched M4, a 2.74-trillion-parameter mixture-of-experts with 66 billion active and a 1M-token context…",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "summary": "MiniMax launched M4, a 2.74-trillion-parameter mixture-of-experts with 66 billion active and a 1M-token context, built to run on Huawei’s Ascend 950DT. The API costs $0.80 input and $3.10 output per million tokens, with…",
+   "published": "2026-12-03T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-04",
+   "sec": "model",
+   "weight": 5,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-04T01:00:00Z",
+   "img": "https://opengraph.githubassets.com/1/MiniMax-AI/MiniMax-M4",
+   "img_via": "host"
+  },
+  {
+   "id": "f30d31d705",
+   "title": "DeepSeek published a systemic-risk policy that splits each release into open weights (currently MIT-licensed) and its own hosted…",
+   "url": "https://fe-static.deepseek.com/chat/transparency/a683d4a380e91fbd5582f08ac33b1afc314e51b3d335c5bdf1827cf536498e18.pdf",
+   "summary": "DeepSeek published a systemic-risk policy that splits each release into open weights (currently MIT-licensed) and its own hosted service, and assesses them separately across cyberattacks, chemical and biological risk…",
+   "published": "2026-12-03T00:00:00Z",
+   "day_only": true,
+   "source": "fe-static.deepseek.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-04",
+   "sec": "model",
+   "weight": 5,
+   "topics": [
+    "llm",
+    "ai-research"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-04T01:00:00Z"
+  },
+  {
+   "id": "404cf94eb0",
+   "title": "Copilot code review can now scan dependencies in the pull request that adds or updates them…",
+   "url": "https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+   "summary": "Copilot code review can now scan dependencies in the pull request that adds or updates them, in public preview for Pro, Pro+, Max, Business and Enterprise. One scan checks the GitHub Advisory Database and names the…",
+   "published": "2026-12-03T00:00:00Z",
+   "day_only": true,
+   "source": "github.blog",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-04",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "ai-coding",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-04T01:00:00Z",
+   "img": "https://blog.github.com/media/changelog/copilot-code-review-dependency-scans/header.jpeg",
+   "img_via": "og"
+  },
+  {
+   "id": "e1d559ef09",
+   "title": "Apiiro found fake MCP servers on GitHub, posing as helpers for the Lighter and Aster crypto exchanges…",
+   "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+   "summary": "Apiiro found fake MCP servers on GitHub, posing as helpers for the Lighter and Aster crypto exchanges, that install a Windows clipboard hijacker for Claude, Cursor and Cline users. A decorator on the server’s main…",
+   "published": "2026-12-03T00:00:00Z",
+   "day_only": true,
+   "source": "thehackernews.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-04",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents",
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-04T01:00:00Z",
+   "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPXboQzgJndDBASR9_y_dpp9gVyWZ4H8SymCSkjDVfuS0Oflz5YRkEjrqNewUTt6_K6qNlrFrxxhosUaMCwz_s2wEp4VViPAyyPpi5mjYouV_0YaHGBwRGux7RtUn5hnflQ3hkDKOCZn4odU6fWKdtgFh1PRLi2dgMSwLuOpx4NcJwQZQzZQ3wsQ1Uxwk/s1600/mcp-ai.png",
+   "img_via": "og"
+  },
+  {
+   "id": "327dc61501",
+   "title": "GitHub added 17 Copilot connectors, all GitHub-verified MCP servers, including Azure DevOps, Trello, Cypress…",
+   "url": "https://github.blog/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+   "summary": "GitHub added 17 Copilot connectors, all GitHub-verified MCP servers, including Azure DevOps, Trello, Cypress, Semgrep and PlanetScale, in public preview on every Copilot plan. They connect from the Copilot app, the…",
+   "published": "2026-12-03T00:00:00Z",
+   "day_only": true,
+   "source": "github.blog",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-04",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-04T01:00:00Z",
+   "img": "https://blog.github.com/changelog-social/improvements.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "36c7f1e7a2",
+   "title": "The Gemini API now lets an agent change its system instructions and function tools partway through a session…",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "summary": "The Gemini API now lets an agent change its system instructions and function tools partway through a session, in public preview for all Gemini 4 models in the Interactions API. A system_input step carries the change at…",
+   "published": "2026-12-03T00:00:00Z",
+   "day_only": true,
+   "source": "blog.google",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-04",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-04T01:00:00Z",
+   "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png",
+   "img_via": "og"
+  },
+  {
+   "id": "0684a78856",
+   "title": "AWS opened a preview of Greenlight, which drafts policies for an agent’s tool calls, checks them with automated reasoning…",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/",
+   "summary": "AWS opened a preview of Greenlight, which drafts policies for an agent’s tool calls, checks them with automated reasoning, and enforces them on Bedrock AgentCore Gateway or in a Strands Box. Policies are written in…",
+   "published": "2026-12-01T00:00:00Z",
+   "day_only": true,
+   "source": "aws.amazon.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-04",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "ai-research",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-04T01:00:00Z"
+  },
+  {
+   "id": "2024c5ac5f",
+   "title": "LangChain added Goals to LangSmith Engine…",
+   "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+   "summary": "LangChain added Goals to LangSmith Engine: you state an outcome in plain language, Engine finds or proposes a metric for it in your traces, and its fix recommendations are grouped and steered by that metric. Engine is…",
+   "published": "2026-12-03T00:00:00Z",
+   "day_only": true,
+   "source": "langchain.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-04",
+   "sec": "agent",
+   "weight": 5,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-04T01:00:00Z",
+   "img": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b11b1ca4f54eadd8556aacb_cover-engine-goals.png",
+   "img_via": "og"
+  },
+  {
+   "id": "6af39a8e1f",
+   "title": "Aurora PostgreSQL now offers copy-on-write database branches in preview…",
+   "url": "https://www.theregister.com/databases/2026/12/03/aws-gives-ai-coding-agents-their-own-postgresql-playgrounds/5314246",
+   "summary": "Aurora PostgreSQL now offers copy-on-write database branches in preview, pitched as sandboxes where coding agents can test changes against production data. Each branch gets its own serverless compute and endpoint, and…",
+   "published": "2026-12-03T00:00:00Z",
+   "day_only": true,
+   "source": "theregister.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-04",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-04T01:00:00Z",
+   "img": "https://image.theregister.com/5298971.jpg?imageId=5298971&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+   "img_via": "og"
+  },
+  {
+   "id": "ec02305e0a",
+   "title": "OpenAI described how it measures alignment…",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "summary": "OpenAI described how it measures alignment: fixed evals, monitoring during RL training and internal use, replaying de-identified production conversations with simulated tool responses, and auditor agents that rework…",
+   "published": "2026-12-03T00:00:00Z",
+   "day_only": true,
+   "source": "openai.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-04",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "prompting",
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-04T01:00:00Z",
+   "img": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
+   "img_via": "og"
+  },
+  {
+   "id": "307fe609e8",
+   "title": "Mont3 stopped trusting a prompt to make its due-diligence agent cite sources",
+   "url": "https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim/",
+   "summary": "Code that runs after generation strips any statement lacking a public https link, renumbers the citations, and withholds the whole report if an uncited claim survives. The write-up gives no measured results for its own…",
+   "published": "2026-12-03T00:00:00Z",
+   "day_only": true,
+   "source": "stackoverflow.blog",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-04",
+   "sec": "study",
+   "weight": 5,
+   "topics": [
+    "prompting",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-04T01:00:00Z"
+  },
+  {
+   "id": "39a0273b34",
+   "title": "Drift Monitor fine-tunes a 3.35B model to score how far an agent session has wandered from the request…",
+   "url": "https://arxiv.org/abs/2612.06122v1",
+   "summary": "Drift Monitor fine-tunes a 3.35B model to score how far an agent session has wandered from the request, calling a stronger advisor only past a threshold. On 770 held-out sessions it reached 0.960 AUROC with 5.4% false…",
+   "published": "2026-12-03T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-04",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "prompting",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-04T01:00:00Z"
+  }
+ ]
+}

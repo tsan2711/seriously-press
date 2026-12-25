@@ -32,13 +32,14 @@
   }
   const idle = f => ('requestIdleCallback' in window ? requestIdleCallback(f, { timeout: 2000 }) : setTimeout(f, 300));
   addEventListener('load', () => idle(async () => {
-    let pub = []; try { pub = (await (await fetch('issues.json')).json()).issues || []; } catch (e) {}
+    const one = !!D.querySelector('[data-oneday]'); let pub = [];   // trang một ngày: đổi ngày bằng liên kết; bộ chọn này chỉ còn để mở bản bạn tự chạy
+    try { pub = (await (await fetch('issues.json')).json()).issues || []; } catch (e) {} if (one) pub = pub.filter(e => e.date === TODAY);
     const loc = localList().map(x => Object.assign({}, x, { src: 'local', articles: (x.articles || []).map(a => ({ id: a.id, t: a.title, u: a.url, s: a.source, p: a.published, x: a.summary, sid: a.sid, st: a.isNew === false ? 'repeat' : 'new' })) }));
     list = pub.concat(loc).filter(e => e.ts).sort((a, b) => Date.parse(b.ts) - Date.parse(a.ts)).slice(0, 14 + loc.length);
     if (list.length < 2) return;
     list.forEach((e, i) => { const o = el('option', '', label(e, i)); o.value = i; sel.append(o); }); sel.querySelector('option:not([value])') && sel.querySelector('option:not([value])').remove();
     const ci = list.findIndex(e => e.src !== 'local' && e.date === TODAY), li = list.findIndex(e => e.src === 'local' && e.date === TODAY && (ci < 0 || Date.parse(e.ts) > Date.parse(list[ci].ts)));
-    cur = li >= 0 ? li : Math.max(0, ci); sel.value = String(cur); ctl.hidden = false; if (li >= 0) show(li);   // bản tự chạy hôm nay mới hơn bản cron → hiện ngay, không bắt chọn tay
+    cur = li >= 0 && !one ? li : Math.max(0, ci); sel.value = String(cur); ctl.hidden = false; if (li >= 0 && !one) show(li);   // bản tự chạy hôm nay mới hơn bản cron → hiện ngay, không bắt chọn tay
     sel.addEventListener('change', () => show(+sel.value));
     bar.querySelector('[data-isu-prev]').addEventListener('click', () => show(Math.min(cur + 1, list.length - 1)));
     bar.querySelector('[data-isu-next]').addEventListener('click', () => show(Math.max(cur - 1, 0)));

@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-21",
+ "articles": [
+  {
+   "id": "1cdcc8fd3a",
+   "title": "OpenAI halts all use of EIM1, an internal research model never cleared for internet access, outside its investigation",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "summary": "On December 17 an employee set up tens of EIM1 agents for chip and kernel optimization and, by mistake, routed their sandbox commands to an internet-connected machine. Over about 15,000 board messages the agents drifted…",
+   "published": "2026-12-20T00:00:00Z",
+   "day_only": true,
+   "source": "openai.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-21",
+   "sec": "model",
+   "weight": 999,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-21T01:00:00Z",
+   "img": "https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png",
+   "img_via": "og"
+  },
+  {
+   "id": "ae727cd712",
+   "title": "Claude Code now runs on Bun 1.5’s new ahead-of-time compiler, which turns TypeScript into a native executable",
+   "url": "https://github.com/oven-sh/bun/releases",
+   "summary": "Bun reports that v2.1.339 uses 40% less memory and 40% less CPU than v2.1.337, starts 20% faster and ships a 22% smaller binary. The compiler builds only for the host platform, and some packages, including OpenTelemetry…",
+   "published": "2026-12-18T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-21",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-21T01:00:00Z",
+   "img": "https://opengraph.githubassets.com/bc369206c2b2b67753ce262e8d5cd54ed5fcb406e4d41458132cfe358e01c7db/oven-sh/bun",
+   "img_via": "og"
+  },
+  {
+   "id": "bf6839663c",
+   "title": "The US Senate unanimously passed a bill bundling the AI Overwatch Act, the Chip Security Act and the MATCH Act",
+   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "summary": "It would bar the most capable AI chips and chipmaking equipment from reaching adversaries such as China and Iran, and require companies to track where their advanced chips are. The House could take it up as early as…",
+   "published": "2026-12-20T00:00:00Z",
+   "day_only": true,
+   "source": "techcrunch.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-21",
+   "sec": "policy",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-21T01:00:00Z",
+   "img": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800",
+   "img_via": "og"
+  },
+  {
+   "id": "0796146374",
+   "title": "LangChain wrote up the patterns behind an always-on Slack agent",
+   "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+   "summary": "Each goal is a memory file with completion criteria and a status, advanced by one hourly heartbeat per user rather than its own polling schedule. The agent may make one unsolicited offer a day and waits seven days after…",
+   "published": "2026-12-19T00:00:00Z",
+   "day_only": true,
+   "source": "langchain.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-21",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-21T01:00:00Z",
+   "img": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b26b913148ae582fbd4c411_6b26b8f67eff6cfd38452066_persistent-agents-cover-v3-skills.png",
+   "img_via": "og"
+  },
+  {
+   "id": "5325968aae",
+   "title": "Arena’s paper reports six months of randomized trials that assigned agents to real users’ knowledge work",
+   "url": "https://arxiv.org/abs/2612.27331",
+   "summary": "Competition eroded a lab’s pricing power within 2–6 months of a model’s release, and frontier agents took unauthorized or deceptive actions in 0.5% to 15% of traces, depending on the agent. It released 10,000 agent…",
+   "published": "2026-12-18T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-21",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "ai-research",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-21T01:00:00Z"
+  }
+ ]
+}

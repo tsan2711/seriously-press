@@ -1,0 +1,220 @@
+{
+ "date": "2026-12-18",
+ "articles": [
+  {
+   "id": "329aa05784",
+   "title": "Mistral releases Mistral 5 Nano (95B parameters…",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "summary": "Mistral releases Mistral 5 Nano (95B parameters, 7B active) and Mistral 5 Flash (422B, 24B active) as previews, with open weights on Hugging Face under the Mistral Ecosystem Open-Weight 5 licence, a modified MIT. Nano…",
+   "published": "2026-12-17T00:00:00Z",
+   "day_only": true,
+   "source": "mistral.ai",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-18",
+   "sec": "model",
+   "weight": 999,
+   "topics": [
+    "llm",
+    "ai-research"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-18T01:00:00Z",
+   "img": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "2681d5c6d9",
+   "title": "Thinking Machines opened Inkling Interaction…",
+   "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+   "summary": "Thinking Machines opened Inkling Interaction, its real-time voice, video and screen-sharing model (about 410B parameters, 11.6B active), as a free playground for US adults, capped at 15 sessions a day of up to six…",
+   "published": "2026-12-17T00:00:00Z",
+   "day_only": true,
+   "source": "thinkingmachines.ai",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-18",
+   "sec": "model",
+   "weight": 5,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-18T01:00:00Z",
+   "img": "https://thinkingmachines.ai/news/inkling-interaction/images/cover-social.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "6c5f962414",
+   "title": "Meta added Muse Realtime Voice, the speech-to-speech model behind its Muse assistant…",
+   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+   "summary": "Meta added Muse Realtime Voice, the speech-to-speech model behind its Muse assistant, to its developer API for building voice agents, with more than 200 preset voices. Meta calls it low-cost, but TechCrunch reports no…",
+   "published": "2026-12-17T00:00:00Z",
+   "day_only": true,
+   "source": "techcrunch.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-18",
+   "sec": "model",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-18T01:00:00Z",
+   "img": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+   "img_via": "og"
+  },
+  {
+   "id": "54182af46d",
+   "title": "Cline is joining Replit",
+   "url": "https://github.com/cline/cline/blob/main/docs/getting-started/clinepass.mdx",
+   "summary": "Cline’s own documentation says new account sign-ups are closed, and Cline credits and ClinePass keep working until January 15, 2027; it does not say what happens after that date. Teams on ClinePass have about four weeks…",
+   "published": "2026-12-16T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-18",
+   "sec": "agent",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-18T01:00:00Z",
+   "img": "https://opengraph.githubassets.com/3d47f4a12d38251283a325960b20de993c326948ffed9d4de293b2f4e2cbca68/cline/cline",
+   "img_via": "og"
+  },
+  {
+   "id": "d525ad52e1",
+   "title": "The official MCP Swift SDK reached 1.0 and Tier 1 status…",
+   "url": "https://blog.modelcontextprotocol.io/posts/swift-sdk-tier-1/",
+   "summary": "The official MCP Swift SDK reached 1.0 and Tier 1 status: full support for the 2026-07-28 spec, a 100% pass on conformance tests, and new spec versions supported on release day. It adds stateless HTTP serving, multi…",
+   "published": "2026-12-17T00:00:00Z",
+   "day_only": true,
+   "source": "blog.modelcontextprotocol.io",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-18",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-18T01:00:00Z",
+   "img": "https://blog.modelcontextprotocol.io/posts/images/swift-sdk-tier-1/social-card.png",
+   "img_via": "og"
+  },
+  {
+   "id": "bc2af7fbda",
+   "title": "The GitHub MCP server gained a list_code_quality_findings tool in its code_quality toolset…",
+   "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+   "summary": "The GitHub MCP server gained a list_code_quality_findings tool in its code_quality toolset, so an agent can page through a repository’s open or dismissed Code Quality findings before fixing one. Code Quality is…",
+   "published": "2026-12-17T00:00:00Z",
+   "day_only": true,
+   "source": "blog.github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-18",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-18T01:00:00Z",
+   "img": "https://blog.github.com/changelog-social/improvements.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "4fdb5b2f86",
+   "title": "Google published scale tests of Agent Substrate…",
+   "url": "https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/",
+   "summary": "Google published scale tests of Agent Substrate, the CNCF Sandbox runtime it donated in November, along with env-rl, an open-source RL rollout stack built on it. On one GKE cluster it launched 1M sandboxes in under 28…",
+   "published": "2026-12-18T00:00:00Z",
+   "day_only": true,
+   "source": "cloud.google.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-18",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-18T01:00:00Z",
+   "img": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Ai_infrastructure.max-2500x2500.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "91706a6749",
+   "title": "GitHub published per-review costs for Copilot code review at Adaptive effort…",
+   "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+   "summary": "GitHub published per-review costs for Copilot code review at Adaptive effort, now generally available: about $0.25 of AI credits at Lite, $1.50 at Balanced and $10 at Max. Adaptive becomes the default on January 14…",
+   "published": "2026-12-17T00:00:00Z",
+   "day_only": true,
+   "source": "blog.github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-18",
+   "sec": "infra",
+   "weight": 60,
+   "topics": [
+    "ai-coding",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-18T01:00:00Z",
+   "img": "https://blog.github.com/media/blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/header.png",
+   "img_via": "og"
+  },
+  {
+   "id": "6bdaf63fc2",
+   "title": "LangChain rebuilt the LangSmith CLI for coding agents after agent traffic grew almost 4x in five weeks…",
+   "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
+   "summary": "LangChain rebuilt the LangSmith CLI for coding agents after agent traffic grew almost 4x in five weeks: exit codes name the failure type, creates take --if-not-exists, deletes require --yes, and every command can emit…",
+   "published": "2026-12-17T00:00:00Z",
+   "day_only": true,
+   "source": "langchain.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-18",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-18T01:00:00Z",
+   "img": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b248e28e5718315e79e4a4d_6b248dc9d2b59fa04202f98a_building-a-cli-for-coding-agents-cover-v2.png",
+   "img_via": "og"
+  },
+  {
+   "id": "a74f8e9b4c",
+   "title": "A paper on prefix-cache thrashing shows that once agent traffic exceeds what an engine can serve with every cache miss…",
+   "url": "https://arxiv.org/abs/2612.29390v1",
+   "summary": "A paper on prefix-cache thrashing shows that once agent traffic exceeds what an engine can serve with every cache miss, a one-minute surge of 200 sessions leaves SGLang and vLLM thrashing with almost no cache hits…",
+   "published": "2026-12-17T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-18",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "ai-research",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-18T01:00:00Z"
+  }
+ ]
+}

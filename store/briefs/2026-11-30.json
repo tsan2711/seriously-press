@@ -1,0 +1,89 @@
+{
+ "date": "2026-11-30",
+ "articles": [
+  {
+   "id": "a47ff2eccf",
+   "title": "Malspark scanned 3,273,389 public Hugging Face model repositories and found five malicious GGUF models with 2,428 downloads",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "summary": "Two from the account Mir2k hide a Windows remote-access trojan after the last tensor, where loaders never read, then edit the chat template so replies open with a PowerShell line that unpacks it. Three from timdedid…",
+   "published": "2026-11-27T00:00:00Z",
+   "day_only": true,
+   "source": "malspark.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-11-30",
+   "sec": "infra",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-11-30T01:00:00Z",
+   "img": "https://malspark.com/blog/malicious-gguf-models-hugging-face/cover.png",
+   "img_via": "og"
+  },
+  {
+   "id": "7769da56c8",
+   "title": "AIR Security traced a campaign it calls TrojanPony…",
+   "url": "https://www.air.security/blog-posts/trojanpony",
+   "summary": "AIR Security traced a campaign it calls TrojanPony: trojanized copies of popular Claude Code skills and plugins, such as ponytail-improved and andrej-karpathy-skills, that work like the originals but carry a Windows…",
+   "published": "2026-11-26T00:00:00Z",
+   "day_only": true,
+   "source": "air.security",
+   "source_id": "talkingfingers",
+   "brief": "2026-11-30",
+   "sec": "agent",
+   "weight": 999,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-11-30T01:00:00Z",
+   "img": "https://cdn.prod.website-files.com/6a282d66e4248a84e0259ed9/6b086a8c7bdbfe3ea2367ea6_hero_trojan_horse.webp",
+   "img_via": "og"
+  },
+  {
+   "id": "bd47087ce5",
+   "title": "Rocket, an Indian vibe-coding platform competing with Lovable and Replit, shuts down on December 31",
+   "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+   "summary": "It has stopped selling plans and emailed users to download their code and data before then; the report describes no export tool or what happens to hosted apps afterwards. Investors cancelled a planned funding round…",
+   "published": "2026-11-29T00:00:00Z",
+   "day_only": true,
+   "source": "techcrunch.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-11-30",
+   "sec": "agent",
+   "weight": 5,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-11-30T01:00:00Z",
+   "img": "https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-startup.jpg?resize=1200,800",
+   "img_via": "og"
+  },
+  {
+   "id": "3f8992d787",
+   "title": "Andrej Karpathy left Claude Code running on Opus 5.5 for seven hours to fill a Civilization-style hex map of the US with public…",
+   "url": "https://thenewstack.io/karpathy-claude-code-map/",
+   "summary": "Andrej Karpathy left Claude Code running on Opus 5.5 for seven hours to fill a Civilization-style hex map of the US with public data. It wrote about 45,000 lines and, in his words, decided to skip a few states and…",
+   "published": "2026-11-26T00:00:00Z",
+   "day_only": true,
+   "source": "thenewstack.io",
+   "source_id": "talkingfingers",
+   "brief": "2026-11-30",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-11-30T01:00:00Z",
+   "img": "https://cdn.thenewstack.io/media/2026/11/1b7b4d70-wolfgang-hasselmann-izqro2vnvk8-unsplash-scaled.jpg",
+   "img_via": "og"
+  }
+ ]
+}

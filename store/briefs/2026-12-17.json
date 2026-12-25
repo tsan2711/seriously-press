@@ -1,0 +1,242 @@
+{
+ "date": "2026-12-17",
+ "articles": [
+  {
+   "id": "6d1aade10c",
+   "title": "Google launches Gemini Titanium, a closed cyber-defense model…",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "summary": "Google launches Gemini Titanium, a closed cyber-defense model, through a new vetted access tier called Fairwind Beacon for approved critical infrastructure operators, allied governments and security vendors such as…",
+   "published": "2026-12-16T00:00:00Z",
+   "day_only": true,
+   "source": "blog.google",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-17",
+   "sec": "model",
+   "weight": 999,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-17T01:00:00Z",
+   "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+   "img_via": "og"
+  },
+  {
+   "id": "46a107ca09",
+   "title": "Google released two voice-agent models in the Gemini API…",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "summary": "Google released two voice-agent models in the Gemini API: Gemini Live 1 (gemini-live-1), covering 70+ languages, and Gemini Live Duplex 1 (gemini-live-duplex-1), its first full-duplex model, which listens to audio and…",
+   "published": "2026-12-16T00:00:00Z",
+   "day_only": true,
+   "source": "blog.google",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-17",
+   "sec": "model",
+   "weight": 5,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-17T01:00:00Z",
+   "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+   "img_via": "og"
+  },
+  {
+   "id": "f258e33b5e",
+   "title": "Hugging Face released tokenizers v1.0.0, swapping the regex pre-tokenizer for a SIMD one…",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "summary": "Hugging Face released tokenizers v1.0.0, swapping the regex pre-tokenizer for a SIMD one: single-thread encoding is 4x to 51x faster than 0.23 across 14 languages, and Llama 3’s loaded tokenizer drops from 27.1 MiB to…",
+   "published": "2026-12-16T00:00:00Z",
+   "day_only": true,
+   "source": "huggingface.co",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-17",
+   "sec": "infra",
+   "weight": 60,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-17T01:00:00Z"
+  },
+  {
+   "id": "8416bf8ab3",
+   "title": "GitHub CLI 2.108 now requests short-lived, auto-refreshing OAuth tokens for new browser sign-ins by default",
+   "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
+   "summary": "Existing logins keep their tokens until you sign out and back in. GitHub says scripts and agents should call gh auth token each time rather than store a copy, which the CLI cannot refresh. A leaked copy of an expiring…",
+   "published": "2026-12-16T00:00:00Z",
+   "day_only": true,
+   "source": "blog.github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-17",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-17T01:00:00Z",
+   "img": "https://blog.github.com/media/changelog/github-cli-expiring-tokens-by-default-for-new-logins-ga/social.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "d685a3546b",
+   "title": "GitHub Copilot is generally available inside Xcode’s built-in coding assistant from Xcode 27.3…",
+   "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+   "summary": "GitHub Copilot is generally available inside Xcode’s built-in coding assistant from Xcode 27.3, on all Copilot plans; the separate extension remains.",
+   "published": "2026-12-16T00:00:00Z",
+   "day_only": true,
+   "source": "blog.github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-17",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-17T01:00:00Z",
+   "img": "https://blog.github.com/media/changelog/github-copilot-in-xcode-now-in-stable-ga/header.png",
+   "img_via": "og"
+  },
+  {
+   "id": "bcd6e1aa50",
+   "title": "The GitHub Copilot app now renders MCP Apps in public preview…",
+   "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+   "summary": "The GitHub Copilot app now renders MCP Apps in public preview: when a connected server’s tool returns an app, a chart, dashboard or form appears inline or in a side panel that stays open while the chat continues. GitHub…",
+   "published": "2026-12-16T00:00:00Z",
+   "day_only": true,
+   "source": "blog.github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-17",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-17T01:00:00Z",
+   "img": "https://blog.github.com/changelog-social/new-releases.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "0e42f5e1ca",
+   "title": "Anthropic and Arm are extending the Model Hardware Standard…",
+   "url": "https://qz.com/anthropic-arm-model-hardware-standard-ai-agents-physical-devices-121626",
+   "summary": "Anthropic and Arm are extending the Model Hardware Standard, Anthropic’s MCP-based research-preview spec for agents operating physical devices, to robotics and industrial automation. Arm contributes its Device Connect…",
+   "published": "2026-12-16T00:00:00Z",
+   "day_only": true,
+   "source": "qz.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-17",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "agents",
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-17T01:00:00Z"
+  },
+  {
+   "id": "4cbfc22323",
+   "title": "NVIDIA now publishes selected agent skills as signed OCI artifacts in its NGC catalog…",
+   "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+   "summary": "NVIDIA now publishes selected agent skills as signed OCI artifacts in its NGC catalog, with signatures, evaluation reports and SBOMs attached, so teams can mirror them into an internal registry and verify them with…",
+   "published": "2026-12-16T00:00:00Z",
+   "day_only": true,
+   "source": "developer.nvidia.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-17",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "prompting",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-17T01:00:00Z",
+   "img": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/AI-Agent-Skills.webp",
+   "img_via": "og"
+  },
+  {
+   "id": "508e218f20",
+   "title": "LangChain released raven-1, a model that grades whole agent trajectories spanning millions of tokens and points to the messages…",
+   "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+   "summary": "LangChain released raven-1, a model that grades whole agent trajectories spanning millions of tokens and points to the messages and tool calls behind each verdict. It costs $0.00075 a request plus $0.0025 per million…",
+   "published": "2026-12-16T00:00:00Z",
+   "day_only": true,
+   "source": "langchain.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-17",
+   "sec": "infra",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-17T01:00:00Z",
+   "img": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b22180ea963d192e57cae9e_6b2217f9418ab06d41c33397_raven-1-cover.png",
+   "img_via": "og"
+  },
+  {
+   "id": "61eeea68b5",
+   "title": "The attorneys general of New Mexico, Rhode Island, Kentucky and New Hampshire sued OpenAI, Anthropic, Google, Meta, SpaceX…",
+   "url": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
+   "summary": "The attorneys general of New Mexico, Rhode Island, Kentucky and New Hampshire sued OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek and Moonshot AI, arguing that frontier model development is an…",
+   "published": "2026-12-16T00:00:00Z",
+   "day_only": true,
+   "source": "engadget.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-17",
+   "sec": "policy",
+   "weight": 60,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-17T01:00:00Z"
+  },
+  {
+   "id": "6d3f242898",
+   "title": "A study of tool-using agents found they almost never answer after a visible tool error (1.2% of episodes)…",
+   "url": "https://arxiv.org/abs/2612.26750v1",
+   "summary": "A study of tool-using agents found they almost never answer after a visible tool error (1.2% of episodes), but answer 33.9% of the time when the search tool returns plausible paragraphs missing the evidence, and 78% of…",
+   "published": "2026-12-16T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-17",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-17T01:00:00Z"
+  }
+ ]
+}

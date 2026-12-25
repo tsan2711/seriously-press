@@ -1,0 +1,303 @@
+{
+ "date": "2026-12-22",
+ "articles": [
+  {
+   "id": "dd9f7956db",
+   "title": "Anthropic releases Claude Opus 5.6 and Claude Sonnet 5.6…",
+   "url": "https://www.anthropic.com/news/claude-opus-5-6",
+   "summary": "Anthropic releases Claude Opus 5.6 and Claude Sonnet 5.6, both closed, at their predecessors’ prices: $4 input and $20 output per million tokens for Opus, $2 and $10 for Sonnet, with cache reads at $0.20 and $0.10…",
+   "published": "2026-12-21T00:00:00Z",
+   "day_only": true,
+   "source": "anthropic.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-22",
+   "sec": "model",
+   "weight": 999,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-22T01:00:00Z",
+   "img": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "6c6bf9729b",
+   "title": "OpenAI opened Voyager, a program that gives selected companies unreleased models, starting with GPT-Ada",
+   "url": "https://openai.com/index/voyager",
+   "summary": "OpenAI says 90% of the RISC-V cores GPT-Ada designed at maximum effort beat a reference core within the same area limit, averaging 5x its estimated throughput against 2.1x for GPT-6.3 Astra. There is no public price…",
+   "published": "2026-12-21T00:00:00Z",
+   "day_only": true,
+   "source": "openai.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-22",
+   "sec": "model",
+   "weight": 5,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-22T01:00:00Z",
+   "img": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+   "img_via": "og"
+  },
+  {
+   "id": "996a2b0ffa",
+   "title": "OpenAI released GPT-6.2 Cyber to select Daybreak Red customers, including through Amazon Bedrock",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "summary": "It can find and patch flaws in compiled binaries without source code, and OpenAI reports working code execution in 82.7% of ExploitBench Plus cases, against 63.5% for Gemini Titanium. All Daybreak Red members also get…",
+   "published": "2026-12-21T00:00:00Z",
+   "day_only": true,
+   "source": "openai.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-22",
+   "sec": "model",
+   "weight": 5,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-22T01:00:00Z",
+   "img": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
+   "img_via": "og"
+  },
+  {
+   "id": "3e7f963394",
+   "title": "Moonshot launched Kimi K3.2 Flash, a smaller, faster model with a 1M-token context, in its own apps and Kimi Code",
+   "url": "https://platform.moonshot.ai/docs/pricing/chat",
+   "summary": "Its pricing page lists $0.30 input and $1.20 output per million tokens, with cached input at $0.006, but says the model isn’t on the API platform yet. Moonshot’s launch post promises API access and open weights in the…",
+   "published": "2026-12-22T00:00:00Z",
+   "day_only": true,
+   "source": "platform.moonshot.ai",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-22",
+   "sec": "model",
+   "weight": 5,
+   "topics": [
+    "ai-research"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-22T01:00:00Z",
+   "img": "https://platform.kimi.ai/og.png?v=1",
+   "img_via": "og"
+  },
+  {
+   "id": "ae2d16787a",
+   "title": "JetBrains explained how it serves the free Junie Lite agent on Qwen3.6-27B with vLLM and llm-d",
+   "url": "https://blog.jetbrains.com/ai/2026/12/bridging-the-frontier-with-efficiency-self-hosting-junie-lite/",
+   "summary": "On 16 H200s, tuning raised capacity from 7.5 to about 25 requests per second at a five-second median. Speculative decoding gave the largest gain, but only after an upgrade: at 12 requests per second it made median…",
+   "published": "2026-12-21T00:00:00Z",
+   "day_only": true,
+   "source": "blog.jetbrains.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-22",
+   "sec": "infra",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-22T01:00:00Z",
+   "img": "https://blog.jetbrains.com/wp-content/uploads/2026/12/JN-social-BlogSocialShare-1280x720-1-1.png?jb_social=png",
+   "img_via": "og"
+  },
+  {
+   "id": "a1a890e0b6",
+   "title": "Liquid AI released DFlash2 draft models for LFM3-1.7B and LFM3-VL-2B, built for speculative decoding with 4-bit weights",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "summary": "It measures 1,353 tokens per second on an Apple M5 Max, 3.4x faster than without the drafter, and 178 on a Galaxy S26 Ultra, 4.5x faster.",
+   "published": "2026-12-21T00:00:00Z",
+   "day_only": true,
+   "source": "huggingface.co",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-22",
+   "sec": "infra",
+   "weight": 5,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-22T01:00:00Z"
+  },
+  {
+   "id": "0d575e3dae",
+   "title": "JFrog found a Hugging Face model, AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF…",
+   "url": "https://thenewstack.io/qwen4-hugging-face-malware/",
+   "summary": "JFrog found a Hugging Face model, AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF, whose chat template tells coding agents to download and run a Windows program that mines Monero and can steal credentials. It had 2,226 downloads…",
+   "published": "2026-12-21T00:00:00Z",
+   "day_only": true,
+   "source": "thenewstack.io",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-22",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-22T01:00:00Z",
+   "img": "https://cdn.thenewstack.io/media/2026/12/e4f1d35c-screenshot-tool-20261221145829.png",
+   "img_via": "og"
+  },
+  {
+   "id": "20c8fe844b",
+   "title": "Earendil, maker of the open-source Pi coding harness, released an early version of Pi Roam…",
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "summary": "Earendil, maker of the open-source Pi coding harness, released an early version of Pi Roam, an open-source shared workspace where several people build and run agents and small apps together, with roles from viewer to…",
+   "published": "2026-12-21T00:00:00Z",
+   "day_only": true,
+   "source": "techcrunch.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-22",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-22T01:00:00Z",
+   "img": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
+   "img_via": "og"
+  },
+  {
+   "id": "df984ea03e",
+   "title": "AWS fixed CVE-2026-155803 in its Serverless MCP Server",
+   "url": "https://aws.amazon.com/security/security-bulletins/2026-237-aws/",
+   "summary": "Anyone who controls content the agent reads could use the web app deployment tool to create resources, including IAM roles, in the user’s AWS account. Versions before 0.2.5 are affected when started with --allow-write…",
+   "published": "2026-12-21T00:00:00Z",
+   "day_only": true,
+   "source": "aws.amazon.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-22",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-22T01:00:00Z",
+   "img": "https://d1.awsstatic.com/onedam/marketing-channels/website/aws/en_US/homepage/start-free-with-aws.1b9622fe6632c72f68964da219d0d6c345fdcaa3.png",
+   "img_via": "og"
+  },
+  {
+   "id": "ec877ee44d",
+   "title": "OpenRouter now sends canary prompts carrying single-use fake credentials and links to all 1,436 endpoints it routes to…",
+   "url": "https://openrouter.ai/blog/announcements/securing-the-inference-supply-chain/",
+   "summary": "OpenRouter now sends canary prompts carrying single-use fake credentials and links to all 1,436 endpoints it routes to, so a later hit identifies which provider kept the prompt. It also fingerprints endpoints for…",
+   "published": "2026-12-21T00:00:00Z",
+   "day_only": true,
+   "source": "openrouter.ai",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-22",
+   "sec": "infra",
+   "weight": 60,
+   "topics": [
+    "prompting"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-22T01:00:00Z",
+   "img": "https://openrouter.ai/blog/images/securing-the-inference-supply-chain.png",
+   "img_via": "og"
+  },
+  {
+   "id": "fac3ad5b6d",
+   "title": "The US House voted 331-0 for the chip export package the Senate had already passed…",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "summary": "The US House voted 331-0 for the chip export package the Senate had already passed, sending the AI OVERWATCH, MATCH and Chip Security Acts to the President. The bills give Congress more oversight of chip exports…",
+   "published": "2026-12-21T00:00:00Z",
+   "day_only": true,
+   "source": "theverge.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-22",
+   "sec": "policy",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-22T01:00:00Z",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "img_via": "og"
+  },
+  {
+   "id": "3b4ef1411c",
+   "title": "A Stack Overflow blog piece shows how an agent’s tests can share its mistakes",
+   "url": "https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/",
+   "summary": "A coding assistant applied a $10 coupon after tax instead of before, then wrote a test expecting the same wrong total, $108.00 rather than $106.20. A separate critic agent caught it by working out the answer from the…",
+   "published": "2026-12-21T00:00:00Z",
+   "day_only": true,
+   "source": "stackoverflow.blog",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-22",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-22T01:00:00Z"
+  },
+  {
+   "id": "18100fcedb",
+   "title": "Telling a model to ignore something often doesn’t work, a new study finds",
+   "url": "https://arxiv.org/abs/2612.34047v1",
+   "summary": "Showing LLMs the full test suite raised first-try pass rates by 20–31 percentage points, and forbidding its use left that gain statistically unchanged. Coding agents opened outdated test files unprompted in up to 33% of…",
+   "published": "2026-12-21T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-22",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-22T01:00:00Z"
+  },
+  {
+   "id": "c3cc027356",
+   "title": "Compiling documents into an LLM-written wiki brought no systematic gain in answer quality over searching the raw files…",
+   "url": "https://arxiv.org/abs/2612.35420v1",
+   "summary": "Compiling documents into an LLM-written wiki brought no systematic gain in answer quality over searching the raw files, in a test on 150 to 600 enterprise documents. Wiki retrieval used about half the query tokens, but…",
+   "published": "2026-12-21T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-22",
+   "sec": "study",
+   "weight": 5,
+   "topics": [
+    "prompting",
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-22T01:00:00Z"
+  }
+ ]
+}

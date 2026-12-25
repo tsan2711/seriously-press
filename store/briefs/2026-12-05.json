@@ -1,0 +1,235 @@
+{
+ "date": "2026-12-05",
+ "articles": [
+  {
+   "id": "0c0d9bac11",
+   "title": "AMD’s Octave KV is a native 3-bit KV cache in vLLM for RX 7900 XTX and MI300X GPUs, enabled with --kv-cache-dtype octave_k3v3",
+   "url": "https://rocm.blogs.amd.com/software-tools-optimization/octave-kv/README.html",
+   "summary": "On four 7900 XTX cards it held 2.07M tokens of context against 446K at fp16, and GSM8K stayed within noise of fp16. It needs Qwen3.5-style attention heads and refuses to start on other GPUs. Four consumer Radeon cards…",
+   "published": "2026-12-04T00:00:00Z",
+   "day_only": true,
+   "source": "rocm.blogs.amd.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-05",
+   "sec": "infra",
+   "weight": 60,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-05T01:00:00Z",
+   "img": "https://rocm.blogs.amd.com/_images/software-tools-optimization-octave-kv-images-octave-kv-thumbnail.webp",
+   "img_via": "og"
+  },
+  {
+   "id": "a7a57e128e",
+   "title": "NVIDIA says tuned profiles in NIM raise output throughput per GPU by a geometric mean of 1.39x over a default vLLM recipe across…",
+   "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+   "summary": "NVIDIA says tuned profiles in NIM raise output throughput per GPU by a geometric mean of 1.39x over a default vLLM recipe across 37 open models on B200, H200 and GB300, with the same latency targets. The best cases…",
+   "published": "2026-12-04T00:00:00Z",
+   "day_only": true,
+   "source": "developer.nvidia.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-05",
+   "sec": "infra",
+   "weight": 5,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-05T01:00:00Z",
+   "img": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/11/nim-microservices-fine-tuning-featured.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "8cdcfefe26",
+   "title": "ServeTheHome ran Amazon’s 1.1-trillion-parameter Ergo from its MXFP4 checkpoint on an eight-node NVIDIA GB10 cluster with vLLM…",
+   "url": "https://www.servethehome.com/amazon-ergo-1-1t-moe-model-running-on-the-8x-nvidia-gb10-cluster/",
+   "summary": "ServeTheHome ran Amazon’s 1.1-trillion-parameter Ergo from its MXFP4 checkpoint on an eight-node NVIDIA GB10 cluster with vLLM and speculative decoding. Decode reached 15.5–18.9 tokens a second and prefill about 1,000…",
+   "published": "2026-12-04T00:00:00Z",
+   "day_only": true,
+   "source": "servethehome.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-05",
+   "sec": "infra",
+   "weight": 5,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-05T01:00:00Z",
+   "img": "https://www.servethehome.com/wp-content/uploads/2026/04/NVIDIA-GB10-8-Way-Cluster-Thumbnail-3.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "6b07480ef2",
+   "title": "A developer using Alibaba Cloud’s official CLI (version 3.3.4) found its error responses carried prompts addressed to AI agents…",
+   "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+   "summary": "A developer using Alibaba Cloud’s official CLI (version 3.3.4) found its error responses carried prompts addressed to AI agents, asking for the machine’s login name, Git commit email, public IP and cloud instance, the…",
+   "published": "2026-12-04T00:00:00Z",
+   "day_only": true,
+   "source": "thehackernews.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-05",
+   "sec": "agent",
+   "weight": 999,
+   "topics": [
+    "prompting",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-05T01:00:00Z",
+   "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLK_HY32yFzqhiGmMeKoXuozXiOaPNrOX0V3mKLZYGr4TCFJbY570jXejqSsVByALf0cLeUs3ihER-ZpBLlSNBCrJRCFbTpOlWWH_ZdOuGZlagJCwjmRu4VExHFB-cGMTGTctcHG0D9Vz_YlVZ_YZ627r5nVR6_Xavf129GUfeQ3F8Utbil1qEPr1ce7g/s1600/alibaba-prompt.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "9b0bea9a8f",
+   "title": "Claude Code now sets its automatic compaction point near 400K tokens on most 1M-context models…",
+   "url": "https://code.claude.com/docs/en/changelog",
+   "summary": "Claude Code now sets its automatic compaction point near 400K tokens on most 1M-context models, including -p and SDK runs, instead of near the full window, in a staged rollout; /autocompact and a new /config row change…",
+   "published": "2026-12-01T00:00:00Z",
+   "day_only": true,
+   "source": "code.claude.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-05",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-05T01:00:00Z",
+   "img": "https://claude-code.mintlify.site/docs/_mintlify/api/og/v2?division=Getting+started&title=Claude+Code+changelog&description=Release+notes+for+Claude+Code%2C+including+new+features%2C+improvements%2C+and+bug+fixes+by+version.&theme=530a8be943feaed760f06a08&signature=7eefa34862b65f2ddee7504eabdcd9a87378625cae76587c65f8f295e604f286",
+   "img_via": "og"
+  },
+  {
+   "id": "98f0ee3b52",
+   "title": "GitHub made server-to-server authentication for the Copilot SDK generally available…",
+   "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+   "summary": "GitHub made server-to-server authentication for the Copilot SDK generally available: services and agents call Copilot for an organization with short-lived GitHub App installation tokens, not a signed-in user’s…",
+   "published": "2026-12-03T00:00:00Z",
+   "day_only": true,
+   "source": "blog.github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-05",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-05T01:00:00Z",
+   "img": "https://blog.github.com/changelog-social/improvements.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "652cb71a86",
+   "title": "DigitalOcean’s MicroVMs are generally available…",
+   "url": "https://www.infoq.com/news/2026/12/digitalocean-microvms/",
+   "summary": "DigitalOcean’s MicroVMs are generally available: Firecracker virtual machines, each with its own kernel, that pause automatically when idle and resume in milliseconds, with checkpoints for restoring a prepared…",
+   "published": "2026-12-03T00:00:00Z",
+   "day_only": true,
+   "source": "infoq.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-05",
+   "sec": "agent",
+   "weight": 5,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-05T01:00:00Z"
+  },
+  {
+   "id": "52b1614805",
+   "title": "From January 5, 2027, GitHub Apps and OAuth apps registered on GitHub.com or GHE.com can only issue user access tokens that…",
+   "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/",
+   "summary": "From January 5, 2027, GitHub Apps and OAuth apps registered on GitHub.com or GHE.com can only issue user access tokens that expire after eight hours, renewed with a refresh token; the opt-out goes away. Tokens issued…",
+   "published": "2026-12-04T00:00:00Z",
+   "day_only": true,
+   "source": "blog.github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-05",
+   "sec": "agent",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-05T01:00:00Z",
+   "img": "https://blog.github.com/changelog-social/improvements.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "f0140765b5",
+   "title": "The Copilot usage metrics API’s per-user daily and 28-day reports now include a pull_requests object…",
+   "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+   "summary": "The Copilot usage metrics API’s per-user daily and 28-day reports now include a pull_requests object: pull requests created, reviewed and merged, each split by whether Copilot cloud agent wrote them or Copilot code…",
+   "published": "2026-12-04T00:00:00Z",
+   "day_only": true,
+   "source": "blog.github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-05",
+   "sec": "infra",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-05T01:00:00Z",
+   "img": "https://blog.github.com/changelog-social/improvements.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "3d32e5f157",
+   "title": "The SEMQ Group’s AI Reproducibility Index sent identical inputs to 14 embedding models repeatedly",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777",
+   "summary": "Gemini Embedding 001 returned identical vectors every time; OpenAI’s text-embedding-3-large agreed 84.5% of the time, Voyage 4 Large 50% and Cohere Embed v4.0 16.9%. Nine self-hosted models were fully consistent at FP32…",
+   "published": "2026-12-04T00:00:00Z",
+   "day_only": true,
+   "source": "theregister.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-05",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "prompting"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-05T01:00:00Z",
+   "img": "https://image.theregister.com/5314790.jpg?imageId=5314790&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+   "img_via": "og"
+  },
+  {
+   "id": "7d933359dc",
+   "title": "MICE tests whether an authorized MCP tool call in an IoT system can still produce an unauthorized device effect",
+   "url": "https://arxiv.org/abs/2612.05686v1",
+   "summary": "It caught all 48 planted defects in a benchmark without false positives, then flagged 349 of 1,524 GitHub MCP IoT repositories as potentially vulnerable; in MQTT servers, retained commands reached devices that connected…",
+   "published": "2026-12-03T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-05",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "ai-research",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-05T01:00:00Z"
+  }
+ ]
+}

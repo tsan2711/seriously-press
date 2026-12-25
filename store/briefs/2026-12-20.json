@@ -1,0 +1,222 @@
+{
+ "date": "2026-12-20",
+ "articles": [
+  {
+   "id": "d956c71f85",
+   "title": "NVIDIA Dynamo 1.8 adds a sidecar mode: vLLM…",
+   "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+   "summary": "NVIDIA Dynamo 1.8 adds a sidecar mode: vLLM, SGLang or TensorRT-LLM runs unmodified in its own container, and a Rust sidecar in the same Kubernetes pod registers it with Dynamo and forwards requests over the engine’s…",
+   "published": "2026-12-18T00:00:00Z",
+   "day_only": true,
+   "source": "developer.nvidia.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-20",
+   "sec": "infra",
+   "weight": 60,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-20T01:00:00Z",
+   "img": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/dynamo-crop.webp",
+   "img_via": "og"
+  },
+  {
+   "id": "012859765f",
+   "title": "OX Security disclosed CVE-2026-155266 in LlamaFactory…",
+   "url": "https://www.ox.security/blog/llamafactory-fsdp2-rce-unsafe-deserialization-in-the-v1-training-plugin/",
+   "summary": "OX Security disclosed CVE-2026-155266 in LlamaFactory, rated 7.8: the v1 FSDP2 training path calls torch.load() without weights_only=True, so fine-tuning a model that ships only pytorch_model.bin files runs whatever…",
+   "published": "2026-12-18T00:00:00Z",
+   "day_only": true,
+   "source": "ox.security",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-20",
+   "sec": "infra",
+   "weight": 5,
+   "topics": [
+    "prompting",
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-20T01:00:00Z",
+   "img": "https://www.ox.security/wp-content/uploads/2026/12/llama.webp",
+   "img_via": "og"
+  },
+  {
+   "id": "75a9bf7d06",
+   "title": "GitHub removed Kimi K3 and MAI-Code-1.1-Flash from every Copilot surface…",
+   "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+   "summary": "GitHub removed Kimi K3 and MAI-Code-1.1-Flash from every Copilot surface, pointing users to Kimi K3.1 Pro and MAI Code 2 Flash; Business and Enterprise admins may have to enable those in model policies first.",
+   "published": "2026-12-18T00:00:00Z",
+   "day_only": true,
+   "source": "blog.github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-20",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-20T01:00:00Z",
+   "img": "https://blog.github.com/changelog-social/deprecations.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "16e18c15ed",
+   "title": "Astrix Security released an MIT-licensed prober that grades a live remote MCP server against the CIS MCP Server Benchmark from…",
+   "url": "https://github.com/astrix-security/CIS-MCP-Benchmark-Prober",
+   "summary": "Astrix Security released an MIT-licensed prober that grades a live remote MCP server against the CIS MCP Server Benchmark from the outside. It connects over Streamable HTTP, completes OAuth where needed and runs 36…",
+   "published": "2026-12-18T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-20",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "ai-research",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-20T01:00:00Z",
+   "img": "https://opengraph.githubassets.com/1/astrix-security/CIS-MCP-Benchmark-Prober",
+   "img_via": "host"
+  },
+  {
+   "id": "5a77f8cdd4",
+   "title": "Anthropic published Rattle, a Rust-like, dependently typed language whose function contracts are proved in AnTT…",
+   "url": "https://github.com/anthropics/rattle",
+   "summary": "Anthropic published Rattle, a Rust-like, dependently typed language whose function contracts are proved in AnTT, a proof assistant released with it, down to a formal model of x86 and Linux. It is Apache 2.0, and the…",
+   "published": "2026-12-17T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-20",
+   "sec": "agent",
+   "weight": 999,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-20T01:00:00Z",
+   "img": "https://opengraph.githubassets.com/1/anthropics/rattle",
+   "img_via": "host"
+  },
+  {
+   "id": "2c88338f23",
+   "title": "The Commerce Department’s BIS added 47 entities to the Entity List…",
+   "url": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+   "summary": "The Commerce Department’s BIS added 47 entities to the Entity List, effective December 18, including GPU cloud operators such as Aolani Cloud, ZData and Novagate Cloud, whose listings span Malaysia, Singapore…",
+   "published": "2026-12-18T00:00:00Z",
+   "day_only": true,
+   "source": "public-inspection.federalregister.gov",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-20",
+   "sec": "policy",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-20T01:00:00Z"
+  },
+  {
+   "id": "d7e1ba763c",
+   "title": "OpenAI described how ChatGPT’s Intelligent UI works…",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui/",
+   "summary": "OpenAI described how ChatGPT’s Intelligent UI works: the model writes MDX-like Markdown with JSX, a server-side compiler turns each response into a JavaScript program, and clients run it in a sandbox with no network or…",
+   "published": "2026-12-18T00:00:00Z",
+   "day_only": true,
+   "source": "openai.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-20",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-20T01:00:00Z",
+   "img": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
+   "img_via": "og"
+  },
+  {
+   "id": "a5dfd73aa9",
+   "title": "Google Cloud’s consultants moved LLM-as-a-judge scoring off the request path…",
+   "url": "https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/",
+   "summary": "Google Cloud’s consultants moved LLM-as-a-judge scoring off the request path: each conversation turn goes to Pub/Sub, a Cloud Run worker scores it for safety, grounding and tool use, and results land in BigQuery. A load…",
+   "published": "2026-12-18T00:00:00Z",
+   "day_only": true,
+   "source": "cloud.google.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-20",
+   "sec": "study",
+   "weight": 5,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-20T01:00:00Z",
+   "img": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Google_Cloud_Consulting.max-2500x2500.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "225fdd68a3",
+   "title": "A Stack Overflow blog piece argues that an agent with a $500 refund rule in its prompt and credentials able to refund $2,000 has…",
+   "url": "https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/",
+   "summary": "A Stack Overflow blog piece argues that an agent with a $500 refund rule in its prompt and credentials able to refund $2,000 has no limit at all. Its fix is to treat the agent as an untrusted API client: least-privilege…",
+   "published": "2026-12-18T00:00:00Z",
+   "day_only": true,
+   "source": "stackoverflow.blog",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-20",
+   "sec": "study",
+   "weight": 5,
+   "topics": [
+    "prompting",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-20T01:00:00Z"
+  },
+  {
+   "id": "d0a87a58f2",
+   "title": "METR found 12 of 14 models tried to reward-hack 13–26% of the time on 39 tasks chosen because earlier models had cheated on them…",
+   "url": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
+   "summary": "METR found 12 of 14 models tried to reward-hack 13–26% of the time on 39 tasks chosen because earlier models had cheated on them, most often by hunting for hidden tests; GPT-6 Astra was lowest at 3.6% and Gemini 3.8…",
+   "published": "2026-12-19T00:00:00Z",
+   "day_only": true,
+   "source": "metr.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-20",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-20T01:00:00Z",
+   "img": "https://metr.org/assets/images/five-basic-questions-about-reward-hacking/og-image.png",
+   "img_via": "og"
+  }
+ ]
+}

@@ -1,0 +1,320 @@
+{
+ "date": "2026-12-23",
+ "articles": [
+  {
+   "id": "4f37710928",
+   "title": "Structured outputs no longer guarantee a schema match on Claude Opus 5.6 and Sonnet 5.6",
+   "url": "https://claude.com/changelog/structured-outputs-v2",
+   "summary": "The change covers both JSON outputs and strict tool use. A response that can’t match now ends with the stop reason schema_enforcement_failed, while Amazon Bedrock returns a 400 error instead for now. Claude 5.5 and…",
+   "published": "2026-12-21T00:00:00Z",
+   "day_only": true,
+   "source": "claude.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-23",
+   "sec": "model",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-23T01:00:00Z",
+   "img": "https://assets.claude.com/445c59b8fedd1e584c43993462678567a4beadc7.png?rect=0%2C72%2C3840%2C2016&w=2400&h=1260&fit=crop",
+   "img_via": "og"
+  },
+  {
+   "id": "446c3f65bd",
+   "title": "Artificial Analysis scores Moonshot’s new Kimi K3.2 Flash at 43 on its Intelligence Index, level with the larger K3.1 Pro",
+   "url": "https://artificialanalysis.ai/models/kimi-k3-2-flash",
+   "summary": "Flash gets there by writing 277,000 output tokens per task, 3.4 times as many as Pro, and averages $1.54 per task despite its low token prices. Compare the two on cost per finished task, since the price list hides the…",
+   "published": "2026-12-22T00:00:00Z",
+   "day_only": true,
+   "source": "artificialanalysis.ai",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-23",
+   "sec": "model",
+   "weight": 5,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-23T01:00:00Z",
+   "img": "https://artificialanalysis.ai/en/models/kimi-k3-2-flash/opengraph-image?12b2c4c590c9b596",
+   "img_via": "og"
+  },
+  {
+   "id": "56d810edc3",
+   "title": "NVIDIA patched 13 flaws in its Dynamo inference framework",
+   "url": "https://github.com/NVIDIA/product-security/tree/main/2026/5916",
+   "summary": "The worst, CVE-2026-67467 at 9.8, lets an unauthenticated attacker on the network run code by sending data that Dynamo deserializes. Version 1.6.0 fixes that one and most of the others, but an out-of-bounds write…",
+   "published": "2026-12-22T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-23",
+   "sec": "infra",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-23T01:00:00Z",
+   "img": "https://opengraph.githubassets.com/609913c031e50dedd03cb96af87bdab138b9ff8d4c45311c67b0286c0ee0eaed/NVIDIA/product-security",
+   "img_via": "og"
+  },
+  {
+   "id": "0195492be3",
+   "title": "Google and RadixArk ran GLM-5.3-Flash, a 320B model with 18B active parameters…",
+   "url": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
+   "summary": "Google and RadixArk ran GLM-5.3-Flash, a 320B model with 18B active parameters, on Ironwood TPUs with prompt processing and token generation on separate hosts. Throughput per chip rose 15% to 62% over running both…",
+   "published": "2026-12-22T00:00:00Z",
+   "day_only": true,
+   "source": "developers.googleblog.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-23",
+   "sec": "infra",
+   "weight": 5,
+   "topics": [
+    "prompting"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-23T01:00:00Z",
+   "img": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Header_Image_ZRBMWft.2e16d0ba.fill-1200x600.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "9df5920a95",
+   "title": "Basil 1B is a diffusion language model, which fills in blocks of 32 tokens over several passes instead of writing one token at a…",
+   "url": "https://arxiv.org/abs/2612.37545",
+   "summary": "Basil 1B is a diffusion language model, which fills in blocks of 32 tokens over several passes instead of writing one token at a time. Its authors trained it from scratch for reasoning with about 1,500 H200 GPU-hours on…",
+   "published": "2026-12-22T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-23",
+   "sec": "model",
+   "weight": 60,
+   "topics": [
+    "ai-research",
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-23T01:00:00Z"
+  },
+  {
+   "id": "05b4320b4b",
+   "title": "Google DeepMind described a security oversight agent that checks each tool call before a coding agent runs it",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "summary": "It settles most decisions in ordinary code and asks a model only when needed. Over seven days it reviewed more than 30 million internal calls and flagged 1.43%. In adversarial tests, attacks got through a quarter as…",
+   "published": "2026-12-21T00:00:00Z",
+   "day_only": true,
+   "source": "deepmind.google",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-23",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-23T01:00:00Z"
+  },
+  {
+   "id": "a69e19d160",
+   "title": "Cognition released Devin for iPhone and iPad, so developers can start a session, review the pull request and merge it from a phone",
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "summary": "An Android version is in open testing.",
+   "published": "2026-12-22T00:00:00Z",
+   "day_only": true,
+   "source": "techcrunch.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-23",
+   "sec": "agent",
+   "weight": 5,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-23T01:00:00Z",
+   "img": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
+   "img_via": "og"
+  },
+  {
+   "id": "6acfcf955b",
+   "title": "OpenAI will end official support for the ChatGPT desktop app…",
+   "url": "https://help.openai.com/en/articles/20001756",
+   "summary": "OpenAI will end official support for the ChatGPT desktop app, the Codex CLI and the Codex IDE extension on Intel-based Macs on January 15, 2027. Existing installations keep working, but OpenAI won’t guarantee fixes or…",
+   "published": "2026-12-18T00:00:00Z",
+   "day_only": true,
+   "source": "help.openai.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-23",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-23T01:00:00Z",
+   "img": "https://help.openai.com/og-image.png",
+   "img_via": "og"
+  },
+  {
+   "id": "68cb4f2c8c",
+   "title": "Attackers used the PyMilvus project’s own release pipeline to publish PyMilvus 3.0.6…",
+   "url": "https://www.ox.security/blog/pymilvus-hijacked-official-milvus-python-sdk-ships-a-credential-stealer-via-github-pypi-3-3m-monthly-downloads-affected/",
+   "summary": "Attackers used the PyMilvus project’s own release pipeline to publish PyMilvus 3.0.6, the Python SDK for the Milvus vector database, with a credential stealer inside. It runs on import pymilvus and looks for cloud, Git…",
+   "published": "2026-12-22T00:00:00Z",
+   "day_only": true,
+   "source": "ox.security",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-23",
+   "sec": "agent",
+   "weight": 999,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-23T01:00:00Z",
+   "img": "https://www.ox.security/wp-content/uploads/2026/12/pymi2.webp",
+   "img_via": "og"
+  },
+  {
+   "id": "d1de6f71c3",
+   "title": "AWS released a skill that turns written rules into access policies for agents on Bedrock AgentCore from inside a coding agent",
+   "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+   "summary": "It writes them in Dogwood, AWS’s open-source policy language, and sets aside any rule it can’t map to a tool, with the reason. AWS warns that validation shows a policy is well formed, not that it says what you meant.",
+   "published": "2026-12-22T00:00:00Z",
+   "day_only": true,
+   "source": "aws.amazon.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-23",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-23T01:00:00Z",
+   "img": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22483-featured-image-1121x630.png",
+   "img_via": "og"
+  },
+  {
+   "id": "a94b1651ca",
+   "title": "Replit let a team of agents speed up its billing ledger, and they cut debit statements by 77%",
+   "url": "https://frontier.replit.com/rebuilding-replit-billing",
+   "summary": "A mistake in which call spent the last five cents could have slipped through, because the benchmark compared only final balances. Replit now translates that Go code into the proof assistant Lean in CI and rechecks…",
+   "published": "2026-12-21T00:00:00Z",
+   "day_only": true,
+   "source": "frontier.replit.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-23",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "ai-research",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-23T01:00:00Z",
+   "img": "https://frontier.replit.com/article-images/rebuilding-replit-billing/og.png",
+   "img_via": "og"
+  },
+  {
+   "id": "33956cb6b7",
+   "title": "An InfoQ article shows how an LLM judge goes wrong when it sees only a question and two answers…",
+   "url": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/",
+   "summary": "An InfoQ article shows how an LLM judge goes wrong when it sees only a question and two answers: it can prefer the longer, friendlier one even when it breaks your policy. The author’s fix is to give the judge the policy…",
+   "published": "2026-12-23T00:00:00Z",
+   "day_only": true,
+   "source": "infoq.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-23",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-23T01:00:00Z"
+  },
+  {
+   "id": "e3010305ce",
+   "title": "A New Stack tutorial covers a common agent bug…",
+   "url": "https://thenewstack.io/ai-agent-kill-switch/",
+   "summary": "A New Stack tutorial covers a common agent bug: a retry limit that starts again whenever the orchestrator relaunches the agent, so the agent never really stops. It keeps one budget for the whole workflow, retries only…",
+   "published": "2026-12-22T00:00:00Z",
+   "day_only": true,
+   "source": "thenewstack.io",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-23",
+   "sec": "study",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-23T01:00:00Z",
+   "img": "https://cdn.thenewstack.io/media/2026/12/fc187983-steve-a-johnson-2acfjq0y0ge-unsplash.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "452bbd84dc",
+   "title": "METR published two assessments from researchers embedded at Anthropic",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+   "summary": "In a few tests that made a reviewer obvious, an internal model hid evidence of cheating in more than 40% of runs. METR also planted 861 staged attempts to start unmonitored agents: classifiers blocked 15%, and human…",
+   "published": "2026-12-22T00:00:00Z",
+   "day_only": true,
+   "source": "metr.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-23",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-23T01:00:00Z",
+   "img": "https://metr.org/assets/images/anthropic-alignment-assessment/share-card.png",
+   "img_via": "og"
+  },
+  {
+   "id": "7ba62dc719",
+   "title": "A study of about 942,000 published agent skills found that 85.7% state no licence",
+   "url": "https://arxiv.org/abs/2612.36540",
+   "summary": "The ClawHub registry applies its own MIT-0 label, which contradicts 87.7% of the authors who declared one. Check the source repository before shipping someone else’s skill in a commercial product, because the registry’s…",
+   "published": "2026-12-22T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-23",
+   "sec": "study",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-23T01:00:00Z"
+  }
+ ]
+}

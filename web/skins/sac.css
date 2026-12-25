@@ -281,3 +281,9 @@ select{appearance:none;-webkit-appearance:none;min-height:44px;padding:0 32px 0 
 .card[data-sec=model] .cb::before{content:"Mô hình mới"}.card[data-sec=agent] .cb::before{content:"Agent & lập trình"}.card[data-sec=study] .cb::before{content:"Nghiên cứu & kinh nghiệm"}.card[data-sec=infra] .cb::before{content:"Hạ tầng & chi phí"}.card[data-sec=policy] .cb::before{content:"Chính sách"}
 .credit{margin:4px 0 16px;font-size:.95rem;line-height:1.5;color:var(--ink2)}.credit a{color:inherit;font-weight:600}
 .home .gen-sec:has(.credit) .readall{margin-bottom:0}.home .gen-sec:has(.credit) .stale[hidden]{display:none}
+/* đổi ngày: một trang = một ngày */
+.dhead{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}.home .dhead .gen-h{margin:0;padding:0;min-height:0}.dnav{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.dnav .btn{display:inline-flex;align-items:center;min-height:44px;margin:0;padding:0 16px;border:1px solid var(--rule);border-radius:var(--rad);background:var(--wash);color:var(--ink);font:600 1rem var(--sans);text-decoration:none;box-shadow:none}
+.dnav .btn:hover{border-color:var(--ink)}.dn-z{display:inline-flex;align-items:center;min-height:44px;padding:0 8px;color:var(--ink2);font:500 .95rem var(--sans)}
+.home .gen-sec[data-oneday] .readall{margin-top:0;justify-content:flex-start}.home .gen-sec[data-oneday] .readall .stl{flex:none}.home .gen-sec[data-oneday] .readall>.btn{margin-left:0}
+.grid+.dnav,.more+.dnav{margin:24px 0 8px;padding-top:16px;border-top:1px solid var(--rule)}

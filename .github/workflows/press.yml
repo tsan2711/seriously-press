@@ -41,7 +41,7 @@ jobs:
         if: github.ref == 'refs/heads/main'
         continue-on-error: true      # lỗi lưu kho không được giữ trang lại
         run: |
-          FILES="store/${PRESS_DAY}.json"
+          FILES="store/${PRESS_DAY}.json $(ls store/briefs/*.json 2>/dev/null | tr '\n' ' ')"   # kho theo ngày: để lùi ngày được
           [ -f store/feeds.json ] && FILES="$FILES store/feeds.json"
           python3 tests/check_publish.py --files $FILES
           git config user.name "github-actions[bot]"

@@ -64,7 +64,7 @@ def build_pwa(root):
     open(f'{pub}/offline.html', 'w', encoding='utf8').write(
         '<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Offline · Bản Tin</title></head>'
         '<body style="font:1rem/1.5 system-ui;margin:2rem;max-width:32rem"><h1>Bạn đang offline</h1><p>Chưa có bản lưu của trang này. Kết nối lại rồi thử lần nữa — các số báo bạn đã mở sẽ đọc được khi offline.</p><p><a href="index.html">Về báo hôm nay</a></p></body></html>\n')
-    shell = sorted(os.path.relpath(p, pub) for p in glob.glob(f'{pub}/*') if os.path.isfile(p) and not p.endswith(('.tmp', 'sw.js')) and
+    shell = sorted(os.path.relpath(p, pub) for p in glob.glob(f'{pub}/*') if os.path.isfile(p) and not p.endswith(('.tmp', 'sw.js')) and not os.path.basename(p).startswith('ngay-') and
                    (p.endswith(('.html', '.js', '.css', '.webmanifest', '.svg')) or os.path.basename(p) in ('today.json', 'issues.json')))
     shell += ['x/ui.js', 'x/en.json', 'search.json', 'stories.json']
     ver = hashlib.sha1(b''.join(open(f'{pub}/{p}', 'rb').read() for p in shell)).hexdigest()[:10]

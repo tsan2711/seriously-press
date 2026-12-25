@@ -26,9 +26,9 @@ def headline(first):
 
 def _words(s): return set(re.findall(r"[a-z0-9.\-]{3,}", s.lower()))
 
-def parse(raw, today, feed=None):
-    """raw = news.xml, today = 'YYYY-MM-DD' → [bài] của các bản tin trong KEEP_DAYS ngày gần nhất."""
-    limit = (dt.date.fromisoformat(today) - dt.timedelta(days=KEEP_DAYS - 1)).isoformat(); out, days = [], []
+def parse(raw, today, keep=KEEP_DAYS):
+    """raw = news.xml, today = 'YYYY-MM-DD' → [bài] của các bản tin trong `keep` ngày gần nhất."""
+    limit = (dt.date.fromisoformat(today) - dt.timedelta(days=keep - 1)).isoformat(); out, days = [], []
     for it in ET.fromstring(raw).iter("item"):
         link = (it.findtext("link") or "").strip(); m = re.search(r"/news/(\d{4}-\d\d-\d\d)/?$", link)
         if not m or not limit <= m[1] <= today: continue

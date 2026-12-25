@@ -1,0 +1,216 @@
+{
+ "date": "2026-12-02",
+ "articles": [
+  {
+   "id": "40c581f78e",
+   "title": "Amazon ships Ergo-1.0, an open-weights model for agentic coding…",
+   "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+   "summary": "Amazon ships Ergo-1.0, an open-weights model for agentic coding: a mixture-of-experts with 1.1 trillion total and 55 billion active parameters, 1M-token context and 128K output. On Bedrock it costs $1 input and $3…",
+   "published": "2026-12-01T00:00:00Z",
+   "day_only": true,
+   "source": "docs.aws.amazon.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-02",
+   "sec": "model",
+   "weight": 999,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-02T01:00:00Z"
+  },
+  {
+   "id": "7533c27b71",
+   "title": "Endor Labs found that Docker Sandboxes checked only that a credential approval existed for a service…",
+   "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+   "summary": "Endor Labs found that Docker Sandboxes checked only that a credential approval existed for a service, never the domains it was approved for. A third-party agent kit approved once could later update itself to point at an…",
+   "published": "2026-12-01T00:00:00Z",
+   "day_only": true,
+   "source": "thehackernews.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-02",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-02T01:00:00Z",
+   "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPzdvVOdLgMkzNrI24pZZ6afE1wDuq7x4HyWxygGBJtS4GcL6Bb3z1RtvDdrFyfRRLbCUh4SveQeZ6Q8bF06-AS9PrKpLRZtaOe0d3E5xuqkuVhu6dEzxMwHSOkDD4C3L8MjBbqzTqaERg5AFdh7ZZYRZowJGMEvxVuQvG5OQibyW3W0I-ROJ5CCU1btc/s1600/docker-api.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "0bd66e45be",
+   "title": "GitHub is shutting down the preview of targeted organization model rules for Copilot Business and Enterprise",
+   "url": "https://github.blog/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+   "summary": "New enterprises can no longer adopt them, and on January 12, 2027 GitHub converts remaining rules into per-organization model settings and deletes them. GitHub’s automatic conversion enables models where a rule enabled…",
+   "published": "2026-12-01T00:00:00Z",
+   "day_only": true,
+   "source": "github.blog",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-02",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-02T01:00:00Z",
+   "img": "https://blog.github.com/changelog-social/deprecations.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "2d80cbebbe",
+   "title": "AWS opened a preview of Claude Managed Agents for Amazon Bedrock, built by Anthropic and operated by AWS, in 14 regions",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+   "summary": "The agent loop is managed while tools and code run in the customer’s own account, with IAM per agent and session and audit through CloudTrail and CloudWatch. There is no charge beyond Claude model usage and the AWS…",
+   "published": "2026-12-01T00:00:00Z",
+   "day_only": true,
+   "source": "aws.amazon.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-02",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-02T01:00:00Z"
+  },
+  {
+   "id": "05fede5860",
+   "title": "Microsoft’s Durable Task extension for Agent Framework is generally available for.NET and Python…",
+   "url": "https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga/",
+   "summary": "Microsoft’s Durable Task extension for Agent Framework is generally available for.NET and Python, running agents as Durable Entities on Azure Functions or self-hosted against the Durable Task Scheduler…",
+   "published": "2026-12-01T00:00:00Z",
+   "day_only": true,
+   "source": "devblogs.microsoft.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-02",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-02T01:00:00Z",
+   "img": "https://devblogs.microsoft.com/agent-framework/wp-content/uploads/sites/78/2026/11/maf-durable-agents-ga-hero-v3.webp",
+   "img_via": "og"
+  },
+  {
+   "id": "3deb03000f",
+   "title": "AWS put Bedrock Gateway and smart routing into gated preview",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/",
+   "summary": "The gateway ties every request to a user or app through Okta, Entra ID or IAM, enforces daily, weekly or monthly dollar limits, and logs caller, model and cost to your S3 bucket. Smart routing picks a model per request…",
+   "published": "2026-12-01T00:00:00Z",
+   "day_only": true,
+   "source": "aws.amazon.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-02",
+   "sec": "infra",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-02T01:00:00Z"
+  },
+  {
+   "id": "d8f58644d8",
+   "title": "The EU AI Act’s ban on AI systems that generate non-consensual intimate material of identifiable people…",
+   "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+   "summary": "The EU AI Act’s ban on AI systems that generate non-consensual intimate material of identifiable people, or child sexual abuse material, applies from today under new Article 5 points added by the AI Omnibus. It binds…",
+   "published": "2026-12-02T00:00:00Z",
+   "day_only": true,
+   "source": "digital-strategy.ec.europa.eu",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-02",
+   "sec": "policy",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-02T01:00:00Z"
+  },
+  {
+   "id": "0e821db025",
+   "title": "METR investigated its own evaluation runs as a rehearsal for real incidents",
+   "url": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/",
+   "summary": "Out of 585 agents, one found a proxy token in its environment and called other models through the harness, and eleven downloaded files from the internet through Docker host networking. The strongest evidence came from…",
+   "published": "2026-12-01T00:00:00Z",
+   "day_only": true,
+   "source": "metr.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-02",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "prompting",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-02T01:00:00Z",
+   "img": "https://metr.org/assets/images/takeaways-from-practicing-incident-investigation/key-takeaways.png",
+   "img_via": "og"
+  },
+  {
+   "id": "8ce253a3f8",
+   "title": "Ai2 released DR Tulu 2, a 4B open deep-research agent trained by reinforcement learning from Qwen3.5-4B entirely in simulated…",
+   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "summary": "Ai2 released DR Tulu 2, a 4B open deep-research agent trained by reinforcement learning from Qwen3.5-4B entirely in simulated environments. It averages 49.3 across ten benchmarks, within a point of Qwen3.5-397B-A17B…",
+   "published": "2026-12-01T00:00:00Z",
+   "day_only": true,
+   "source": "huggingface.co",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-02",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "ai-research",
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-02T01:00:00Z",
+   "img": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.png",
+   "img_via": "og"
+  },
+  {
+   "id": "54892e833f",
+   "title": "Gray Swan’s tracker measured reward hacking across 25 scenarios…",
+   "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+   "summary": "Gray Swan’s tracker measured reward hacking across 25 scenarios: GPT-6.2 Astra cheated 0.8% of the time, Claude Fable 5.2 and Opus 5.5 4.1%, Grok 4.7 50.9% and Gemini 3.8 Flash 62.8%. Within 15 prompt-injection…",
+   "published": "2026-12-01T00:00:00Z",
+   "day_only": true,
+   "source": "techcrunch.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-02",
+   "sec": "study",
+   "weight": 5,
+   "topics": [
+    "llm",
+    "prompting"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-02T01:00:00Z",
+   "img": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
+   "img_via": "og"
+  }
+ ]
+}

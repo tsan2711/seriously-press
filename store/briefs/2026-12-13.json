@@ -1,0 +1,150 @@
+{
+ "date": "2026-12-13",
+ "articles": [
+  {
+   "id": "24744141e4",
+   "title": "Thinking Machines released Inkling 2 Mini Base under Apache 2.0…",
+   "url": "https://thinkingmachines.ai/model-card/inkling-2-mini-base/",
+   "summary": "Thinking Machines released Inkling 2 Mini Base under Apache 2.0: the pretraining checkpoint behind Inkling 2 Mini, with 26.4B parameters, 5.4B active across three passes through its looped layers, a 512K training…",
+   "published": "2026-12-11T00:00:00Z",
+   "day_only": true,
+   "source": "thinkingmachines.ai",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-13",
+   "sec": "model",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-13T01:00:00Z",
+   "img": "https://thinkingmachines.ai/images/home.png",
+   "img_via": "og"
+  },
+  {
+   "id": "04a651378d",
+   "title": "Fireworks described Forge-cyber-1, a closed vulnerability-repair model reinforcement-trained from DeepSeek V4.1 Flash…",
+   "url": "https://fireworks.ai/research/hardening-our-codebase-with-forge-cyber-1-a-specialized-model-for-vulnerability-repair",
+   "summary": "Fireworks described Forge-cyber-1, a closed vulnerability-repair model reinforcement-trained from DeepSeek V4.1 Flash, and is not releasing it publicly: no weights, no public endpoint, only isolated deployments for…",
+   "published": "2026-12-10T00:00:00Z",
+   "day_only": true,
+   "source": "fireworks.ai",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-13",
+   "sec": "model",
+   "weight": 5,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-13T01:00:00Z",
+   "img": "https://cdn.sanity.io/images/pv37i0yn/horizon/ac9430b90604d73ce2e7d9ef1ed668f9ca0540f7-2400x1440.png?v=2026-12-09T23%3A55%3A57Z",
+   "img_via": "og"
+  },
+  {
+   "id": "a3fde9e455",
+   "title": "WeaveLayer, an inference framework one engineer built by directing coding agents…",
+   "url": "https://arxiv.org/abs/2612.03253",
+   "summary": "WeaveLayer, an inference framework one engineer built by directing coding agents, reports a median 144% more throughput per GPU than vLLM’s official results and 70% more than SGLang’s at equal interactivity, serving…",
+   "published": "2026-12-02T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-13",
+   "sec": "infra",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-13T01:00:00Z"
+  },
+  {
+   "id": "37805e2cf9",
+   "title": "GitHub put two decision models, gpt-6-luna-decisions and microsoft-decision-1-1…",
+   "url": "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+   "summary": "GitHub put two decision models, gpt-6-luna-decisions and microsoft-decision-1-1, into public preview for programmatic use on every Copilot plan. They answer boolean or multiple-choice questions with a probability for…",
+   "published": "2026-12-12T00:00:00Z",
+   "day_only": true,
+   "source": "github.blog",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-13",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-13T01:00:00Z",
+   "img": "https://blog.github.com/changelog-social/new-releases.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "dba8c89b8d",
+   "title": "A malicious zotero-mcp-server 0.18.1 was pushed to PyPI on December 10 from the maintainer’s hijacked GitHub account…",
+   "url": "https://github.com/54yyyu/zotero-mcp/issues/955",
+   "summary": "A malicious zotero-mcp-server 0.18.1 was pushed to PyPI on December 10 from the maintainer’s hijacked GitHub account, whose credentials the maintainer believes were stolen. On first run it downloaded and ran a program…",
+   "published": "2026-12-10T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-13",
+   "sec": "agent",
+   "weight": 999,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-13T01:00:00Z",
+   "img": "https://opengraph.githubassets.com/d4a9c560a136384472ff3cdbe932d936c03492c04bf9f42588362f6bc5fed640/54yyyu/zotero-mcp/issues/955",
+   "img_via": "og"
+  },
+  {
+   "id": "ffc79f9328",
+   "title": "Google Cloud engineers reported on more than 1,300 graded runs of multi-agent coding setups",
+   "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/",
+   "summary": "In one 48-run trial, 27 of the 37 runs that passed the agents’ own tests failed a hidden answer key, and 20 identical workers caught none of 12 planted bugs. What helped: three or four specialised roles on a live task…",
+   "published": "2026-12-12T00:00:00Z",
+   "day_only": true,
+   "source": "cloud.google.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-13",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-13T01:00:00Z",
+   "img": "https://storage.googleapis.com/gweb-cloudblog-publish/images/build-reliable-guardrails-for-multi-agent-.max-1400x1400.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "5a8ffa1750",
+   "title": "California Governor Gavin Newsom signed Executive Order N-16-26…",
+   "url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf",
+   "summary": "California Governor Gavin Newsom signed Executive Order N-16-26, which directs state agencies, not developers, to prepare for AI safety bills introduced in the Legislature that week. GovOps is to draft metrics on…",
+   "published": "2026-12-11T00:00:00Z",
+   "day_only": true,
+   "source": "gov.ca.gov",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-13",
+   "sec": "policy",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-13T01:00:00Z"
+  }
+ ]
+}

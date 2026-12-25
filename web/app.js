@@ -120,20 +120,21 @@
   });
 
   // ---------- nhãn Mới / Cập nhật / Đã đọc + thứ tự trang chủ ----------
-  const feed = D.querySelector('main .grid[data-gen]'), gs = D.querySelector('[data-general]'), LAB = { new: 'Mới', update: 'Cập nhật', read: 'Đã đọc' };
+  const feed = D.querySelector('main .grid[data-gen]'), gs = D.querySelector('[data-general]'), LAB = { new: 'Mới', update: 'Cập nhật', read: 'Đã đọc' }, ONE = !!gs && 'oneday' in gs.dataset;   // ONE: trang một ngày, giữ nguyên thứ tự của máy chủ
   const V = PD && db ? PD.visit(localStorage, RID, Date.now(), PAGE === 'home' && gs ? gs.dataset.ed : '') : null;
   const tag = (c, k) => { c.dataset.lab = k; c.classList.toggle('read', k === 'read'); const o = c.querySelector('.lab'); if (o) o.remove(); const m = c.querySelector('.meta'); if (m && LAB[k]) m.prepend(Object.assign(D.createElement('span'), { className: 'lab lab-' + k, textContent: LAB[k] })); };
   const read = c => { if (!V) return; PD.open(null, RID).mark(info(c), true); D.querySelectorAll('.card[data-id="' + CSS.escape(c.dataset.id) + '"]').forEach(x => tag(x, 'read')); count(); };
   const all = () => { const t = D.querySelector('template[data-more]'), q = '.card[data-id]:not(.feature):not(.sk-card)'; return [...D.querySelectorAll('main ' + q), ...(t ? t.content.querySelectorAll(q) : [])]; };
   const ages = () => { if (!PD) return; const t = D.querySelector('template[data-more]'), n = Date.now(); [D, t && t.content].forEach(r => r && r.querySelectorAll('time[datetime]').forEach(x => { if (x.dateTime.length < 11) return; x.textContent = PD.age(Date.parse(x.dateTime), n); })); };
-  const labels = (old) => { if (!V) return; const st = PD.open(null, RID).load(), n = Date.now(); all().forEach(c => { if (c.dataset.lab && !old) return; const a = info(c), e = PD.find(st, a).entry; let k = PD.label(a, e, V, n); if (old || !c.dataset.since) k = e && e.o ? 'read' : 'old'; tag(c, k); }); };
+  const labels = (old) => { if (!V) return; const st = PD.open(null, RID).load(), n = Date.now(); all().forEach(c => { if (c.dataset.lab && !old) return; const a = info(c), e = PD.find(st, a).entry; let k = PD.label(a, e, V, n); if (old || ONE && (gs.contains(c) || !c.isConnected) || !c.dataset.since) k = e && e.o ? 'read' : 'old'; tag(c, k); }); };
   const count = () => {
     const el = D.querySelector('[data-stl]'); if (!el || !V || !feed) return; const n = k => all().filter(c => feed.contains(c) || !c.isConnected).filter(c => c.dataset.lab === k).length, a = n('new'), u = n('update'), d = new Date(V.p);
+    if (ONE) { const r = n('read'), t = all().filter(c => feed.contains(c) || !c.isConnected).length; el.textContent = t + ' tin' + (r ? ', đã đọc ' + r : ''); return; }
     el.textContent = (a || u ? a + ' tin mới' + (u ? ', ' + u + ' cập nhật' : '') : 'Chưa có tin mới') + (V.pg ? ' từ lần ghé ' + d.getDate() + '/' + (d.getMonth() + 1) : ' trong 24 giờ qua');
   };
   // mới + cập nhật lên đầu, vạch ngăn, rồi tin cũ; 12 thẻ đầu ở trang, còn lại về <template>
   const arrange = () => {
-    if (!feed || !V) return; const m = mine(), n = Date.now(), t = D.querySelector('template[data-more]');
+    if (!feed || !V) return; if (ONE) { count(); return; } const m = mine(), n = Date.now(), t = D.querySelector('template[data-more]');
     const it = all().filter(c => feed.contains(c) || !c.isConnected).map(c => Object.assign(info(c), { c, lab: c.dataset.lab }));
     const o = PD.order(it, n, m && PR ? a => .4 * Math.max(-1, Math.min(1, PR.weight(m.p, a.topics[0], n))) : null), cut = D.createElement('h2');
     cut.className = 'cut'; cut.textContent = V.pg ? 'Bạn đã thấy trước đó' : 'Tin trước đó';
@@ -148,7 +149,7 @@
   };
   const staleLine = () => {
     const s = D.querySelector('[data-stale]'); if (!s || !gs) return; const n = Math.round((Date.parse(new Date(Date.now() + 252e5).toISOString().slice(0, 10)) - Date.parse(gs.dataset.day)) / 864e5), d = gs.dataset.day.split('-');
-    if (n < 1) return; s.hidden = false; s.classList.toggle('warn', n > 1); s.textContent = 'Số mới nhất: ' + +d[2] + '/' + +d[1] + (n > 1 ? ', chậm ' + n + ' ngày' : ' (hôm qua)');
+    if (n < (ONE ? 2 : 1)) return; s.hidden = false; s.classList.toggle('warn', n > 1); s.textContent = 'Số mới nhất: ' + +d[2] + '/' + +d[1] + (n > 1 ? ', chậm ' + n + ' ngày' : ' (hôm qua)');
   };
   labels(); arrange(); ages(); staleLine();
   D.addEventListener('press:more', () => { labels(); ages(); });

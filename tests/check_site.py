@@ -62,6 +62,18 @@ for _f in ('today.json', 'index.html', 'me.html'):
 import json as _j
 _t = _j.load(open(R + '/today.json', encoding='utf8'))
 if any(k in _t for k in ('days', 'journal', 'readers', 'profile')): bad.append('today.json chứa dữ liệu người đọc')
+# một trang = một ngày: mọi thẻ của trang ngày phải thuộc đúng ngày đó, và chuỗi ← nối đủ mọi ngày
+if 'data-oneday' in _h:
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); import daily
+    _S = os.path.join(R, '..'); _n, _seen = 'index.html', []
+    while _n and _n not in _seen:
+        _seen.append(_n); _x = open(f'{R}/{_n}', encoding='utf8').read(); _d = re.search(r'data-oneday[^>]* data-day="([\d-]+)"', _x)[1]
+        _ids = set(re.findall(r'<article [^>]*data-id="([^"]+)"', _x.split('data-foryou')[0])); _ok = {a['id'] for a in daily.load(_S, _d)}
+        if not _ids or _ids - _ok: bad.append(f'{_n}: {len(_ids - _ok)}/{len(_ids)} thẻ không thuộc ngày {_d}')
+        _p = re.search(r'data-day-prev href="([^"]+)"', _x); _n = _p and _p[1]
+    _all = {os.path.basename(f) for f in glob.glob(R + '/ngay-*.html')}
+    if _all - set(_seen): bad.append(f'nút ← không tới được {len(_all - set(_seen))} trang ngày')
+    print(f'info ngày: {len(_seen)} trang, mỗi trang một ngày')
 css = open(R + '/style.css', encoding='utf8').read()
 for fg, bg, nm in [('#1a1712', '#f5eedb', 'chữ/thẻ sáng'), ('#5c5345', '#f5eedb', 'meta/thẻ sáng'), ('#4a4233', '#ddd4bd', 'meta/thẻ tối'), ('#1a1712', '#ddd4bd', 'chữ/thẻ tối'), ('#f1e8cf', '#3a2b1d', 'chân trang tối'), ('#fffdf5', '#8f6640', 'chân trang sáng')]:
     k = cr(fg, bg)

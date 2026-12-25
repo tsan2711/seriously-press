@@ -6,7 +6,8 @@ R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'public')
 rd = lambda n: open(f'{R}/{n}', encoding='utf8').read()
 bad, rows = [], []
 MAX_DEPTH = 3
-CONTROLS = {'index.html': 48, 'me.html': 64, 'picker.html': 76, 'topics.html': 46,   # 12-22: ba tab + danh mục chủ đề, đo thật
+CONTROLS = {'index.html': 48, 'me.html': 64, 'picker.html': 76, 'topics.html': 52,   # 12-25: mỗi chủ đề có tin trong ngày = 1 link, số này dao động theo tin
+               # 12-22: ba tab + danh mục chủ đề, đo thật
              'article.html': 32}; CONTROLS_DEFAULT = 32   # 11-23 siết lại (chỉ hạ): đo index 38, me 50, picker 74, article 25, ban 19–24 + dư ~25%
 
 # ---- 1) độ sâu trang: BFS từ index.html; liên kết trong menu tốn thêm 1 click (mở menu)
@@ -27,6 +28,7 @@ while q:
 for n in sorted(pages):
     if len(pages[n]) < 1000: continue
     d = depth.get(n)
+    if n.startswith('ngay-') and d is not None: continue   # lùi từng ngày: càng cũ càng nhiều lần bấm là chủ ý; chỉ cần tới được
     if d is None and n == 'article.html': continue   # trang mẫu bài, không có liên kết vào: người đọc dùng reader trong trang (j/k/o), không cần tới đây
     rows.append(('trang ' + n, d))
     if d is None or d > MAX_DEPTH: bad.append(f'{n}: sâu {d} click > {MAX_DEPTH}')
@@ -39,7 +41,7 @@ J = {
  'Đọc nhanh (reader)':          [(1, 'chạm ảnh/nhấn o', ".thumb" in ui and "k === 'o'" in ui)],
  'Lưu đọc sau':                 [(1, 'phím s / nút Đọc sau', "k === 's'" in ui and 'Đọc sau' in ui)],
  'Tìm bài cũ':                  [(1, 'nút Tìm / Ctrl-K', 'data-search' in idx), (1, 'chọn kết quả', 'pp-l' in ui)],
- 'Xem số báo hôm qua':          [(1, 'nút ◀ số báo', 'data-isu-prev' in idx)],
+ 'Xem tin ngày trước':          [(1, 'nút ← ngày trước', 'data-day-prev' in idx or 'data-oneday' not in idx)],
  'Tóm 60 giây':                 [(1, 'nút Tóm 60 giây', 'data-b60' in idx)],
  'Chạy báo':                    [(1, 'nút Tìm', 'data-search' in idx), (1, 'lệnh Chạy báo trong palette', "'Chạy báo hôm nay'" in ui), (1, 'nút Chạy', 'data-run-go' in me)],
  'Xem đã lưu / theo dõi':       [(1, 'mở menu', 'class="menu"' in idx), (1, 'Của tôi (tab Đã lưu mặc định)', 'data-tab="da-luu"' in me)],

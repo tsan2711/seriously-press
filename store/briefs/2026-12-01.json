@@ -1,0 +1,306 @@
+{
+ "date": "2026-12-01",
+ "articles": [
+  {
+   "id": "0cfad3f069",
+   "title": "Anthropic is delaying pre-training of its next model by at least six weeks…",
+   "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "summary": "Anthropic is delaying pre-training of its next model by at least six weeks, from November to January, and moving more than 100 technical staff onto alignment, security, monitoring and safeguards. Dario Amodei says no…",
+   "published": "2026-11-30T00:00:00Z",
+   "day_only": true,
+   "source": "techcrunch.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-01",
+   "sec": "model",
+   "weight": 60,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-01T01:00:00Z",
+   "img": "https://techcrunch.com/wp-content/uploads/2025/12/amodei-at-dealbook-2025.png?resize=1200,675",
+   "img_via": "og"
+  },
+  {
+   "id": "4c2f3d837d",
+   "title": "Mistral released Mistral Multimodal Embed (Clipstral)…",
+   "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+   "summary": "Mistral released Mistral Multimodal Embed (Clipstral), a 1.24B-parameter model that puts images, video clips and text in many languages into one 1024-dimension embedding space. Weights are Apache 2.0 on Hugging Face…",
+   "published": "2026-11-30T00:00:00Z",
+   "day_only": true,
+   "source": "mistral.ai",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-01",
+   "sec": "model",
+   "weight": 5,
+   "topics": [
+    "prompting",
+    "llm",
+    "ai-research"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-01T01:00:00Z",
+   "img": "https://mistral.ai/cms-media/api/media/file/Social%20-%20Clipstral.png",
+   "img_via": "og"
+  },
+  {
+   "id": "7d9b2122ca",
+   "title": "IBM shipped Granite Docling V2, two Apache 2.0 vision-language models (2B and 500M) that convert whole pages, including tables…",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "summary": "IBM shipped Granite Docling V2, two Apache 2.0 vision-language models (2B and 500M) that convert whole pages, including tables, formulas and code, into structured documents. The 500M model processes 18.49 pages per…",
+   "published": "2026-11-30T00:00:00Z",
+   "day_only": true,
+   "source": "huggingface.co",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-01",
+   "sec": "model",
+   "weight": 5,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-01T01:00:00Z",
+   "img": "https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/w26nJ_bJx4XwNsIpoSSLJ.png",
+   "img_via": "og"
+  },
+  {
+   "id": "16cce5f2ac",
+   "title": "Nvidia now requires every non-US neocloud customer to run Fleet Intelligence…",
+   "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+   "summary": "Nvidia now requires every non-US neocloud customer to run Fleet Intelligence, its open-source GPU monitoring software, which can report attestation data that could verify where a GPU sits. It does not send data to…",
+   "published": "2026-11-30T00:00:00Z",
+   "day_only": true,
+   "source": "techcrunch.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-01",
+   "sec": "infra",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-01T01:00:00Z",
+   "img": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2303769281.jpg?resize=1200,800",
+   "img_via": "og"
+  },
+  {
+   "id": "4dbb5820bd",
+   "title": "Ai2 released Olmicro, five fully open base models from 275M to 2.7B parameters built from roughly 80% Gated DeltaNet recurrent…",
+   "url": "https://huggingface.co/blog/allenai/olmicro",
+   "summary": "Ai2 released Olmicro, five fully open base models from 275M to 2.7B parameters built from roughly 80% Gated DeltaNet recurrent layers and 20% full attention, with no positional encodings and 64K context. At 65,536…",
+   "published": "2026-11-30T00:00:00Z",
+   "day_only": true,
+   "source": "huggingface.co",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-01",
+   "sec": "model",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-01T01:00:00Z",
+   "img": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mj89xo31ZYOSi_sZPnyRM.png",
+   "img_via": "og"
+  },
+  {
+   "id": "32d45cf710",
+   "title": "SpaceXSI merged Cursor and its own coding products under one name…",
+   "url": "https://forum.cursor.com/t/cursor-is-now-grok-build/179623",
+   "summary": "SpaceXSI merged Cursor and its own coding products under one name: Cursor becomes the Grok Build desktop app, and the Grok Build terminal app gains Cursor’s agent harness plus Anthropic, Google and open models. A…",
+   "published": "2026-11-30T00:00:00Z",
+   "day_only": true,
+   "source": "forum.cursor.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-01",
+   "sec": "agent",
+   "weight": 999,
+   "topics": [
+    "agents",
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-01T01:00:00Z",
+   "img": "https://us1.discourse-cdn.com/cursor1/optimized/3X/a/4/a41ec5ae77078e96113c9669b801981d34acfb73_2_1024x576.jpeg",
+   "img_via": "og"
+  },
+  {
+   "id": "f459d47232",
+   "title": "AWS launched shared Kiro Crew: one agent crew a whole team directs…",
+   "url": "https://kiro.dev/blog/crew-for-teams/",
+   "summary": "AWS launched shared Kiro Crew: one agent crew a whole team directs, with its own identity, inference budget, memory and tool accounts. Every member gets the same access, nobody gets a shell on the crew’s machine, and…",
+   "published": "2026-12-01T00:00:00Z",
+   "day_only": true,
+   "source": "kiro.dev",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-01",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-01T01:00:00Z",
+   "img": "https://kiro.dev/images/blog/crew-for-teams.png",
+   "img_via": "og"
+  },
+  {
+   "id": "6b122db809",
+   "title": "GitHub removed Claude Opus 4.8 (fast) from every Copilot surface",
+   "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+   "summary": "Business and Enterprise users move to the latest Claude Opus model automatically unless an admin turned off default enablement. Organizations that disabled default model enablement have no automatic fallback and need to…",
+   "published": "2026-11-30T00:00:00Z",
+   "day_only": true,
+   "source": "github.blog",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-01",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-01T01:00:00Z",
+   "img": "https://blog.github.com/changelog-social/deprecations.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "7d2ca2b864",
+   "title": "GitHub published production numbers for its multi-reviewer Copilot code review",
+   "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+   "summary": "Lite (four GPT-5.6 Luna reviewers, voting) reached 69% precision and 57% recall at a median $0.19 per review. Max, mixing GPT-6.1 Sol, Claude Opus 5.5 and GPT-6 Astra, reached 67% recall at $7.90 and 12 minutes…",
+   "published": "2026-11-30T00:00:00Z",
+   "day_only": true,
+   "source": "github.blog",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-01",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "ai-coding",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-01T01:00:00Z",
+   "img": "https://blog.github.com/wp-content/uploads/2026/11/85f849f54f3addc4e52244098b988f47a71aa707256a113882161675f9f1f1fe-1920x1080-1.png",
+   "img_via": "og"
+  },
+  {
+   "id": "2c63b66545",
+   "title": "METR timed 14 developers optimizing an RE-Bench fine-tuning script with eight hours each",
+   "url": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/",
+   "summary": "Those paired with Fable 5 got about 2x better runtimes than those with Opus 4.6, a gap that was not statistically significant. Autonomous agents beat human-plus-AI runs at low budgets; for Opus 4.6, humans pulled ahead…",
+   "published": "2026-11-30T00:00:00Z",
+   "day_only": true,
+   "source": "metr.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-01",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "prompting",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-01T01:00:00Z"
+  },
+  {
+   "id": "9d820b3c1b",
+   "title": "Kiro’s enterprise management, now generally available…",
+   "url": "https://kiro.dev/blog/enterprise-management/",
+   "summary": "Kiro’s enterprise management, now generally available, exports an OpenTelemetry record for every model request and completed tool call within seconds, to collectors such as Grafana Cloud or Datadog. Request records…",
+   "published": "2026-12-01T00:00:00Z",
+   "day_only": true,
+   "source": "kiro.dev",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-01",
+   "sec": "infra",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-01T01:00:00Z",
+   "img": "https://kiro.dev/images/blog/enterprise-management.png",
+   "img_via": "og"
+  },
+  {
+   "id": "c74ebe5ebb",
+   "title": "DoorDash cut search-grounding costs for its LLM query understanding from $7.90 to $0.11 per 1,000 retail queries by putting an…",
+   "url": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/",
+   "summary": "DoorDash cut search-grounding costs for its LLM query understanding from $7.90 to $0.11 per 1,000 retail queries by putting an MCP-compatible gateway between models and search providers. Exact and semantic caches answer…",
+   "published": "2026-11-30T00:00:00Z",
+   "day_only": true,
+   "source": "infoq.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-01",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-01T01:00:00Z"
+  },
+  {
+   "id": "a9b7ffe2fb",
+   "title": "Anthropic published four lattice-cryptography papers found by an internal Claude model, with Lean 4 proofs",
+   "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+   "summary": "The headline result is a quantum algorithm for structured Ring-LWE and Module-LWE that is asymptotically faster but, by its own README, impractical at ML-KEM and ML-DSA parameters. A 21-member cryptographer review group…",
+   "published": "2026-11-30T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-01",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "ai-research"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-01T01:00:00Z",
+   "img": "https://opengraph.githubassets.com/d0f8d31f54f8b3e3940497b7821643c6723958fbefda47e5f3dc264d4cae4d91/anthropics/formal-math",
+   "img_via": "og"
+  },
+  {
+   "id": "b4b4304da4",
+   "title": "CertiK’s Weight2Shell shows one checkpoint behaving differently on different hardware…",
+   "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+   "summary": "CertiK’s Weight2Shell shows one checkpoint behaving differently on different hardware: floating-point handling of subnormal values let a trained gate open a tool call that launched Calculator on a Mac while the same…",
+   "published": "2026-11-30T00:00:00Z",
+   "day_only": true,
+   "source": "thehackernews.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-01",
+   "sec": "study",
+   "weight": 5,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-01T01:00:00Z",
+   "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgq2MJj90z6x4GleZm2EwZ9wESR69ASr1pqT3w3NTt7Lccx5iXdzU8yeikS9udkYPlhqQKNMk3AQgsukQKbKZgzTuQf1ILoob6fneDeHM8x6dagfTFNGqpMxIFmuAEf-_wV9aQSmzYkR3WX7XSwK2c9b6-ObgIs5rtf0pl84734pVhaphwYz3C_AZSeDH32/s1600/ai-models.jpg",
+   "img_via": "og"
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-07",
+ "articles": [
+  {
+   "id": "bcf1e396b8",
+   "title": "Amazon released Chronos-3, a time-series forecasting model that takes plain-language notes about upcoming events (a holiday…",
+   "url": "https://amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+   "summary": "Amazon released Chronos-3, a time-series forecasting model that takes plain-language notes about upcoming events (a holiday, a store opening, a migration) alongside the numbers. It ships as open weights under Apache 2.0…",
+   "published": "2026-12-04T00:00:00Z",
+   "day_only": true,
+   "source": "amazon.science",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-07",
+   "sec": "model",
+   "weight": 60,
+   "topics": [
+    "ai-research"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-07T01:00:00Z",
+   "img": "https://cdn.amazon.science/dims4/default/cc8cb73/2147483647/strip/true/crop/3000x6766+0+0/resize/1748x3942!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2F01%2Ff6%2F5a2c243f4d799d96432e96093793%2Fchronos-3-benchmarks.png",
+   "img_via": "body"
+  },
+  {
+   "id": "7e6dd98f87",
+   "title": "Anything, a vibe-coding startup valued at $100M a year ago, is shutting down its AI app builder and its Skydive agent platform",
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "summary": "The editor is disabled on December 11, hosted apps go offline on January 4, 2027, and projects must be exported by March 4. Code, databases, assets and secrets come out as one ZIP file, and the company points users to…",
+   "published": "2026-12-06T00:00:00Z",
+   "day_only": true,
+   "source": "techcrunch.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-07",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-07T01:00:00Z",
+   "img": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
+   "img_via": "og"
+  },
+  {
+   "id": "fdc7a15dc6",
+   "title": "OpenAI retires custom GPTs on December 11 on every ChatGPT plan…",
+   "url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq",
+   "summary": "OpenAI retires custom GPTs on December 11 on every ChatGPT plan; FedRAMP workspaces and approved deferrals run to February 28, 2027. A migration turns each GPT into a plugin: instructions become a skill, connected apps…",
+   "published": "2026-12-07T00:00:00Z",
+   "day_only": true,
+   "source": "help.openai.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-07",
+   "sec": "agent",
+   "weight": 999,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-07T01:00:00Z",
+   "img": "https://help.openai.com/og-image.png",
+   "img_via": "og"
+  },
+  {
+   "id": "edf3411e28",
+   "title": "LangChain’s Harrison Chase argues ticketing systems are a good interface between people and agents…",
+   "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+   "summary": "LangChain’s Harrison Chase argues ticketing systems are a good interface between people and agents, sorted by who files and who closes. Humans filing tickets for agents suits many similar, verifiable tasks, and closed…",
+   "published": "2026-12-06T00:00:00Z",
+   "day_only": true,
+   "source": "langchain.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-07",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-07T01:00:00Z",
+   "img": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b15df6c13f121e02623af94_6b15df009cd9141ebe34e1a8_ticketing-systems-matrix.png",
+   "img_via": "og"
+  },
+  {
+   "id": "8995183624",
+   "title": "Anthropic’s cost guide now says when to pay for the 1-hour prompt cache",
+   "url": "https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence#pick-the-cache-duration",
+   "summary": "It costs 2x the input price to write against 1.25x for the 5-minute default, and a miss bills the whole prefix at the write price. Switch to 1 hour once about 1 turn in 20 follows a 5-to-60-minute pause; on Opus 5.5…",
+   "published": "2026-12-05T00:00:00Z",
+   "day_only": true,
+   "source": "platform.claude.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-07",
+   "sec": "infra",
+   "weight": 60,
+   "topics": [
+    "prompting",
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-07T01:00:00Z",
+   "img": "https://platform.claude.com/web-api/og/docs/en/about-claude/models/optimizing-for-cost-and-intelligence?design-rev=5",
+   "img_via": "og"
+  },
+  {
+   "id": "7c9dac1b86",
+   "title": "Databricks let coding agents try again: after a failed attempt they learn only how many checks passed, and get up to five attempts",
+   "url": "https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard",
+   "summary": "On SWE-bench-Live, Sonnet 5 led GPT-6 Sol by nearly 10 points on the first try but finished about 5 behind; on Databricks’ internal benchmark, a 9–11-point first-try gap closed to 95–97% for all three agents. A model…",
+   "published": "2026-12-03T00:00:00Z",
+   "day_only": true,
+   "source": "databricks.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-07",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "ai-research",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-07T01:00:00Z",
+   "img": "https://www.databricks.com/sites/default/files/2026-12/2026-11-Blog-Try-Again-Beyond-One-Shot-Coding-Benchmarks-OG-1200x628-2x-1.png",
+   "img_via": "og"
+  }
+ ]
+}

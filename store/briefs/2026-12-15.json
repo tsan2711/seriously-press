@@ -1,0 +1,133 @@
+{
+ "date": "2026-12-15",
+ "articles": [
+  {
+   "id": "6944fc7241",
+   "title": "DeepSeek released V4.1-Flash-1214, a new checkpoint behind the deepseek-flash API name with weights on Hugging Face under MIT…",
+   "url": "https://api-docs.deepseek.com/news/news261214",
+   "summary": "DeepSeek released V4.1-Flash-1214, a new checkpoint behind the deepseek-flash API name with weights on Hugging Face under MIT: 763B parameters, a 1M-token context and parallel tool calls. DeepSeek reports OSWorld 2.1 at…",
+   "published": "2026-12-14T00:00:00Z",
+   "day_only": true,
+   "source": "api-docs.deepseek.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-15",
+   "sec": "model",
+   "weight": 60,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-15T01:00:00Z",
+   "img": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+   "img_via": "og"
+  },
+  {
+   "id": "63c34682e9",
+   "title": "Sakana AI released Sakana Code, a coding agent whose core engine and CLI are on GitHub under Apache 2.0…",
+   "url": "https://sakana.ai/sakana-code-release/",
+   "summary": "Sakana AI released Sakana Code, a coding agent whose core engine and CLI are on GitHub under Apache 2.0, with a macOS desktop app and a CLI for macOS and Linux. Its default model, Fugu Max v2, costs $1 input, $4.5…",
+   "published": "2026-12-15T00:00:00Z",
+   "day_only": true,
+   "source": "sakana.ai",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-15",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-15T01:00:00Z",
+   "img": "https://sakana.ai/assets/home/sakana_ogp.png",
+   "img_via": "og"
+  },
+  {
+   "id": "250fe17bbc",
+   "title": "OpenAI launched Skydive in the ChatGPT app for macOS…",
+   "url": "https://openai.com/index/meet-skydive",
+   "summary": "OpenAI launched Skydive in the ChatGPT app for macOS: it sees the screen and clicks, types and navigates apps on voice or typed instructions. It is rolling out to Pro users outside the EEA, UK and Switzerland and to…",
+   "published": "2026-12-14T00:00:00Z",
+   "day_only": true,
+   "source": "openai.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-15",
+   "sec": "agent",
+   "weight": 999,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-15T01:00:00Z",
+   "img": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+   "img_via": "og"
+  },
+  {
+   "id": "b787bb1601",
+   "title": "Google launched a free consumer Gemini agent in a new Agent tab in the Gemini app…",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+   "summary": "Google launched a free consumer Gemini agent in a new Agent tab in the Gemini app, for eligible users in the US, Canada, Australia and South Korea on web, Android, iOS, macOS and Windows. It works across Gmail…",
+   "published": "2026-12-14T00:00:00Z",
+   "day_only": true,
+   "source": "blog.google",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-15",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-15T01:00:00Z",
+   "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_2784x1566_gemini-4-accelerating-sci.width-1300.png",
+   "img_via": "og"
+  },
+  {
+   "id": "05d8df1086",
+   "title": "Meta described an experimental five-stage pipeline that checks code against privacy requirements…",
+   "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+   "summary": "Meta described an experimental five-stage pipeline that checks code against privacy requirements: turn each requirement into a testable one, map the controls meant to enforce it, list how each control could fail, search…",
+   "published": "2026-12-14T00:00:00Z",
+   "day_only": true,
+   "source": "engineering.fb.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-15",
+   "sec": "study",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-15T01:00:00Z",
+   "img": "https://engineering.fb.com/wp-content/uploads/2026/12/Exploring-AI-Assisted-Privacy-Vulnerability-Discovery.png",
+   "img_via": "og"
+  },
+  {
+   "id": "84c4f4441a",
+   "title": "Researchers found a two-stage exploit chain on a production HPC system that ordinary…",
+   "url": "https://arxiv.org/abs/2612.21307v1",
+   "summary": "Researchers found a two-stage exploit chain on a production HPC system that ordinary, uninjected coding agents trigger while doing routine scientific work, letting an outside attacker reach root on the management node…",
+   "published": "2026-12-14T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-15",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-15T01:00:00Z"
+  }
+ ]
+}

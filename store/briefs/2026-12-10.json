@@ -1,0 +1,293 @@
+{
+ "date": "2026-12-10",
+ "articles": [
+  {
+   "id": "ea44eb69e4",
+   "title": "The UK AI Security Institute found Moonshot’s open-weight Kimi K3.1 Pro comparable to Claude Mythos 5 on its new cyber ranges…",
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "summary": "The UK AI Security Institute found Moonshot’s open-weight Kimi K3.1 Pro comparable to Claude Mythos 5 on its new cyber ranges, the first open-weight model to get there. Kimi completed the Doing Life range in 3 of 10…",
+   "published": "2026-12-08T00:00:00Z",
+   "day_only": true,
+   "source": "aisi.gov.uk",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-10",
+   "sec": "model",
+   "weight": 60,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-10T01:00:00Z",
+   "img": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png",
+   "img_via": "og"
+  },
+  {
+   "id": "32a73805d6",
+   "title": "OpenAI is widening access to its Daybreak security models to trusted researchers…",
+   "url": "https://openai.com/index/vulnerability-response-with-ai",
+   "summary": "OpenAI is widening access to its Daybreak security models to trusted researchers, security firms, open-source maintainers and operators of essential services, and is funding patch work for maintainers through Trail of…",
+   "published": "2026-12-08T00:00:00Z",
+   "day_only": true,
+   "source": "openai.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-10",
+   "sec": "model",
+   "weight": 5,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-10T01:00:00Z",
+   "img": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill",
+   "img_via": "og"
+  },
+  {
+   "id": "14fd495f21",
+   "title": "Google now lets individual Google AI Ultra subscribers on personal Gmail accounts sign in to seven third-party coding agents…",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "summary": "Google now lets individual Google AI Ultra subscribers on personal Gmail accounts sign in to seven third-party coding agents, including OpenCode, Amp and Pi, through January 9, 2027. The connection is inference-only, on…",
+   "published": "2026-12-09T00:00:00Z",
+   "day_only": true,
+   "source": "blog.google",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-10",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-10T01:00:00Z",
+   "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x1566_UAm5GAB.width-1300.png",
+   "img_via": "og"
+  },
+  {
+   "id": "36e80fd692",
+   "title": "Proton launched Lumo Code, an open-source terminal coding agent for macOS, Windows and Linux",
+   "url": "https://thenewstack.io/proton-lumo-code-privacy/",
+   "summary": "It runs Lumo’s models, other providers’ via API key, or local models through Ollama and LM Studio, and asks before it edits or runs commands. Each session keeps a signed record that lumo verify checks for tampering…",
+   "published": "2026-12-10T00:00:00Z",
+   "day_only": true,
+   "source": "thenewstack.io",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-10",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-10T01:00:00Z",
+   "img": "https://cdn.thenewstack.io/media/2026/12/39c7e8dc-angled-lumo-terminal-dashboard.png",
+   "img_via": "og"
+  },
+  {
+   "id": "891a3b7fd7",
+   "title": "Copilot code review gained a repository setting to post only medium-and-high or only high-severity comments…",
+   "url": "https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+   "summary": "Copilot code review gained a repository setting to post only medium-and-high or only high-severity comments, on every paid Copilot plan.",
+   "published": "2026-12-09T00:00:00Z",
+   "day_only": true,
+   "source": "github.blog",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-10",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "ai-coding",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-10T01:00:00Z",
+   "img": "https://blog.github.com/media/changelog/filter-comments-by-severity-in-copilot-code-review-ga/filter-comments-by-severity-header.jpeg",
+   "img_via": "og"
+  },
+  {
+   "id": "440d7e3bed",
+   "title": "Kong’s advisory for CVE-2026-13341 (CVSS 7.4)…",
+   "url": "https://github.com/Kong/mcp-konnect/security/advisories/GHSA-7767-3m3w-2p44",
+   "summary": "Kong’s advisory for CVE-2026-13341 (CVSS 7.4), credited to Noma Security and in the security press this week, shows how its Konnect MCP server let a stranger steer a coding assistant: request metadata such as a…",
+   "published": "2026-12-09T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-10",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-10T01:00:00Z",
+   "img": "https://opengraph.githubassets.com/0205e1e398edd720ea54c67a9bf300736d9ecfca152442280706dfd72b93bd79/Kong/mcp-konnect/security/advisories/GHSA-7767-3m3w-2p44",
+   "img_via": "og"
+  },
+  {
+   "id": "7c05917d77",
+   "title": "Claude’s Microsoft 365 connector write tools are turning on gradually for Team and Enterprise organizations that added the…",
+   "url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on",
+   "summary": "Claude’s Microsoft 365 connector write tools are turning on gradually for Team and Enterprise organizations that added the connector before November 9, set to “Always ask”. A member who earlier chose “Always allow” for…",
+   "published": "2026-12-09T00:00:00Z",
+   "day_only": true,
+   "source": "claude.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-10",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-10T01:00:00Z",
+   "img": "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&h=1260&fit=crop",
+   "img_via": "og"
+  },
+  {
+   "id": "7a5f8e3f33",
+   "title": "Google launched the Gemini agent, a workplace agent built on Gemini 4 Neon…",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/",
+   "summary": "Google launched the Gemini agent, a workplace agent built on Gemini 4 Neon, rolling out globally with self-serve Team plans and a 30-day trial for up to five seats. It ships with 20+ partner plugins and 300+ MCP…",
+   "published": "2026-12-09T00:00:00Z",
+   "day_only": true,
+   "source": "cloud.google.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-10",
+   "sec": "agent",
+   "weight": 999,
+   "topics": [
+    "agents",
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-10T01:00:00Z",
+   "img": "https://storage.googleapis.com/gweb-cloudblog-publish/images/12_9_hero_slides_2.max-2500x2500.png",
+   "img_via": "og"
+  },
+  {
+   "id": "efa5011843",
+   "title": "Anthropic’s async tools let an app tell Claude a tool is still running and deliver the result later…",
+   "url": "https://claude.com/changelog/async-tools-keep-claude-working",
+   "summary": "Anthropic’s async tools let an app tell Claude a tool is still running and deliver the result later, so Claude keeps working meanwhile. They are generally available on the Messages API, in public beta on Managed Agents…",
+   "published": "2026-12-09T00:00:00Z",
+   "day_only": true,
+   "source": "claude.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-10",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-10T01:00:00Z",
+   "img": "https://assets.claude.com/102ed2aa22026832a4915e1a604ac3e329117891.png?rect=0%2C72%2C3840%2C2016&w=2400&h=1260&fit=crop",
+   "img_via": "og"
+  },
+  {
+   "id": "ab2461e977",
+   "title": "LangChain launched LangSmith Managed Agents…",
+   "url": "https://www.langchain.com/blog/langsmith-managed-agents",
+   "summary": "LangChain launched LangSmith Managed Agents, which pairs its Deep Agents harness with durable state, crash recovery, schedules and sandboxes for agent-written code behind an egress allow-list. It works with any model…",
+   "published": "2026-12-09T00:00:00Z",
+   "day_only": true,
+   "source": "langchain.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-10",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-10T01:00:00Z",
+   "img": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b18cf93671e5aee80c113db_6b18cf7a2a0d1649c4969353_introducing-langsmith-managed-agents-cover.png",
+   "img_via": "og"
+  },
+  {
+   "id": "635196ebd6",
+   "title": "Grafana Cloud’s Agent Observability added human review in public preview…",
+   "url": "https://grafana.com/blog/human-review-in-agent-observability-new-functionality-for-when-a-judge-isn-t-enough/",
+   "summary": "Grafana Cloud’s Agent Observability added human review in public preview: queues where domain experts answer questions about sampled agent conversations. Their answers sit beside LLM-judge and code scores per agent…",
+   "published": "2026-12-09T00:00:00Z",
+   "day_only": true,
+   "source": "grafana.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-10",
+   "sec": "infra",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-10T01:00:00Z",
+   "img": "https://a-us.storyblok.com/f/1022730/1200x630/c61f2d1cad/human-review-agent-o11y-meta.jpeg/m/1200x630/filters:format(jpeg):quality(80)/",
+   "img_via": "og"
+  },
+  {
+   "id": "dd3684a86e",
+   "title": "The Shelf Life of LLM Findings re-ran 50 published findings across 20 models from eight developers",
+   "url": "https://arxiv.org/abs/2612.14811v1",
+   "summary": "44% no longer hold, 34% have weakened and only 16% persist; every reasoning finding expired or weakened. Sycophancy and evaluators preferring their own output are among the effects that held. Expired findings lasted…",
+   "published": "2026-12-09T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-10",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "ai-research"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-10T01:00:00Z"
+  },
+  {
+   "id": "7e9eeebf93",
+   "title": "A production system for failing end-to-end tests has an LLM agent diagnose each failure…",
+   "url": "https://arxiv.org/abs/2612.14604v1",
+   "summary": "A production system for failing end-to-end tests has an LLM agent diagnose each failure, then a coding agent open a fix PR for human review. Of 280 PRs, engineers merged 186, and 76 of those changed product code rather…",
+   "published": "2026-12-09T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-10",
+   "sec": "study",
+   "weight": 5,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-10T01:00:00Z"
+  }
+ ]
+}

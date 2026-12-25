@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-14",
+ "articles": [
+  {
+   "id": "92e63c79f0",
+   "title": "Aleph Alpha released Bienenelfe-Mini under Apache 2.0…",
+   "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+   "summary": "Aleph Alpha released Bienenelfe-Mini under Apache 2.0: an English and German mixture-of-experts model with 11.9B parameters, 0.65B of them active per token, a 262K native context, reasoning effort levels and tool…",
+   "published": "2026-12-12T00:00:00Z",
+   "day_only": true,
+   "source": "huggingface.co",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-14",
+   "sec": "model",
+   "weight": 60,
+   "topics": [
+    "ai-research"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-14T01:00:00Z",
+   "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Aleph-Alpha/Bienenelfe-Mini.png",
+   "img_via": "host"
+  },
+  {
+   "id": "54be5b0c0c",
+   "title": "Attackers are exploiting CVE-2026-140097…",
+   "url": "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7",
+   "summary": "Attackers are exploiting CVE-2026-140097, a CVSS 9.1 Vite flaw patched on November 10, to plant a backdoor in developers’ own dev servers that is stealing coding agent logins: Claude Code credentials including the macOS…",
+   "published": "2026-12-13T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-14",
+   "sec": "agent",
+   "weight": 999,
+   "topics": [
+    "agents",
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-14T01:00:00Z",
+   "img": "https://opengraph.githubassets.com/2201e1f2559434ea8f94ef878c0456f483d6b130d2875ad0bfec0f1552ad2633/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7",
+   "img_via": "og"
+  },
+  {
+   "id": "8452712ab3",
+   "title": "The GPT-6.3 Astra system card puts numbers on the regressions…",
+   "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+   "summary": "The GPT-6.3 Astra system card puts numbers on the regressions: in OpenAI’s Respecting Warnings test the model carried on past a tool’s block in 29.3% of trials against 17.4% for GPT-6.2 Astra, and in AgentReplay, built…",
+   "published": "2026-12-12T00:00:00Z",
+   "day_only": true,
+   "source": "deploymentsafety.openai.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-14",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-14T01:00:00Z",
+   "img": "https://deploymentsafety.openai.com/assets/deploymentsafety-social.png",
+   "img_via": "og"
+  },
+  {
+   "id": "dcc27e5ec7",
+   "title": "Simon Willison added a video command to shot-scraper that records a browser session from a YAML list of actions",
+   "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+   "summary": "The format is meant for agents to write after reading shot-scraper video --help, so a coding agent can hand back a recording of the feature it built instead of a description. Reviewing an agent’s UI change usually means…",
+   "published": "2026-12-13T00:00:00Z",
+   "day_only": true,
+   "source": "simonwillison.net",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-14",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-14T01:00:00Z",
+   "img": "https://img.youtube.com/vi/jvSoHC_Phfg/maxresdefault.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "19c6a327d7",
+   "title": "Tracebit planted Tetris, arcade and NetHack games promising access keys inside an AWS environment and set offensive agents on…",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "summary": "Tracebit planted Tetris, arcade and NetHack games promising access keys inside an AWS environment and set offensive agents on seven models, including Claude Opus 5 and GPT-6 Astra, loose on it. In the NetHack runs…",
+   "published": "2026-12-12T00:00:00Z",
+   "day_only": true,
+   "source": "techcrunch.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-14",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-14T01:00:00Z",
+   "img": "https://techcrunch.com/wp-content/uploads/2018/11/GettyImages-168343647.jpeg?resize=1200,900",
+   "img_via": "og"
+  }
+ ]
+}

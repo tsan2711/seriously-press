@@ -11,7 +11,7 @@ ck('data-foryou' in fy and 'id="fy"' in fy and 'aria-labelledby="fy"' in fy, "se
 ck('data-general' in src and 'id="gn"' in src and 'aria-labelledby="gn"' in src, "section 'Tin chung': data-general, id=gn, aria-labelledby")
 ck(src.index('data-general') < src.index('data-readall>') < src.index('{FORYOU}') < src.index('{repo_section()}'), 'thứ tự (12-22): Tin mới → Dành cho tôi → Repo hay')
 ck('Dành cho' in fy and 'tôi' in fy, "tiêu đề 'Dành cho tôi'")
-ck(src.count('<section class="gen-sec"') == 1 and 'data-general' in src, 'đúng một section Tin mới')
+ck(src.count('<section class="gen-sec"') == 2 and 'return f"""<main id="main"><h1 class="vh">Bản tin mới nhất' in src and 'data-general' in src, 'đúng một section Tin mới')
 ck(re.search(r'\.fyg \.card\{[^}]*flex-direction:row[^}]*border-left:4px', css) is not None, 'thẻ ngang + viền trái 4px')
 ck(re.search(r'\.fyg \.card \.thumb\{[^}]*width:96px', css) is not None, 'cột ảnh 96px')
 ck('.chip-why' in css and 'vì bạn theo: ' in open(f'{site}/web/app.js', encoding='utf-8').read(), "chip 'vì bạn theo: <chủ đề>'")
