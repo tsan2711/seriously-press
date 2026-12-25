@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "generated": "2026-12-25T06:42:29Z",
+ "generated": "2026-12-25T06:53:15Z",
  "articles": [
   {
    "title": "Z.ai released the weights of GLM-5.4, a 754B-parameter model that runs 28 of its layers twice instead of adding more",
@@ -582,8 +582,8 @@
    "published": "2026-12-23T19:17:45Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 1367,
-   "comments": 480,
+   "points": 1379,
+   "comments": 481,
    "engagement": 1.0,
    "topic_by": "none",
    "id": "debce99268",
@@ -638,7 +638,7 @@
    "published": "2026-12-22T16:16:01Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 1044,
+   "points": 1045,
    "comments": 127,
    "engagement": 1.0,
    "topic_by": "none",
@@ -1026,7 +1026,7 @@
    "img_remote": "https://img.youtube.com/vi/Vv4sgzu250g/maxresdefault.jpg",
    "img_w": 640,
    "img_h": 360,
-   "sid": "6d9e85c503",
+   "sid": "4054b79624",
    "status": "update",
    "rev": 5,
    "update_note": "Mới: 24",
@@ -1042,13 +1042,13 @@
      "d": "2026-12-18"
     },
     {
-     "sid": "dcc27e5ec7",
-     "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-     "d": "2026-12-14"
+     "sid": "6d9e85c503",
+     "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+     "d": "2026-12-15"
     }
    ],
-   "first_seen": "2026-12-15T19:42:56Z",
-   "since": "2026-12-25T06:26:10Z"
+   "first_seen": "2026-12-09T11:45:34Z",
+   "since": "2026-12-25T06:53:15Z"
   },
   {
    "title": "Datasette Edit (Datasette Advent Day 23)",
@@ -1070,11 +1070,11 @@
    "img_remote": "https://img.youtube.com/vi/gC27QLuCSAA/maxresdefault.jpg",
    "img_w": 640,
    "img_h": 360,
-   "sid": "6d9e85c503",
+   "sid": "4054b79624",
    "status": "repeat",
    "rev": 5,
-   "first_seen": "2026-12-15T19:42:56Z",
-   "since": "2026-12-25T06:26:10Z"
+   "first_seen": "2026-12-09T11:45:34Z",
+   "since": "2026-12-25T06:53:15Z"
   },
   {
    "title": "Quoting Boris Cherny",
@@ -1569,6 +1569,120 @@
    "rev": 0,
    "first_seen": "2026-12-23T06:19:48Z",
    "since": "2026-12-23T06:19:48Z"
+  },
+  {
+   "title": "Bringing real-time security oversight to AI agents",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "published": "2026-12-22T14:02:46Z",
+   "source": "Google DeepMind",
+   "source_id": "deepmind",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "05b4320b4b",
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai",
+    "gamedev"
+   ],
+   "summary_by": "excerpt",
+   "img_bad": [
+    "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo"
+   ],
+   "img": "img/5072e93197666345.webp",
+   "img_via": "og",
+   "img_remote": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w1200-h630-n-nu-rw",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "05b4320b4b",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-25T06:53:15Z",
+   "since": "2026-12-25T06:53:15Z"
+  },
+  {
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+   "published": "2026-12-16T20:03:38Z",
+   "source": "Google DeepMind",
+   "source_id": "deepmind",
+   "img": "img/2a62ceb6bd89a108.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "057414f2b5",
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "meta",
+   "img_via": "og",
+   "img_remote": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "057414f2b5",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-17T06:16:01Z",
+   "since": "2026-12-17T06:16:01Z"
+  },
+  {
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+   "published": "2026-12-16T16:00:35Z",
+   "source": "Google DeepMind",
+   "source_id": "deepmind",
+   "img": "img/0a57d1530ee9cf24.webp",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "23695ecd0b",
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "meta",
+   "img_via": "og",
+   "img_remote": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "23695ecd0b",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-17T06:16:01Z",
+   "since": "2026-12-17T06:16:01Z"
+  },
+  {
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "summary": "Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.",
+   "published": "2026-12-15T18:01:30Z",
+   "source": "Google DeepMind",
+   "source_id": "deepmind",
+   "img": "img/757492b691cbd055.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "ae32fbd774",
+   "topics": [],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "meta",
+   "img_via": "og",
+   "img_remote": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "ae32fbd774",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-15T19:42:56Z",
+   "since": "2026-12-15T19:42:56Z"
   },
   {
    "title": "Hardening Neural Networks for Space",
@@ -2101,118 +2215,6 @@
    "rev": 0,
    "first_seen": "2026-12-17T06:16:01Z",
    "since": "2026-12-17T06:16:01Z"
-  },
-  {
-   "title": "What’s !important Newsletter #24",
-   "url": "https://css-tricks.com/newsletter/whats-important-24/",
-   "summary": "This is it — the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to…",
-   "published": "2026-12-22T15:29:10Z",
-   "source": "CSS-Tricks",
-   "source_id": "css-tricks",
-   "img": "img/7c92ca7b9a5ab00d.webp",
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "8feeed9a1f",
-   "topics": [
-    "ui-design"
-   ],
-   "desks": [
-    "design"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://css-tricks.com/wp-content/uploads/2026/12/1.png",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "2023bad9f4",
-   "status": "repeat",
-   "rev": 1,
-   "first_seen": "2026-12-09T11:45:34Z",
-   "since": "2026-12-23T06:19:48Z"
-  },
-  {
-   "title": "Remixable Scrollytelling With Animation Timelines",
-   "url": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
-   "summary": "A choose-your-own story that's as personal — or technical — as you want. Remixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks . You should…",
-   "published": "2026-12-16T15:12:41Z",
-   "source": "CSS-Tricks",
-   "source_id": "css-tricks",
-   "img": "img/ee1119ea2897028b.webp",
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "16ac8d8e24",
-   "topics": [
-    "ui-design"
-   ],
-   "desks": [
-    "design"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://css-tricks.com/wp-content/uploads/2026/12/scrollytwelling-remix.png",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "16ac8d8e24",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2026-12-17T06:16:01Z",
-   "since": "2026-12-17T06:16:01Z"
-  },
-  {
-   "title": "frame-sizing",
-   "url": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
-   "summary": "The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document. frame-sizing originally handwritten and published with love on CSS-Tricks . You…",
-   "published": "2026-12-15T14:50:05Z",
-   "source": "CSS-Tricks",
-   "source_id": "css-tricks",
-   "img": "img/30a635111860058e.webp",
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "36c8416f42",
-   "topics": [
-    "ui-design"
-   ],
-   "desks": [
-    "design"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "body",
-   "img_remote": "https://css-tricks.com/wp-content/uploads/2026/12/s_E77FE8FB812CF20852B6F98D409D31827B709B8C3CD4298F15A395838524F5A7_1792995711214_frame-sizing.png",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "36c8416f42",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2026-12-15T19:42:56Z",
-   "since": "2026-12-15T19:42:56Z"
-  },
-  {
-   "title": "Clarifying random() Cache",
-   "url": "https://css-tricks.com/css-random-cache/",
-   "summary": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet…",
-   "published": "2026-12-14T14:48:55Z",
-   "source": "CSS-Tricks",
-   "source_id": "css-tricks",
-   "img": "img/e81282bb3aa8a7c0.webp",
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "a5e740003f",
-   "topics": [
-    "ui-design"
-   ],
-   "desks": [
-    "design"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://css-tricks.com/wp-content/uploads/2026/11/dice-cube.webp",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "a5e740003f",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2026-12-15T19:42:56Z",
-   "since": "2026-12-15T19:42:56Z"
   },
   {
    "title": "From glossy buttons to Liquid Glass",
@@ -3158,6 +3160,244 @@
    "since": "2026-12-22T06:17:24Z"
   },
   {
+   "title": "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+   "summary": "The Federal Trade Commission, along with Pennsylvania and Utah, sued the popular gaming service Roblox and its CEO for failing to protect children and teens from predators on the service, deceiving…",
+   "published": "2026-12-22T12:00:00Z",
+   "source": "FTC",
+   "source_id": "ftc-consumer",
+   "img": "img/f7f94de22ab93f30.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "fa16a5e008",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://www.ftc.gov/themes/custom/ftc_uswds/img/ftc_social_share_default_en.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "fa16a5e008",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-25T06:53:15Z",
+   "since": "2026-12-25T06:53:15Z"
+  },
+  {
+   "title": "FTC Warns Four Companies About Compliance with Children’s Privacy Law",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law",
+   "summary": "The Federal Trade Commission sent letters to four operators of apps and websites that may be child directed warning them that their data collection and use practices may violate the Children’s Online…",
+   "published": "2026-12-22T12:00:00Z",
+   "source": "FTC",
+   "source_id": "ftc-consumer",
+   "img": "img/f7f94de22ab93f30.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "776aedaaed",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://www.ftc.gov/themes/custom/ftc_uswds/img/ftc_social_share_default_en.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "776aedaaed",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-25T06:53:15Z",
+   "since": "2026-12-25T06:53:15Z"
+  },
+  {
+   "title": "FTC Announces Claims Process for Companies Harmed by accessiBe’s Deceptive Promises About its Automated Web Accessibility Tool",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-announces-claims-process-companies-harmed-accessibes-deceptive-promises-about-its-automated-web",
+   "summary": "The Federal Trade Commission is notifying businesses who may be eligible for compensation from a settlement with accessiBe over allegations that the software provider made misleading claims about its…",
+   "published": "2026-12-17T12:00:00Z",
+   "source": "FTC",
+   "source_id": "ftc-consumer",
+   "img": "",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "5ebee6e73f",
+   "topics": [
+    "ux-design"
+   ],
+   "desks": [
+    "design",
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "sid": "5ebee6e73f",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "f238d84982",
+     "title": "Brand Mentions in 2026: How to Earn and Track Them Across the Web",
+     "d": "2026-11-23"
+    },
+    {
+     "sid": "e92f8f9a32",
+     "title": "The Accessibility Debt Of Vibe Coding",
+     "d": "2026-12-18"
+    },
+    {
+     "sid": "cfccb92169",
+     "title": "Accessibility is 'blind people'",
+     "d": "2026-11-23"
+    }
+   ],
+   "first_seen": "2026-12-25T06:53:15Z",
+   "since": "2026-12-25T06:53:15Z"
+  },
+  {
+   "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+   "summary": "Google will pay a record $1 billion to settle Federal Trade Commission charges that the company turned its super intelligence-powered Gemini chatbot and search services on by default without clearly…",
+   "published": "2026-12-16T12:00:00Z",
+   "source": "FTC",
+   "source_id": "ftc-consumer",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "24c06f4354",
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai",
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_bad": [
+    "https://www.ftc.gov/themes/custom/ftc_uswds/img/ftc_social_share_default_en.jpg"
+   ],
+   "sid": "24c06f4354",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "f0bd6377b3",
+     "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says via @sejournal, @MattGSouthern",
+     "d": "2026-12-24"
+    },
+    {
+     "sid": "9416cef383",
+     "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+     "d": "2026-12-17"
+    },
+    {
+     "sid": "f99a0c7f9e",
+     "title": "Google Will Turn On Image Fixes In Merchant Center Accounts via @sejournal, @MattGSouthern",
+     "d": "2026-12-15"
+    }
+   ],
+   "first_seen": "2026-12-25T06:53:15Z",
+   "since": "2026-12-25T06:53:15Z"
+  },
+  {
+   "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+   "summary": "The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley…",
+   "published": "2026-12-21T16:52:41Z",
+   "source": "SEC",
+   "source_id": "sec-press",
+   "img": "img/9b9326f51bd17f3e.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "abf5f2731c",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "abf5f2731c",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-25T06:53:15Z",
+   "since": "2026-12-25T06:53:15Z"
+  },
+  {
+   "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+   "summary": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system…",
+   "published": "2026-12-18T21:12:39Z",
+   "source": "SEC",
+   "source_id": "sec-press",
+   "img": "img/9b9326f51bd17f3e.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "9fbfc2b74d",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "9fbfc2b74d",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-25T06:53:15Z",
+   "since": "2026-12-25T06:53:15Z"
+  },
+  {
+   "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+   "summary": "The Securities and Exchange Commission’s Division of Economic and Risk Analysis (DERA) published updated statistics and data visualizations covering key segments of the U.S. capital markets…",
+   "published": "2026-12-18T13:50:00Z",
+   "source": "SEC",
+   "source_id": "sec-press",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "881377c43e",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_bad": [
+    "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG"
+   ],
+   "sid": "881377c43e",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-25T06:53:15Z",
+   "since": "2026-12-25T06:53:15Z"
+  },
+  {
+   "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+   "summary": "The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions…",
+   "published": "2026-12-16T14:30:24Z",
+   "source": "SEC",
+   "source_id": "sec-press",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "69e47a54e0",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_bad": [
+    "https://www.sec.gov/files/styles/open_graph/public/images/social-media-card-press-release.png?itok=1Ho6-daG"
+   ],
+   "sid": "69e47a54e0",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-25T06:53:15Z",
+   "since": "2026-12-25T06:53:15Z"
+  },
+  {
    "title": "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay",
    "url": "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay",
    "summary": "From Wordle to Connections to Crossplay, the New York Times has made brain games a part of their media business.",
@@ -3603,7 +3843,7 @@
   {
    "title": "So, I rewrote my game in C3",
    "url": "https://www.youtube.com/watch?v=Cz3uqZJfPNA",
-   "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+   "summary": "",
    "published": "2026-12-23T12:49:15Z",
    "source": "Lobsters · gamedev",
    "source_id": "lobsters-gamedev",
@@ -3615,7 +3855,7 @@
    "desks": [
     "gamedev"
    ],
-   "summary_by": "meta",
+   "summary_by": "none",
    "img_via": "host",
    "img_remote": "https://i.ytimg.com/vi/Cz3uqZJfPNA/hqdefault.jpg",
    "img_w": 640,
@@ -3658,7 +3898,7 @@
   {
    "title": "Devine Lu Linvega - Computers in Amber | Øredev 2026",
    "url": "https://www.youtube.com/watch?v=LctBimd4ewk",
-   "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+   "summary": "",
    "published": "2026-12-17T16:31:14Z",
    "source": "Lobsters · gamedev",
    "source_id": "lobsters-gamedev",
@@ -3670,7 +3910,7 @@
    "desks": [
     "gamedev"
    ],
-   "summary_by": "meta",
+   "summary_by": "none",
    "img_via": "host",
    "img_remote": "https://i.ytimg.com/vi/LctBimd4ewk/hqdefault.jpg",
    "img_w": 640,
@@ -3682,118 +3922,122 @@
    "since": "2026-12-18T05:41:21Z"
   },
   {
-   "title": "Craftpix Indie Jam 2",
-   "url": "https://gamedev.net/news/craftpix-indie-jam-2-r2964/",
-   "summary": "This time, we’re not just focusing on making games — we’re helping them get seen. We want as many people as possible to discover your project. Let’s jam. Let’s go viral. Let’s create big fun —…",
-   "published": "2025-08-03T18:41:02Z",
-   "source": "Gamedev.net",
-   "source_id": "gamedev-net",
+   "title": "Create Shaders using C# with Yotsuba Shader",
+   "url": "https://gamefromscratch.com/create-shaders-using-c-with-yotsuba-shader/",
+   "summary": "GameFromScratch.com Create Shaders using C# with Yotsuba Shader Ever wanted to create your shaders in the same language you right your game logic? If you use C# you now can thanks to Yotsuba Shader!…",
+   "published": "2026-12-23T16:15:56Z",
+   "source": "GameFromScratch",
+   "source_id": "gamefromscratch",
    "img": "",
    "engagement": 0.0,
    "topic_by": "keyword",
-   "id": "23fe4cbbc6",
+   "id": "e0bc2084df",
    "topics": [
+    "graphics"
+   ],
+   "desks": [
+    "design",
+    "gamedev"
+   ],
+   "summary_by": "excerpt",
+   "sid": "e0bc2084df",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "852e6f0e2a",
+     "title": "Grab This Free Spider-Verse-Inspired Comic Shader for Blender",
+     "d": "2026-12-09"
+    }
+   ],
+   "first_seen": "2026-12-25T06:53:15Z",
+   "since": "2026-12-25T06:53:15Z"
+  },
+  {
+   "title": "JasperEngine Hands-On",
+   "url": "https://gamefromscratch.com/jasperengine-hands-on/",
+   "summary": "GameFromScratch.com JasperEngine Hands-On JasperEngine is a shockingly complete open-source game engine with a Unity-like developer experience, but using C++ and Lua for gameplay scripting. It’s…",
+   "published": "2026-12-22T16:05:50Z",
+   "source": "GameFromScratch",
+   "source_id": "gamefromscratch",
+   "img": "",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "beeef14e4e",
+   "topics": [
+    "unity",
+    "game-engines",
+    "game-design"
+   ],
+   "desks": [
+    "design",
+    "gamedev"
+   ],
+   "summary_by": "excerpt",
+   "sid": "beeef14e4e",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-25T06:53:15Z",
+   "since": "2026-12-25T06:53:15Z"
+  },
+  {
+   "title": "Layoffs At GameMaker",
+   "url": "https://gamefromscratch.com/layoffs-at-gamemaker/",
+   "summary": "GameFromScratch.com Layoffs At GameMaker GameMaker is a popular indie game engine that’s been around in one form or another since the late 1990s! A recently announced business model change has…",
+   "published": "2026-12-19T15:42:04Z",
+   "source": "GameFromScratch",
+   "source_id": "gamefromscratch",
+   "img": "",
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "9273646538",
+   "topics": [
+    "game-engines",
     "indie-games"
    ],
    "desks": [
     "gamedev"
    ],
    "summary_by": "excerpt",
-   "sid": "23fe4cbbc6",
-   "status": "repeat",
+   "sid": "9273646538",
+   "status": "new",
    "rev": 0,
-   "first_seen": "2026-12-09T11:45:34Z",
-   "since": "2026-12-09T11:45:34Z"
+   "related": [
+    {
+     "sid": "fd10b9e160",
+     "title": "An Update from the GameMaker Team",
+     "d": "2026-12-22"
+    },
+    {
+     "sid": "85bba113b1",
+     "title": "GameMaker restructures, lays off undisclosed number of staff",
+     "d": "2026-12-18"
+    }
+   ],
+   "first_seen": "2026-12-25T06:53:15Z",
+   "since": "2026-12-25T06:53:15Z"
   },
   {
-   "title": "Devlog: A 12-Day Holiday Challenge for Perfect Pause Using Only Existing Mechanics",
-   "url": "https://gamedev.net/blogs/entry/2298902-devlog-a-12-day-holiday-challenge-for-perfect-pause-using-only-existing-mechanics",
-   "summary": "Pause the Holidays: one tap, one perfect moment. A small devlog note from Real TechnoLab: instead of shipping new holiday levels, we are running a 12-day community challenge built entirely on the…",
-   "published": "2026-12-25T06:38:33Z",
-   "source": "Gamedev.net",
-   "source_id": "gamedev-net",
-   "img": "img/8b2785cb1bd84cd4.webp",
+   "title": "Clay Graph – New One-Of-A-Kind 3D App",
+   "url": "https://gamefromscratch.com/clay-graph-new-one-of-a-kind-3d-app/",
+   "summary": "GameFromScratch.com Clay Graph – New One-Of-A-Kind 3D App There is a new unique 3D application, that currents available for free while in early access – Clay Graph. Sadly only available on Windows…",
+   "published": "2026-12-17T16:45:59Z",
+   "source": "GameFromScratch",
+   "source_id": "gamefromscratch",
+   "img": "",
    "engagement": 0.0,
    "topic_by": "none",
-   "id": "20355405cf",
+   "id": "02c9a0aba7",
    "topics": [],
    "desks": [
     "gamedev"
    ],
    "summary_by": "excerpt",
-   "img_remote": "https://miro.medium.com/v2/1*veS27cEeKYEJyraQ7fGKNg.jpeg",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "20355405cf",
+   "sid": "02c9a0aba7",
    "status": "new",
    "rev": 0,
-   "first_seen": "2026-12-25T06:42:29Z",
-   "since": "2026-12-25T06:42:29Z"
-  },
-  {
-   "title": "[Unity] Detective Sherlock: Shadow Stalker — what would you ask the butler?",
-   "url": "https://gamedev.net/forums/topic/721175-unity-detective-sherlock-shadow-stalker-what-would-you-ask-the-butler",
-   "summary": "How should a detective game show that a suspect has conceded a point? We’re the Gamercury team building Detective Sherlock: Shadow Stalker in Unity. We ran into an interesting feedback problem when…",
-   "published": "2026-12-25T04:31:07Z",
-   "source": "Gamedev.net",
-   "source_id": "gamedev-net",
-   "img": "",
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "7bc7a2adb1",
-   "topics": [
-    "unity"
-   ],
-   "desks": [
-    "gamedev"
-   ],
-   "summary_by": "excerpt",
-   "sid": "7bc7a2adb1",
-   "status": "new",
-   "rev": 0,
-   "related": [
-    {
-     "sid": "8c008d294a",
-     "title": "How Boyoung turned a childhood memory into a game with Unity Spark",
-     "d": "2026-12-23"
-    },
-    {
-     "sid": "52b4309758",
-     "title": "Our new XR e-book is here: Build XR with Unity: Meta XR",
-     "d": "2026-11-21"
-    },
-    {
-     "sid": "a355cf0247",
-     "title": "Inside the Unity Spark internal game jam: 5 winners, 5 very different games",
-     "d": "2026-12-17"
-    }
-   ],
-   "first_seen": "2026-12-25T06:26:10Z",
-   "since": "2026-12-25T06:26:10Z"
-  },
-  {
-   "title": "Releasing a Game Demo? Legal Steps to Protect It from AI Clones",
-   "url": "https://gamedev.net/tutorials/business/business-and-law/releasing-a-game-demo-legal-steps-to-protect-it-from-ai-clones-r6177",
-   "summary": "RELEASING A GAME DEMO? LEGAL STEPS TO PROTECT IT FROM AI CLONES More than 8,000 game demos were showcased at Steam Next Fest in October, but some planned demos never made it. For example, Alliance…",
-   "published": "2026-11-09T23:17:24Z",
-   "source": "Gamedev.net",
-   "source_id": "gamedev-net",
-   "img": "https://uploads.gamedev.net/blogs/monthly_2026_11/medium.ad43e9e7830f4ac382fab02611ee6df7.Cover---Game-Developer-header.webp",
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "14c259b5b6",
-   "topics": [
-    "indie-games"
-   ],
-   "desks": [
-    "gamedev"
-   ],
-   "summary_by": "excerpt",
-   "sid": "14c259b5b6",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2026-12-09T11:45:34Z",
-   "since": "2026-12-09T11:45:34Z"
+   "first_seen": "2026-12-25T06:53:15Z",
+   "since": "2026-12-25T06:53:15Z"
   },
   {
    "title": "80 Level Contest: Win Steam Keys for Olga, Spooky Cozy Mystery Game",
@@ -3896,6 +4140,113 @@
    "rev": 0,
    "first_seen": "2026-12-25T06:26:10Z",
    "since": "2026-12-25T06:26:10Z"
+  },
+  {
+   "title": "Why Self-Publishing Matters More Than Ever (A Fund's Perspective)",
+   "url": "https://www.youtube.com/watch?v=xsOHDYdvl1Y",
+   "summary": "",
+   "published": "2026-12-21T17:05:23Z",
+   "source": "GDC",
+   "source_id": "gdc-vault",
+   "img": "img/811ed3fda1528ba2.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "8589afae17",
+   "topics": [],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "none",
+   "img_remote": "https://i1.ytimg.com/vi/xsOHDYdvl1Y/hqdefault.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "8589afae17",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-25T06:53:15Z",
+   "since": "2026-12-25T06:53:15Z"
+  },
+  {
+   "title": "2002 GDC Choice Awards",
+   "url": "https://www.youtube.com/watch?v=d9OP7vnhbMM",
+   "summary": "",
+   "published": "2026-12-14T20:00:04Z",
+   "source": "GDC",
+   "source_id": "gdc-vault",
+   "img": "img/a8c311c02c367424.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "711cedf120",
+   "topics": [],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "none",
+   "img_remote": "https://i1.ytimg.com/vi/d9OP7vnhbMM/hqdefault.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "711cedf120",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-25T06:53:15Z",
+   "since": "2026-12-25T06:53:15Z"
+  },
+  {
+   "title": "Game Preservation: How Today's Choices Become Tomorrow's History",
+   "url": "https://www.youtube.com/watch?v=NREc7dNlUs0",
+   "summary": "",
+   "published": "2026-12-14T17:06:12Z",
+   "source": "GDC",
+   "source_id": "gdc-vault",
+   "img": "img/8b0bcee18e5df799.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "a671f8f701",
+   "topics": [],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "none",
+   "img_remote": "https://i3.ytimg.com/vi/NREc7dNlUs0/hqdefault.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "a671f8f701",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-25T06:53:15Z",
+   "since": "2026-12-25T06:53:15Z"
+  },
+  {
+   "title": "GDC 2027 Is Coming — March 1-4, San Francisco (Sizzle Reel)",
+   "url": "https://www.youtube.com/watch?v=45P2BeZhpL0",
+   "summary": "",
+   "published": "2026-12-07T18:40:50Z",
+   "source": "GDC",
+   "source_id": "gdc-vault",
+   "img": "img/2ef4fa7e7a5cc38f.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "bd7068f13d",
+   "topics": [],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "none",
+   "img_remote": "https://i1.ytimg.com/vi/45P2BeZhpL0/hqdefault.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "bd7068f13d",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "6038bf24f1",
+     "title": "Investing in San Francisco",
+     "d": "2026-12-14"
+    }
+   ],
+   "first_seen": "2026-12-25T06:53:15Z",
+   "since": "2026-12-25T06:53:15Z"
   },
   {
    "title": "OpenAI Explains How ChatGPT Search Ranks Web Results via @sejournal, @MattGSouthern",
@@ -4752,12 +5103,12 @@
   "ai": [
    {
     "topic": "llm",
-    "heat": 7.72,
+    "heat": 7.73,
     "count": 8,
     "url": "https://github.com/walidboulanouar/freefall",
     "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with…",
     "source": "GitHub",
-    "blurb": "8 cuộc thảo luận về Mô hình ngôn ngữ trong 30 ngày; sôi nhất trên GitHub (42982 điểm, 0 bình luận)."
+    "blurb": "8 cuộc thảo luận về Mô hình ngôn ngữ trong 30 ngày; sôi nhất trên GitHub (42989 điểm, 0 bình luận)."
    },
    {
     "topic": "agents",
@@ -4766,7 +5117,7 @@
     "url": "https://github.com/future-agi/omega",
     "title": "future-agi/omega: Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "source": "GitHub",
-    "blurb": "5 cuộc thảo luận về Agent & công cụ trong 30 ngày; sôi nhất trên GitHub (4869 điểm, 0 bình luận)."
+    "blurb": "5 cuộc thảo luận về Agent & công cụ trong 30 ngày; sôi nhất trên GitHub (4878 điểm, 0 bình luận)."
    },
    {
     "topic": "graphics",
@@ -4775,7 +5126,7 @@
     "url": "https://github.com/wrong-nebula/sculta",
     "title": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling…",
     "source": "GitHub",
-    "blurb": "3 cuộc thảo luận về Đồ hoạ & shader trong 30 ngày; sôi nhất trên GitHub (37759 điểm, 0 bình luận)."
+    "blurb": "3 cuộc thảo luận về Đồ hoạ & shader trong 30 ngày; sôi nhất trên GitHub (37762 điểm, 0 bình luận)."
    }
   ],
   "design": [
@@ -4790,7 +5141,7 @@
    },
    {
     "topic": "agents",
-    "heat": 2.45,
+    "heat": 2.46,
     "count": 4,
     "url": "https://github.com/xintu1314/screenbench",
     "title": "xintu1314/screenbench: Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
@@ -4828,6 +5179,15 @@
   "finance": [],
   "gamedev": [
    {
+    "topic": "unity",
+    "heat": 7.46,
+    "count": 10,
+    "url": "https://github.com/Tingsokolov/unity-muse",
+    "title": "Tingsokolov/unity-muse: Unity Muse is an AI assistant for Unity that generates textures, animations, and code from text prompts inside the…",
+    "source": "GitHub",
+    "blurb": "10 cuộc thảo luận về Unity trong 30 ngày; sôi nhất trên GitHub (395 điểm, 0 bình luận)."
+   },
+   {
     "topic": "godot",
     "heat": 4.58,
     "count": 6,
@@ -4835,15 +5195,6 @@
     "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
     "source": "Hacker News",
     "blurb": "6 cuộc thảo luận về Godot trong 30 ngày; sôi nhất trên Hacker News (244 điểm, 278 bình luận)."
-   },
-   {
-    "topic": "unity",
-    "heat": 3.73,
-    "count": 5,
-    "url": "https://github.com/Tingsokolov/unity-muse",
-    "title": "Tingsokolov/unity-muse: Unity Muse is an AI assistant for Unity that generates textures, animations, and code from text prompts inside the…",
-    "source": "GitHub",
-    "blurb": "5 cuộc thảo luận về Unity trong 30 ngày; sôi nhất trên GitHub (395 điểm, 0 bình luận)."
    },
    {
     "topic": "graphics",
@@ -4876,18 +5227,13 @@
   "marketing": []
  },
  "errors": [
-  "ai/anthropic-news: HTTPError: HTTP Error 404: Not Found",
-  "ai/deepmind: ParseError: not well-formed (invalid token): line 1, column 0",
-  "finance/irs-news: HTTPError: HTTP Error 404: Not Found",
-  "finance/investor-gov: HTTPError: HTTP Error 403: Forbidden",
-  "gamedev/gdc-vault: ParseError: not well-formed (invalid token): line 7, column 107",
-  "gamedev/github:topic:unity: HTTPError: HTTP Error 403: rate limit exceeded"
+  "design/css-tricks: ParseError: mismatched tag: line 93, column 2"
  ],
  "blocked_injection": 0,
  "dedup": {
-  "n": 169,
-  "new": 37,
+  "n": 181,
+  "new": 52,
   "update": 1,
-  "repeat": 131
+  "repeat": 128
  }
 }
