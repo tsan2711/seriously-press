@@ -9,15 +9,15 @@
 },
 "https://alistapart.com/main/feed/": {
 "etag": "",
-"lm": "Fri, 25 Dec 2026 06:11:06 GMT"
+"lm": "Fri, 25 Dec 2026 06:01:01 GMT"
 },
 "https://awealthofcommonsense.com/feed/": {
 "etag": "\"024a2b3833afc7499d0810baf2e9bbfe\"",
 "lm": "Thu, 24 Dec 2026 14:30:40 GMT"
 },
 "https://backlinko.com/feed": {
-"etag": "W/\"d1f3f-1a2abe06847\"",
-"lm": "Fri, 25 Dec 2026 06:25:40 GMT"
+"etag": "W/\"d1f3f-1a2abe72fa2\"",
+"lm": "Fri, 25 Dec 2026 06:33:04 GMT"
 },
 "https://bair.berkeley.edu/blog/feed.xml": {
 "etag": "\"ac257-6632c7c3921e3\"",
@@ -32,7 +32,7 @@
 "lm": "Tue, 22 Dec 2026 17:04:04 GMT"
 },
 "https://deepmind.google/blog/rss.xml": {
-"etag": "\"rTANZQ\"",
+"etag": "\"eLSrIQ\"",
 "lm": ""
 },
 "https://github.com/anthropics/claude-code/releases.atom": {
@@ -48,12 +48,12 @@
 "lm": ""
 },
 "https://lobste.rs/t/ai.rss": {
-"etag": "\"dntlkifyvaak-cmt\"",
-"lm": "Fri, 25 Dec 2026 06:24:43 GMT"
+"etag": "\"dntlvw4r6ms8-cmt\"",
+"lm": "Fri, 25 Dec 2026 06:39:35 GMT"
 },
 "https://lobste.rs/t/design.rss": {
-"etag": "W/\"1ca477ecf271bd44eb6d046845f7ffb6\"",
-"lm": ""
+"etag": "\"dntlxjpqskmw-bt4\"",
+"lm": "Fri, 25 Dec 2026 06:41:45 GMT"
 },
 "https://lobste.rs/t/games.rss": {
 "etag": "W/\"7c9f477347c8de81df0095ba49a32961\"",
@@ -76,8 +76,8 @@
 "lm": "Thu, 24 Dec 2026 22:58:15 GMT"
 },
 "https://talkingfingers.net/news.xml": {
-"etag": "W/\"6b2dbabe-57198\"",
-"lm": "Fri, 25 Dec 2026 00:37:18 GMT"
+"etag": "W/\"6b2dbabd-57198\"",
+"lm": "Fri, 25 Dec 2026 00:37:17 GMT"
 },
 "https://web.dev/feed.xml": {
 "etag": "",
@@ -93,11 +93,11 @@
 },
 "https://www.gamedev.net/rss/": {
 "etag": "",
-"lm": "Fri, 25 Dec 2026 04:31:07 GMT"
+"lm": "Fri, 25 Dec 2026 06:38:33 GMT"
 },
 "https://www.gamedeveloper.com/rss.xml": {
 "etag": "",
-"lm": "Fri, 25 Dec 2026 06:25:39 GMT"
+"lm": "Fri, 25 Dec 2026 06:42:03 GMT"
 },
 "https://www.gamesindustry.biz/feed": {
 "etag": "",
@@ -113,14 +113,14 @@
 },
 "https://www.pocketgamer.biz/rss/": {
 "etag": "",
-"lm": "Thu, 24 Dec 2026 22:18:09 GMT"
+"lm": "Thu, 24 Dec 2026 22:18:05 GMT"
 },
 "https://www.searchenginejournal.com/feed/": {
 "etag": "",
 "lm": "Fri, 25 Dec 2026 05:15:09 GMT"
 },
 "https://www.smashingmagazine.com/feed/": {
-"etag": "\"093bde6ad3e3929aedefeb7effe9be3e-ssl\"",
+"etag": "\"a267c7094f62c5176d5bbeced58c65c7-ssl\"",
 "lm": ""
 },
 "https://www.whitecoatinvestor.com/feed/": {

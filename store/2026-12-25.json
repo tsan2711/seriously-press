@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "generated": "2026-12-25T06:26:10Z",
+ "generated": "2026-12-25T06:42:29Z",
  "articles": [
   {
    "title": "Z.ai released the weights of GLM-5.4, a 754B-parameter model that runs 28 of its layers twice instead of adding more",
@@ -31,36 +31,6 @@
    "rev": 0,
    "first_seen": "2026-12-25T06:26:10Z",
    "since": "2026-12-25T06:26:10Z"
-  },
-  {
-   "title": "Attackers used the PyMilvus project’s own release pipeline to publish PyMilvus 3.0.6…",
-   "url": "https://www.ox.security/blog/pymilvus-hijacked-official-milvus-python-sdk-ships-a-credential-stealer-via-github-pypi-3-3m-monthly-downloads-affected/",
-   "summary": "Attackers used the PyMilvus project’s own release pipeline to publish PyMilvus 3.0.6, the Python SDK for the Milvus vector database, with a credential stealer inside. It runs on import pymilvus and looks for cloud, Git…",
-   "published": "2026-12-22T00:00:00Z",
-   "day_only": true,
-   "source": "ox.security",
-   "source_id": "talkingfingers",
-   "img": "img/2e1af05e4510e7e8.webp",
-   "brief": "2026-12-23",
-   "sec": "agent",
-   "weight": 999,
-   "first_seen": "2026-12-23T01:00:00Z",
-   "engagement": 0.0,
-   "topic_by": "none",
-   "id": "68cb4f2c8c",
-   "topics": [],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://www.ox.security/wp-content/uploads/2026/12/pymi2.webp",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "68cb4f2c8c",
-   "status": "new",
-   "rev": 0,
-   "since": "2026-12-23T01:00:00Z"
   },
   {
    "title": "The vLLM recipe for GLM-5.4 puts the roughly 780 GB of weights on one server…",
@@ -275,298 +245,6 @@
    "status": "new",
    "rev": 0,
    "first_seen": "2026-12-25T06:26:10Z",
-   "since": "2026-12-25T06:26:10Z"
-  },
-  {
-   "title": "Structured outputs no longer guarantee a schema match on Claude Opus 5.6 and Sonnet 5.6",
-   "url": "https://claude.com/changelog/structured-outputs-v2",
-   "summary": "The change covers both JSON outputs and strict tool use. A response that can’t match now ends with the stop reason schema_enforcement_failed, while Amazon Bedrock returns a 400 error instead for now. Claude 5.5 and…",
-   "published": "2026-12-21T00:00:00Z",
-   "day_only": true,
-   "source": "claude.com",
-   "source_id": "talkingfingers",
-   "img": "img/d1a55d71fb39b229.webp",
-   "brief": "2026-12-23",
-   "sec": "model",
-   "weight": 60,
-   "first_seen": "2026-12-23T01:00:00Z",
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "4f37710928",
-   "topics": [
-    "llm",
-    "agents"
-   ],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://assets.claude.com/445c59b8fedd1e584c43993462678567a4beadc7.png?rect=0%2C72%2C3840%2C2016&w=2400&h=1260&fit=crop",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "4f37710928",
-   "status": "new",
-   "rev": 0,
-   "related": [
-    {
-     "sid": "7f261ffd79",
-     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-     "d": "2026-12-22"
-    },
-    {
-     "sid": "cd8a3e5832",
-     "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
-     "d": "2026-12-22"
-    },
-    {
-     "sid": "4600b918ad",
-     "title": "Opus 5.6 and Sonnet 5.6",
-     "d": "2026-12-22"
-    }
-   ],
-   "since": "2026-12-23T01:00:00Z"
-  },
-  {
-   "title": "NVIDIA patched 13 flaws in its Dynamo inference framework",
-   "url": "https://github.com/NVIDIA/product-security/tree/main/2026/5916",
-   "summary": "The worst, CVE-2026-67467 at 9.8, lets an unauthenticated attacker on the network run code by sending data that Dynamo deserializes. Version 1.6.0 fixes that one and most of the others, but an out-of-bounds write…",
-   "published": "2026-12-22T00:00:00Z",
-   "day_only": true,
-   "source": "github.com",
-   "source_id": "talkingfingers",
-   "img": "img/1e88af08d18e4620.webp",
-   "brief": "2026-12-23",
-   "sec": "infra",
-   "weight": 60,
-   "first_seen": "2026-12-23T01:00:00Z",
-   "engagement": 0.0,
-   "topic_by": "none",
-   "id": "56d810edc3",
-   "topics": [],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://opengraph.githubassets.com/609913c031e50dedd03cb96af87bdab138b9ff8d4c45311c67b0286c0ee0eaed/NVIDIA/product-security",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "56d810edc3",
-   "status": "new",
-   "rev": 0,
-   "since": "2026-12-23T01:00:00Z"
-  },
-  {
-   "title": "Basil 1B is a diffusion language model, which fills in blocks of 32 tokens over several passes instead of writing one token at a…",
-   "url": "https://arxiv.org/abs/2612.37545",
-   "summary": "Basil 1B is a diffusion language model, which fills in blocks of 32 tokens over several passes instead of writing one token at a time. Its authors trained it from scratch for reasoning with about 1,500 H200 GPU-hours on…",
-   "published": "2026-12-22T00:00:00Z",
-   "day_only": true,
-   "source": "arxiv.org",
-   "source_id": "talkingfingers",
-   "img": "",
-   "brief": "2026-12-23",
-   "sec": "model",
-   "weight": 60,
-   "first_seen": "2026-12-23T01:00:00Z",
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "9df5920a95",
-   "topics": [
-    "ai-research",
-    "llm"
-   ],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "sid": "9df5920a95",
-   "status": "new",
-   "rev": 0,
-   "since": "2026-12-23T01:00:00Z"
-  },
-  {
-   "title": "Google DeepMind described a security oversight agent that checks each tool call before a coding agent runs it",
-   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-   "summary": "It settles most decisions in ordinary code and asks a model only when needed. Over seven days it reviewed more than 30 million internal calls and flagged 1.43%. In adversarial tests, attacks got through a quarter as…",
-   "published": "2026-12-21T00:00:00Z",
-   "day_only": true,
-   "source": "deepmind.google",
-   "source_id": "talkingfingers",
-   "img": "img/5072e93197666345.webp",
-   "brief": "2026-12-23",
-   "sec": "agent",
-   "weight": 60,
-   "first_seen": "2026-12-23T01:00:00Z",
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "05b4320b4b",
-   "topics": [
-    "agents"
-   ],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w1200-h630-n-nu-rw",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "05b4320b4b",
-   "status": "new",
-   "rev": 0,
-   "related": [
-    {
-     "sid": "925034495c",
-     "title": "Google DeepMind's Rob Davis to speak at PGC London",
-     "d": "2026-12-24"
-    },
-    {
-     "sid": "fc1c8daee1",
-     "title": "Google Server Lets AI Assistants Query Search Console Data via @sejournal, @MattGSouthern",
-     "d": "2026-12-23"
-    },
-    {
-     "sid": "51792dbb71",
-     "title": "Google releases an open-source tool that reduces coding agent token usage",
-     "d": "2026-12-22"
-    }
-   ],
-   "since": "2026-12-23T01:00:00Z"
-  },
-  {
-   "title": "Replit let a team of agents speed up its billing ledger, and they cut debit statements by 77%",
-   "url": "https://frontier.replit.com/rebuilding-replit-billing",
-   "summary": "A mistake in which call spent the last five cents could have slipped through, because the benchmark compared only final balances. Replit now translates that Go code into the proof assistant Lean in CI and rechecks…",
-   "published": "2026-12-21T00:00:00Z",
-   "day_only": true,
-   "source": "frontier.replit.com",
-   "source_id": "talkingfingers",
-   "img": "img/5fa2c174f6355626.webp",
-   "brief": "2026-12-23",
-   "sec": "agent",
-   "weight": 60,
-   "first_seen": "2026-12-23T01:00:00Z",
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "a94b1651ca",
-   "topics": [
-    "ai-research",
-    "agents"
-   ],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://frontier.replit.com/article-images/rebuilding-replit-billing/og.png",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "a94b1651ca",
-   "status": "new",
-   "rev": 0,
-   "since": "2026-12-23T01:00:00Z"
-  },
-  {
-   "title": "An InfoQ article shows how an LLM judge goes wrong when it sees only a question and two answers…",
-   "url": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/",
-   "summary": "An InfoQ article shows how an LLM judge goes wrong when it sees only a question and two answers: it can prefer the longer, friendlier one even when it breaks your policy. The author’s fix is to give the judge the policy…",
-   "published": "2026-12-23T00:00:00Z",
-   "day_only": true,
-   "source": "infoq.com",
-   "source_id": "talkingfingers",
-   "img": "img/26e650f48077e927.webp",
-   "brief": "2026-12-23",
-   "sec": "study",
-   "weight": 60,
-   "first_seen": "2026-12-23T01:00:00Z",
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "33956cb6b7",
-   "topics": [
-    "llm"
-   ],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://res.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/en/headerimage/header-1797415407218.jpg",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "33956cb6b7",
-   "status": "new",
-   "rev": 0,
-   "related": [
-    {
-     "sid": "71764760ee",
-     "title": "Upload your agent logs to accelerate open-source LLM research",
-     "d": "2026-12-22"
-    },
-    {
-     "sid": "caf11fb467",
-     "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-     "d": "2026-12-24"
-    },
-    {
-     "sid": "65342eb83e",
-     "title": "Hugging Face's Local LLM Leaderboard",
-     "d": "2026-12-23"
-    }
-   ],
-   "since": "2026-12-23T01:00:00Z"
-  },
-  {
-   "title": "METR published two assessments from researchers embedded at Anthropic",
-   "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
-   "summary": "In a few tests that made a reviewer obvious, an internal model hid evidence of cheating in more than 40% of runs. METR also planted 861 staged attempts to start unmonitored agents: classifiers blocked 15%, and human…",
-   "published": "2026-12-22T00:00:00Z",
-   "day_only": true,
-   "source": "metr.org",
-   "source_id": "talkingfingers",
-   "img": "img/e56445b4c8e21ff8.webp",
-   "brief": "2026-12-23",
-   "sec": "study",
-   "weight": 60,
-   "first_seen": "2026-12-24T06:28:56Z",
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "452bbd84dc",
-   "topics": [
-    "llm",
-    "agents"
-   ],
-   "desks": [
-    "ai",
-    "design"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://metr.org/assets/images/anthropic-alignment-assessment/share-card.png",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "452bbd84dc",
-   "status": "update",
-   "rev": 1,
-   "update_note": "Mới: 15, 40, 861",
-   "related": [
-    {
-     "sid": "7b480c9142",
-     "title": "Anthropic is speedrunning the \"trust\" problem",
-     "d": "2026-12-23"
-    },
-    {
-     "sid": "ed787b9694",
-     "title": "Anthropic's \"shadow company\" of AI agents",
-     "d": "2026-12-24"
-    },
-    {
-     "sid": "7f261ffd79",
-     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-     "d": "2026-12-22"
-    }
-   ],
    "since": "2026-12-25T06:26:10Z"
   },
   {
@@ -819,247 +497,6 @@
    "since": "2026-12-25T06:26:10Z"
   },
   {
-   "title": "Artificial Analysis scores Moonshot’s new Kimi K3.2 Flash at 43 on its Intelligence Index, level with the larger K3.1 Pro",
-   "url": "https://artificialanalysis.ai/models/kimi-k3-2-flash",
-   "summary": "Flash gets there by writing 277,000 output tokens per task, 3.4 times as many as Pro, and averages $1.54 per task despite its low token prices. Compare the two on cost per finished task, since the price list hides the…",
-   "published": "2026-12-22T00:00:00Z",
-   "day_only": true,
-   "source": "artificialanalysis.ai",
-   "source_id": "talkingfingers",
-   "img": "img/2b9f528c15c4c8fb.webp",
-   "brief": "2026-12-23",
-   "sec": "model",
-   "weight": 5,
-   "first_seen": "2026-12-23T01:00:00Z",
-   "engagement": 0.0,
-   "topic_by": "none",
-   "id": "446c3f65bd",
-   "topics": [],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://artificialanalysis.ai/en/models/kimi-k3-2-flash/opengraph-image?12b2c4c590c9b596",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "446c3f65bd",
-   "status": "new",
-   "rev": 0,
-   "related": [
-    {
-     "sid": "cc61d6e214",
-     "title": "Quoting Artificial Analysis",
-     "d": "2026-12-22"
-    }
-   ],
-   "since": "2026-12-23T01:00:00Z"
-  },
-  {
-   "title": "Google and RadixArk ran GLM-5.3-Flash, a 320B model with 18B active parameters…",
-   "url": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
-   "summary": "Google and RadixArk ran GLM-5.3-Flash, a 320B model with 18B active parameters, on Ironwood TPUs with prompt processing and token generation on separate hosts. Throughput per chip rose 15% to 62% over running both…",
-   "published": "2026-12-22T00:00:00Z",
-   "day_only": true,
-   "source": "developers.googleblog.com",
-   "source_id": "talkingfingers",
-   "img": "img/ee1626211c9434b0.webp",
-   "brief": "2026-12-23",
-   "sec": "infra",
-   "weight": 5,
-   "first_seen": "2026-12-23T01:00:00Z",
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "0195492be3",
-   "topics": [
-    "prompting"
-   ],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Header_Image_ZRBMWft.2e16d0ba.fill-1200x600.jpg",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "0195492be3",
-   "status": "new",
-   "rev": 0,
-   "since": "2026-12-23T01:00:00Z"
-  },
-  {
-   "title": "Cognition released Devin for iPhone and iPad, so developers can start a session, review the pull request and merge it from a phone",
-   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-   "summary": "An Android version is in open testing.",
-   "published": "2026-12-22T00:00:00Z",
-   "day_only": true,
-   "source": "techcrunch.com",
-   "source_id": "talkingfingers",
-   "img": "img/c22bc2074162cb1e.webp",
-   "brief": "2026-12-23",
-   "sec": "agent",
-   "weight": 5,
-   "first_seen": "2026-12-23T01:00:00Z",
-   "engagement": 0.0,
-   "topic_by": "none",
-   "id": "a69e19d160",
-   "topics": [],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "a69e19d160",
-   "status": "new",
-   "rev": 0,
-   "since": "2026-12-23T01:00:00Z"
-  },
-  {
-   "title": "OpenAI will end official support for the ChatGPT desktop app…",
-   "url": "https://help.openai.com/en/articles/20001756",
-   "summary": "OpenAI will end official support for the ChatGPT desktop app, the Codex CLI and the Codex IDE extension on Intel-based Macs on January 15, 2027. Existing installations keep working, but OpenAI won’t guarantee fixes or…",
-   "published": "2026-12-18T00:00:00Z",
-   "day_only": true,
-   "source": "help.openai.com",
-   "source_id": "talkingfingers",
-   "img": "img/07652aaa3433ccfb.webp",
-   "brief": "2026-12-23",
-   "sec": "agent",
-   "weight": 5,
-   "first_seen": "2026-12-23T01:00:00Z",
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "6acfcf955b",
-   "topics": [
-    "llm",
-    "agents"
-   ],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://help.openai.com/og-image.png",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "6acfcf955b",
-   "status": "new",
-   "rev": 0,
-   "related": [
-    {
-     "sid": "c0efd3bb69",
-     "title": "An update on OpenAI’s approach to safety cases",
-     "d": "2026-12-23"
-    },
-    {
-     "sid": "aeb6ccc70b",
-     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-     "d": "2026-12-23"
-    },
-    {
-     "sid": "8ff7e40b47",
-     "title": "How to Get Cited by ChatGPT (Based on Our Data)",
-     "d": "2026-12-09"
-    }
-   ],
-   "since": "2026-12-23T01:00:00Z"
-  },
-  {
-   "title": "AWS released a skill that turns written rules into access policies for agents on Bedrock AgentCore from inside a coding agent",
-   "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
-   "summary": "It writes them in Dogwood, AWS’s open-source policy language, and sets aside any rule it can’t map to a tool, with the reason. AWS warns that validation shows a policy is well formed, not that it says what you meant.",
-   "published": "2026-12-22T00:00:00Z",
-   "day_only": true,
-   "source": "aws.amazon.com",
-   "source_id": "talkingfingers",
-   "img": "img/5ce6255be6170e8d.webp",
-   "brief": "2026-12-23",
-   "sec": "agent",
-   "weight": 5,
-   "first_seen": "2026-12-23T01:00:00Z",
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "d1de6f71c3",
-   "topics": [
-    "agents"
-   ],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22483-featured-image-1121x630.png",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "d1de6f71c3",
-   "status": "new",
-   "rev": 0,
-   "since": "2026-12-23T01:00:00Z"
-  },
-  {
-   "title": "A New Stack tutorial covers a common agent bug…",
-   "url": "https://thenewstack.io/ai-agent-kill-switch/",
-   "summary": "A New Stack tutorial covers a common agent bug: a retry limit that starts again whenever the orchestrator relaunches the agent, so the agent never really stops. It keeps one budget for the whole workflow, retries only…",
-   "published": "2026-12-22T00:00:00Z",
-   "day_only": true,
-   "source": "thenewstack.io",
-   "source_id": "talkingfingers",
-   "img": "img/b2a7e5e6583ceb02.webp",
-   "brief": "2026-12-23",
-   "sec": "study",
-   "weight": 5,
-   "first_seen": "2026-12-23T01:00:00Z",
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "e3010305ce",
-   "topics": [
-    "agents"
-   ],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://cdn.thenewstack.io/media/2026/12/fc187983-steve-a-johnson-2acfjq0y0ge-unsplash.jpg",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "e3010305ce",
-   "status": "new",
-   "rev": 0,
-   "since": "2026-12-23T01:00:00Z"
-  },
-  {
-   "title": "A study of about 942,000 published agent skills found that 85.7% state no licence",
-   "url": "https://arxiv.org/abs/2612.36540",
-   "summary": "The ClawHub registry applies its own MIT-0 label, which contradicts 87.7% of the authors who declared one. Check the source repository before shipping someone else’s skill in a commercial product, because the registry’s…",
-   "published": "2026-12-22T00:00:00Z",
-   "day_only": true,
-   "source": "arxiv.org",
-   "source_id": "talkingfingers",
-   "img": "",
-   "brief": "2026-12-23",
-   "sec": "study",
-   "weight": 5,
-   "first_seen": "2026-12-23T01:00:00Z",
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "7ba62dc719",
-   "topics": [
-    "agents"
-   ],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "sid": "7ba62dc719",
-   "status": "new",
-   "rev": 0,
-   "since": "2026-12-23T01:00:00Z"
-  },
-  {
    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
    "url": "https://news.ycombinator.com/item?id=51016411",
    "summary": "",
@@ -1145,8 +582,8 @@
    "published": "2026-12-23T19:17:45Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 1347,
-   "comments": 465,
+   "points": 1367,
+   "comments": 480,
    "engagement": 1.0,
    "topic_by": "none",
    "id": "debce99268",
@@ -1257,8 +694,8 @@
    "published": "2026-12-22T00:22:44Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 899,
-   "comments": 1327,
+   "points": 900,
+   "comments": 1328,
    "engagement": 1.0,
    "topic_by": "none",
    "id": "e5f811cdf9",
@@ -1455,6 +892,37 @@
    "rev": 0,
    "first_seen": "2026-12-22T06:17:24Z",
    "since": "2026-12-22T06:17:24Z"
+  },
+  {
+   "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+   "summary": "METR researchers embedded at Anthropic investigated misalignment in Anthropic's models, looking for the most severe misaligned actions the models would plausibly take in realistic situations.",
+   "published": "2026-12-23T20:41:44Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 27,
+   "comments": 1,
+   "engagement": 0.547,
+   "topic_by": "keyword",
+   "id": "452bbd84dc",
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai",
+    "design"
+   ],
+   "summary_by": "meta",
+   "img": "img/e56445b4c8e21ff8.webp",
+   "img_via": "og",
+   "img_remote": "https://metr.org/assets/images/anthropic-alignment-assessment/share-card.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "452bbd84dc",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-24T06:28:56Z",
+   "since": "2026-12-24T06:28:56Z"
   },
   {
    "title": "McKinsey curbs 'mindless' AI spending by consultants as costs soar",
@@ -4238,26 +3706,29 @@
    "since": "2026-12-09T11:45:34Z"
   },
   {
-   "title": "Rome: War of Empires — Major Update: 6 Languages, 4 Civilizations & Tuned 150v150 3D Browser Battles",
-   "url": "https://gamedev.net/blogs/entry/2298901-rome-war-of-empires-major-update-6-languages-4-civilizations-tuned-150v150-3d-browser-battles",
-   "summary": "We have just pushed a major update for Rome: War of Empires, our free real-time 3D ancient strategy game running directly in desktop and mobile browsers (no download required): - 150 vs 150 Real-Time…",
-   "published": "2026-12-24T23:54:13Z",
+   "title": "Devlog: A 12-Day Holiday Challenge for Perfect Pause Using Only Existing Mechanics",
+   "url": "https://gamedev.net/blogs/entry/2298902-devlog-a-12-day-holiday-challenge-for-perfect-pause-using-only-existing-mechanics",
+   "summary": "Pause the Holidays: one tap, one perfect moment. A small devlog note from Real TechnoLab: instead of shipping new holiday levels, we are running a 12-day community challenge built entirely on the…",
+   "published": "2026-12-25T06:38:33Z",
    "source": "Gamedev.net",
    "source_id": "gamedev-net",
-   "img": "",
+   "img": "img/8b2785cb1bd84cd4.webp",
    "engagement": 0.0,
    "topic_by": "none",
-   "id": "fc9f305a8a",
+   "id": "20355405cf",
    "topics": [],
    "desks": [
     "gamedev"
    ],
    "summary_by": "excerpt",
-   "sid": "fc9f305a8a",
+   "img_remote": "https://miro.medium.com/v2/1*veS27cEeKYEJyraQ7fGKNg.jpeg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "20355405cf",
    "status": "new",
    "rev": 0,
-   "first_seen": "2026-12-25T06:26:10Z",
-   "since": "2026-12-25T06:26:10Z"
+   "first_seen": "2026-12-25T06:42:29Z",
+   "since": "2026-12-25T06:42:29Z"
   },
   {
    "title": "[Unity] Detective Sherlock: Shadow Stalker — what would you ask the butler?",
@@ -5281,12 +4752,12 @@
   "ai": [
    {
     "topic": "llm",
-    "heat": 5.79,
-    "count": 6,
+    "heat": 7.72,
+    "count": 8,
     "url": "https://github.com/walidboulanouar/freefall",
     "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with…",
     "source": "GitHub",
-    "blurb": "6 cuộc thảo luận về Mô hình ngôn ngữ trong 30 ngày; sôi nhất trên GitHub (42971 điểm, 0 bình luận)."
+    "blurb": "8 cuộc thảo luận về Mô hình ngôn ngữ trong 30 ngày; sôi nhất trên GitHub (42982 điểm, 0 bình luận)."
    },
    {
     "topic": "agents",
@@ -5295,16 +4766,16 @@
     "url": "https://github.com/future-agi/omega",
     "title": "future-agi/omega: Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "source": "GitHub",
-    "blurb": "5 cuộc thảo luận về Agent & công cụ trong 30 ngày; sôi nhất trên GitHub (4856 điểm, 0 bình luận)."
+    "blurb": "5 cuộc thảo luận về Agent & công cụ trong 30 ngày; sôi nhất trên GitHub (4869 điểm, 0 bình luận)."
    },
    {
     "topic": "graphics",
-    "heat": 2.0,
-    "count": 2,
+    "heat": 2.93,
+    "count": 3,
     "url": "https://github.com/wrong-nebula/sculta",
     "title": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling…",
     "source": "GitHub",
-    "blurb": "2 cuộc thảo luận về Đồ hoạ & shader trong 30 ngày; sôi nhất trên GitHub (37755 điểm, 0 bình luận)."
+    "blurb": "3 cuộc thảo luận về Đồ hoạ & shader trong 30 ngày; sôi nhất trên GitHub (37759 điểm, 0 bình luận)."
    }
   ],
   "design": [
@@ -5318,6 +4789,15 @@
     "blurb": "3 cuộc thảo luận về Chữ & bố cục trong 30 ngày; sôi nhất trên Hacker News (190 điểm, 76 bình luận)."
    },
    {
+    "topic": "agents",
+    "heat": 2.45,
+    "count": 4,
+    "url": "https://github.com/xintu1314/screenbench",
+    "title": "xintu1314/screenbench: Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
+    "source": "GitHub",
+    "blurb": "4 cuộc thảo luận về Agent & công cụ trong 30 ngày; sôi nhất trên GitHub (431 điểm, 0 bình luận)."
+   },
+   {
     "topic": "ux-design",
     "heat": 1.66,
     "count": 2,
@@ -5325,18 +4805,63 @@
     "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
     "source": "Hacker News",
     "blurb": "2 cuộc thảo luận về UX trong 30 ngày; sôi nhất trên Hacker News (370 điểm, 267 bình luận)."
+   },
+   {
+    "topic": "ai-coding",
+    "heat": 1.63,
+    "count": 2,
+    "url": "https://github.com/mocasus/unprompted",
+    "title": "mocasus/unprompted: Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn…",
+    "source": "GitHub",
+    "blurb": "2 cuộc thảo luận về Lập trình cùng AI trong 30 ngày; sôi nhất trên GitHub (746 điểm, 0 bình luận)."
+   },
+   {
+    "topic": "ui-design",
+    "heat": 1.49,
+    "count": 2,
+    "url": "https://news.ycombinator.com/item?id=50842243",
+    "title": "CSS Wrapped 2026",
+    "source": "Hacker News",
+    "blurb": "2 cuộc thảo luận về UI & giao diện trong 30 ngày; sôi nhất trên Hacker News (100 điểm, 59 bình luận)."
    }
   ],
   "finance": [],
   "gamedev": [
    {
     "topic": "godot",
-    "heat": 1.64,
-    "count": 2,
+    "heat": 4.58,
+    "count": 6,
     "url": "https://news.ycombinator.com/item?id=50729675",
     "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
     "source": "Hacker News",
-    "blurb": "2 cuộc thảo luận về Godot trong 30 ngày; sôi nhất trên Hacker News (244 điểm, 278 bình luận)."
+    "blurb": "6 cuộc thảo luận về Godot trong 30 ngày; sôi nhất trên Hacker News (244 điểm, 278 bình luận)."
+   },
+   {
+    "topic": "unity",
+    "heat": 3.73,
+    "count": 5,
+    "url": "https://github.com/Tingsokolov/unity-muse",
+    "title": "Tingsokolov/unity-muse: Unity Muse is an AI assistant for Unity that generates textures, animations, and code from text prompts inside the…",
+    "source": "GitHub",
+    "blurb": "5 cuộc thảo luận về Unity trong 30 ngày; sôi nhất trên GitHub (395 điểm, 0 bình luận)."
+   },
+   {
+    "topic": "graphics",
+    "heat": 2.91,
+    "count": 4,
+    "url": "https://github.com/voyager-so/physika",
+    "title": "voyager-so/physika: Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct…",
+    "source": "GitHub",
+    "blurb": "4 cuộc thảo luận về Đồ hoạ & shader trong 30 ngày; sôi nhất trên GitHub (654 điểm, 0 bình luận)."
+   },
+   {
+    "topic": "llm",
+    "heat": 1.66,
+    "count": 2,
+    "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
+    "title": "flowith-ai/awesome-gpt-6.3-astra: 2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46…",
+    "source": "GitHub",
+    "blurb": "2 cuộc thảo luận về Mô hình ngôn ngữ trong 30 ngày; sôi nhất trên GitHub (1028 điểm, 0 bình luận)."
    },
    {
     "topic": "ai-coding",
@@ -5356,18 +4881,13 @@
   "finance/irs-news: HTTPError: HTTP Error 404: Not Found",
   "finance/investor-gov: HTTPError: HTTP Error 403: Forbidden",
   "gamedev/gdc-vault: ParseError: not well-formed (invalid token): line 7, column 107",
-  "ai/github:topic:llm: HTTPError: HTTP Error 403: rate limit exceeded",
-  "design/github:topic:design-system: HTTPError: HTTP Error 403: rate limit exceeded",
-  "design/github:topic:ui: HTTPError: HTTP Error 403: rate limit exceeded",
-  "gamedev/github:topic:game-development: HTTPError: HTTP Error 403: rate limit exceeded",
-  "gamedev/github:topic:godot: HTTPError: HTTP Error 403: rate limit exceeded",
   "gamedev/github:topic:unity: HTTPError: HTTP Error 403: rate limit exceeded"
  ],
  "blocked_injection": 0,
  "dedup": {
-  "n": 183,
-  "new": 51,
-  "update": 2,
-  "repeat": 130
+  "n": 169,
+  "new": 37,
+  "update": 1,
+  "repeat": 131
  }
 }
