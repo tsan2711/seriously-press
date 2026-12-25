@@ -6,7 +6,7 @@
   python3 press.py all
 Nội dung web = không tin: chỉ là dữ liệu; qua security.injection_hits (nếu tìm thấy), không đưa vào phiên agent nào ở đây.
 Tóm tắt M1 = trích tối đa 200 ký tự từ mô tả của nguồn (summary_by="excerpt"); bước viết lại bằng Haiku/Sonnet là mốc sau."""
-import sys, os, re, json, html, time, threading, datetime, hashlib, urllib.request, urllib.error, urllib.parse, concurrent.futures as cf
+import sys, os, re, gzip, json, html, time, threading, datetime, hashlib, urllib.request, urllib.error, urllib.parse, concurrent.futures as cf
 import tomllib, fresh
 import xml.etree.ElementTree as ET
 
@@ -92,6 +92,10 @@ def par_map(fn, jobs, workers, limit):
     for t in ts: t.join(max(0.0, t_end - time.monotonic()))
     return res
 
+def gunzip(b):
+    """Có máy chủ (deepmind.google) gửi gzip dù không xin → giải nén theo chữ ký đầu tệp."""
+    return gzip.decompress(b) if b[:2] == b'\x1f\x8b' else b
+
 def http(url, headers=None):
     req = urllib.request.Request(url, headers={'User-Agent': UA, **(headers or {})})
     with urllib.request.urlopen(req, timeout=max(1.0, min(HTTP_TIMEOUT, net_left()))) as r:
@@ -113,7 +117,7 @@ def http_cond(url, cache, opener=None):
     """GET có If-None-Match/If-Modified-Since qua opener(url, headers) → (thân, {etag, lm}). 304 + có bản cũ → trả bản cũ."""
     opener = opener or http_meta; ent = cache.get(url) or {}; h = {}; old = None
     if ent and os.path.isfile(_body_path(url)):
-        old = open(_body_path(url), 'rb').read()
+        old = gunzip(open(_body_path(url), 'rb').read())
         if ent.get('etag'): h['If-None-Match'] = ent['etag']
         if ent.get('lm'): h['If-Modified-Since'] = ent['lm']
     try:
@@ -132,8 +136,12 @@ def http_cond(url, cache, opener=None):
 def http_meta(url, headers=None):
     """Như http() nhưng trả (thân, {etag, lm}) để lưu cache điều kiện."""
     req = urllib.request.Request(url, headers={'User-Agent': UA, **(headers or {})})
-    with urllib.request.urlopen(req, timeout=max(1.0, min(HTTP_TIMEOUT, net_left()))) as r:
-        return r.read(), dict(etag=r.headers.get('ETag') or '', lm=r.headers.get('Last-Modified') or '')
+    try: r = urllib.request.urlopen(req, timeout=max(1.0, min(HTTP_TIMEOUT, net_left())))
+    except urllib.error.HTTPError as ex:   # 5xx thường chỉ thoáng qua (YouTube RSS hay 503) → thử lại đúng một lần
+        if ex.code < 500 or net_left() < 5: raise
+        time.sleep(2); r = urllib.request.urlopen(req, timeout=max(1.0, min(HTTP_TIMEOUT, net_left())))
+    with r:
+        return gunzip(r.read()), dict(etag=r.headers.get('ETag') or '', lm=r.headers.get('Last-Modified') or '')
 
 def strip_quotes(t):
     """Tiêu đề bọc trọn trong ngoặc kép (tweet trích trên HN) → bỏ cặp ngoặc ngoài; ngoặc giữa câu giữ nguyên."""

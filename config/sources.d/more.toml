@@ -4,10 +4,10 @@
 # ---- gamedev ----
 [[feed]]
 desk = "gamedev"
-id = "gamedev-net"
-name = "Gamedev.net"
-url = "https://www.gamedev.net/rss/"
-# lý do: cộng đồng lập trình game lâu đời, bài kỹ thuật
+id = "gamefromscratch"
+name = "GameFromScratch"
+url = "https://gamefromscratch.com/feed/"
+# lý do: engine và công cụ làm game (12-25: thay gamedev.net, chặn 403)
 [[feed]]
 desk = "gamedev"
 id = "eighty-lv"
@@ -18,8 +18,8 @@ url = "https://80.lv/feed/"
 desk = "gamedev"
 id = "gdc-vault"
 name = "GDC"
-url = "https://gdcvault.com/rss"
-# lý do: bài giảng GDC chính chủ
+url = "https://www.youtube.com/feeds/videos.xml?channel_id=UC0JB7TSe49lg56u6qH8y_MQ"
+# lý do: bài giảng GDC chính chủ (12-25: RSS của gdcvault.com đã bỏ → kênh YouTube chính thức)
 
 # ---- design ----
 [[feed]]
@@ -48,12 +48,7 @@ url = "https://www.a11yproject.com/feed/feed.xml"
 # lý do: chuẩn thực hành khả năng tiếp cận
 
 # ---- ai ----
-[[feed]]
-desk = "ai"
-id = "anthropic-news"
-name = "Anthropic"
-url = "https://www.anthropic.com/rss.xml"
-# lý do: thông báo mô hình/nghiên cứu chính chủ
+# 12-25: bỏ anthropic-news, trang Anthropic không có RSS (404); tin của họ vào qua Talking Fingers và Simon Willison
 [[feed]]
 desk = "ai"
 id = "openai-news"
@@ -94,16 +89,16 @@ url = "https://awealthofcommonsense.com/feed/"
 # lý do: đầu tư dựa bằng chứng
 [[feed]]
 desk = "finance"
-id = "irs-news"
-name = "IRS Newsroom"
-url = "https://www.irs.gov/newsroom/rss-feeds"
-# lý do: nguồn thuế chính thức
+id = "ftc-consumer"
+name = "FTC"
+url = "https://www.ftc.gov/feeds/press-release-consumer-protection.xml"
+# lý do: cơ quan bảo vệ người tiêu dùng, lừa đảo và phí ẩn (12-25: thay IRS, không còn RSS)
 [[feed]]
 desk = "finance"
-id = "investor-gov"
-name = "Investor.gov"
-url = "https://www.investor.gov/news-alerts/feed"
-# lý do: cơ quan SEC, cảnh báo nhà đầu tư
+id = "sec-press"
+name = "SEC"
+url = "https://www.sec.gov/news/pressreleases.rss"
+# lý do: thông cáo chính thức của SEC (12-25: thay Investor.gov cùng cơ quan, chặn 403)
 
 # ---- marketing ----
 [[feed]]
@@ -128,7 +123,7 @@ url = "https://mobilegamer.biz/feed/"
 desk = "marketing"
 id = "pocketgamer-biz"
 name = "PocketGamer.biz"
-url = "https://www.pocketgamer.biz/rss/"
+url = "https://www.pocketgamer.biz/index.rss"
 # lý do: kinh doanh game mobile
 [[feed]]
 desk = "marketing"

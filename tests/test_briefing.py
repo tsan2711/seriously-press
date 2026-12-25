@@ -13,8 +13,17 @@ raw = '<rss xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel>' 
 a = B.parse(raw, "2026-01-10"); t = {x["title"][:10]: x for x in a}; g = t.get("Beta fixes", {}); r = t.get("Acme ships", {}); o = t.get("Older stor", {})
 T = tempfile.mkdtemp(); k = [dict(x, id=x["title"][:5], topics=[], desks=["ai"]) for x in a]; w1 = daily.save(T, k, "2026-01-10"); w2 = daily.save(T, [dict(x, title="Đổi") for x in k], "2026-01-10")
 d10, d09 = daily.load(T, "2026-01-10"), daily.load(T, "2026-01-09")
+import gzip, urllib.error, io
+calls = []
+def flaky(req, timeout=0):
+    calls.append(1)
+    if len(calls) == 1: raise urllib.error.HTTPError("u", 503, "tạm", {}, None)
+    x = io.BytesIO(gzip.compress(b"<rss/>")); x.headers = {}; return x
+_o, _s = press.urllib.request.urlopen, press.time.sleep; press.urllib.request.urlopen, press.time.sleep = flaky, lambda n: None
+try: net = press.http_meta("https://x.example/")[0]
+finally: press.urllib.request.urlopen, press.time.sleep = _o, _s
 bad = 0
-for ok, m in ((w1 == ["2026-01-09", "2026-01-10"] and {x["brief"] for x in d10} == {"2026-01-10"} and {x["brief"] for x in d09} == {"2026-01-09"}, "kho: mỗi ngày một tệp, không lẫn ngày"), (w2 == ["2026-01-10"] and d09[0]["title"] != "Đổi", "kho: ngày cũ giữ nguyên, chỉ ghi lại ngày mới nhất"),
+for ok, m in ((net == b"<rss/>" and len(calls) == 2, "tải: 503 thử lại một lần, gzip không xin vẫn đọc được"), (w1 == ["2026-01-09", "2026-01-10"] and {x["brief"] for x in d10} == {"2026-01-10"} and {x["brief"] for x in d09} == {"2026-01-09"}, "kho: mỗi ngày một tệp, không lẫn ngày"), (w2 == ["2026-01-10"] and d09[0]["title"] != "Đổi", "kho: ngày cũ giữ nguyên, chỉ ghi lại ngày mới nhất"),
     (len(a) == 3, f"3 bài (bỏ Watch list, tổng kết tuần, bài không link, bản quá {B.KEEP_DAYS} ngày): {len(a)}"),
     (g.get("weight") == 999 and r.get("weight") != 999, "tin lên tít của bản tin = tin chính"), (g.get("url") == "https://www.beta.example/p?a=1&b=2" and g.get("source") == "beta.example", "link + tên miền là nguồn gốc"),
     (r.get("title", "").startswith("Acme ships Rocket’s new engine") and r["title"].endswith("…") and len(r["title"]) <= B.TITLE_MAX + 1, "tiêu đề cắt có …"), (all(len(x["summary"]) <= B.SUM_MAX + 1 for x in a), f"trích ≤{B.SUM_MAX} ký tự"),
