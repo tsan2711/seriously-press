@@ -1,0 +1,300 @@
+{
+ "date": "2026-12-25",
+ "articles": [
+  {
+   "id": "0466966cb3",
+   "sid": "0466966cb3",
+   "rev": 0,
+   "title": "An attacker uploaded nine malicious versions of AdalFlow, a Python framework for building LLM apps, to PyPI in under two hours",
+   "url": "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
+   "summary": "Importing any version from 1.1.5 to 1.1.13 downloads code that steals AI provider keys, cloud credentials, SSH keys and browser data, and can run the attacker’s commands. It also installs itself so that it survives…",
+   "published": "2026-12-24T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-25",
+   "sec": "agent",
+   "weight": 999,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-25T14:50:52Z",
+   "since": "2026-12-25T14:50:52Z",
+   "img": "https://opengraph.githubassets.com/2eaee45454ac21f16e6ba32d81a832484f20f3f979ef75edf0ee216ad7456b1d/SylphAI-Inc/AdalFlow/issues/532",
+   "img_via": "og"
+  },
+  {
+   "id": "634cdff1e0",
+   "sid": "634cdff1e0",
+   "rev": 0,
+   "title": "Mathematicians told The Verge that Claude Opus 5.6 turns away ordinary research questions as a cryptography risk",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "summary": "An ETH Zurich researcher said it refused half the questions in a preliminary run of the MathArena benchmark. Anthropic says the safeguards will trigger on most work in number theory, complexity theory and quantum…",
+   "published": "2026-12-23T00:00:00Z",
+   "day_only": true,
+   "source": "theverge.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-25",
+   "sec": "model",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "ai-research"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-25T14:50:52Z",
+   "since": "2026-12-25T14:50:52Z",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "img_via": "og"
+  },
+  {
+   "id": "b3d64ec55e",
+   "sid": "b3d64ec55e",
+   "rev": 0,
+   "title": "Fermion Research released Neutrino-2, a 26B reasoning model squeezed into 4.8 GB",
+   "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+   "summary": "It is a compressed version of Thinking Machines’ Inkling-2-Mini. By Fermion’s own tests it runs at 102 tokens per second on a 16 GB M5 MacBook Air and keeps 98.8% of the original’s average score, though GPQA-Diamond…",
+   "published": "2026-12-24T00:00:00Z",
+   "day_only": true,
+   "source": "huggingface.co",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-25",
+   "sec": "infra",
+   "weight": 60,
+   "topics": [
+    "ai-research"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-25T14:50:52Z",
+   "since": "2026-12-25T14:50:52Z",
+   "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/FermionResearch/Neutrino-2.png",
+   "img_via": "host"
+  },
+  {
+   "id": "42dc704972",
+   "sid": "42dc704972",
+   "rev": 0,
+   "title": "Researchers turned Qwen3-0.6B into a diffusion language model that writes a block of tokens at once and decides how many to keep",
+   "url": "https://arxiv.org/abs/2612.40371",
+   "summary": "It scored 52.4% on HumanEval, against 50.6% for the same model fine-tuned the usual way, and 78.9% against 78.0% on the GSM8K math test. The abstract mentions no weights release. Those are narrow leads at a very small…",
+   "published": "2026-12-24T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-25",
+   "sec": "model",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "prompting",
+    "ai-research"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-25T14:50:52Z",
+   "since": "2026-12-25T14:50:52Z"
+  },
+  {
+   "id": "e1310777d7",
+   "sid": "e1310777d7",
+   "rev": 0,
+   "title": "Vercel’s skills.sh directory still showed three passing security audits for an agent skill almost five hours after malware was…",
+   "url": "https://venturebeat.com/ai/vercel-still-showed-three-passing-security-audits-for-an-ai-agent-skill-nearly-five-hours-after-malware-was-added",
+   "summary": "Vercel’s skills.sh directory still showed three passing security audits for an agent skill almost five hours after malware was added to it. The installer fetches the current GitHub version, not the audited one. The…",
+   "published": "2026-12-23T00:00:00Z",
+   "day_only": true,
+   "source": "venturebeat.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-25",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-25T14:50:52Z",
+   "since": "2026-12-25T14:50:52Z"
+  },
+  {
+   "id": "030bc2c4c8",
+   "sid": "030bc2c4c8",
+   "rev": 0,
+   "title": "The to-do app Things added MCP support in public beta for all its users, with two servers that grant different access",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "summary": "The Mac server gives an assistant full access to your lists. The cloud server, which also works from phones, lets ChatGPT, Claude and Grok add tasks but not read existing ones. Both are off by default. An add-only…",
+   "published": "2026-12-22T00:00:00Z",
+   "day_only": true,
+   "source": "techcrunch.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-25",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-25T14:50:52Z",
+   "since": "2026-12-25T14:50:52Z",
+   "img": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
+   "img_via": "og"
+  },
+  {
+   "id": "1c81d5727b",
+   "sid": "1c81d5727b",
+   "rev": 0,
+   "title": "Written specs drift out of date even in projects built around them",
+   "url": "https://arxiv.org/abs/2612.40537",
+   "summary": "A study of 257 repositories using OpenSpec had three LLMs check test edits made after a spec was written, and they flagged 10.1% as contradicting it in Python and TypeScript. A manual check suggests about 61% of those…",
+   "published": "2026-12-24T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-25",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-25T14:50:52Z",
+   "since": "2026-12-25T14:50:52Z"
+  },
+  {
+   "id": "e7f2b2968b",
+   "sid": "e7f2b2968b",
+   "rev": 0,
+   "title": "Letta tested whether a stronger model’s notes can help a cheaper agent",
+   "url": "https://thenewstack.io/letta-frontiermemory-kimi-benchmark/",
+   "summary": "Kimi K3.1 Pro passed 3 of 45 trials, with or without transcripts from 800 earlier sessions. With memories that Claude Opus 5.6 wrote from those transcripts, it passed 35 of 45. Notes written by Gemini got it to 26, at…",
+   "published": "2026-12-24T00:00:00Z",
+   "day_only": true,
+   "source": "thenewstack.io",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-25",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-25T14:50:52Z",
+   "since": "2026-12-25T14:50:52Z",
+   "img": "https://cdn.thenewstack.io/media/2026/12/c826d2a4-bhautik-patel-cfsjuub_q-y-unsplash-scaled.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "b68e38d59d",
+   "sid": "b68e38d59d",
+   "rev": 0,
+   "title": "A new benchmark, RSIBench, asks seven models to improve the software around them, such as prompts and tools…",
+   "url": "https://arxiv.org/abs/2612.41450",
+   "summary": "A new benchmark, RSIBench, asks seven models to improve the software around them, such as prompts and tools, while the model stays fixed. Claude Opus 5 gained 8.33 points on tasks it hadn’t seen, while GPT-5.5 gained…",
+   "published": "2026-12-24T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-25",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "prompting",
+    "ai-research"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-25T14:50:52Z",
+   "since": "2026-12-25T14:50:52Z"
+  },
+  {
+   "id": "5fd8303f08",
+   "sid": "5fd8303f08",
+   "rev": 0,
+   "title": "GitHub Copilot for JetBrains can now run automations on a cron schedule…",
+   "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+   "summary": "GitHub Copilot for JetBrains can now run automations on a cron schedule, and it shows a form in chat when an MCP server asks for input during a tool call.",
+   "published": "2026-12-24T00:00:00Z",
+   "day_only": true,
+   "source": "blog.github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-25",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-25T14:50:52Z",
+   "since": "2026-12-25T14:50:52Z",
+   "img": "https://blog.github.com/media/changelog/automations-cron-trigger-and-more-in-copilot-for-jetbrains/header.png",
+   "img_via": "og"
+  },
+  {
+   "id": "1434ef974e",
+   "sid": "1434ef974e",
+   "rev": 0,
+   "title": "Two agent add-ons can each pass a security review and still cause harm together",
+   "url": "https://arxiv.org/abs/2612.41397",
+   "summary": "Researchers split attacks across pairs of skills, memory files and MCP tools, and 50.8% of runs succeeded on a model not used to build them. Both halves of every pair got past the detectors made for their type…",
+   "published": "2026-12-24T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-25",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-25T14:50:52Z",
+   "since": "2026-12-25T14:50:52Z"
+  },
+  {
+   "id": "e2c0ff4a88",
+   "sid": "e2c0ff4a88",
+   "rev": 0,
+   "title": "Deleting a fact from an agent’s memory may not remove it",
+   "url": "https://arxiv.org/abs/2612.41075",
+   "summary": "In tests on 200 fictional users, clearing the entry and everything derived from it worked when nothing else hinted at the fact. If one remaining entry named a famous landmark near the user’s home, a model still guessed…",
+   "published": "2026-12-24T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-25",
+   "sec": "study",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-25T14:50:52Z",
+   "since": "2026-12-25T14:50:52Z"
+  }
+ ]
+}
