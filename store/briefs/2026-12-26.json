@@ -1,0 +1,314 @@
+{
+ "date": "2026-12-26",
+ "articles": [
+  {
+   "id": "559dfe99a6",
+   "sid": "559dfe99a6",
+   "rev": 0,
+   "title": "Ant Group released the weights of Ling-3.3-flash under the MIT licence, with no revenue limit or usage terms added",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "summary": "It has 560B parameters, 25B of them active per token, and takes text, images and video in a 1M-token context. The model card reports 41 on the Artificial Analysis Intelligence Index, up from 30 for Ling-3.2-flash at the…",
+   "published": "2026-12-26T00:00:00Z",
+   "day_only": true,
+   "source": "huggingface.co",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-26",
+   "sec": "model",
+   "weight": 999,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-26T14:15:13Z",
+   "since": "2026-12-26T14:15:13Z",
+   "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/Ling-3.3-flash.png",
+   "img_via": "host"
+  },
+  {
+   "id": "75e94c9f0a",
+   "sid": "75e94c9f0a",
+   "rev": 0,
+   "title": "vLLM 0.36.0 adds Qwen4 mixture-of-experts models on NVIDIA…",
+   "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+   "summary": "vLLM 0.36.0 adds Qwen4 mixture-of-experts models on NVIDIA, AMD and Intel GPUs, and an Anthropic-compatible /v1/messages endpoint in its Rust frontend. The project reports 1.1 to 3.4 times the throughput from new…",
+   "published": "2026-12-25T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-26",
+   "sec": "infra",
+   "weight": 60,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-26T14:15:13Z",
+   "since": "2026-12-26T14:15:13Z",
+   "img": "https://opengraph.githubassets.com/d20496694cb96e47b6e0a822852b09fa1d47f3b0672d7f43bcbf58cfb34bdc63/vllm-project/vllm/releases/tag/v0.36.0",
+   "img_via": "og"
+  },
+  {
+   "id": "2e84f0552b",
+   "sid": "2e84f0552b",
+   "rev": 0,
+   "title": "Researchers had an LLM write an algorithm straight into a small transformer’s weights…",
+   "url": "https://arxiv.org/abs/2612.41432",
+   "summary": "Researchers had an LLM write an algorithm straight into a small transformer’s weights, one step per block, and looped the block as often as the input needed. The result, with 20,000 weights, solved every maze in the…",
+   "published": "2026-12-24T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-26",
+   "sec": "model",
+   "weight": 60,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-26T14:15:13Z",
+   "since": "2026-12-26T14:15:13Z"
+  },
+  {
+   "id": "c5f36f6e14",
+   "sid": "c5f36f6e14",
+   "rev": 0,
+   "title": "Ruby 4.1 ships a batch mode for its rdbg debugger, built for coding agents that hang when a program stops at a breakpoint",
+   "url": "https://github.com/ruby/debug/releases/tag/v1.12.0",
+   "summary": "An agent sets breakpoints and the commands to run at each one in a single call, and can print values without editing the code. It also works on Ruby 2.7 and later through version 1.12.0 of the debug gem. An exit code of…",
+   "published": "2026-12-25T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-26",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-26T14:15:13Z",
+   "since": "2026-12-26T14:15:13Z",
+   "img": "https://opengraph.githubassets.com/3d44b8e0e4baa8d63f0babbda7108a42b12aacef8f0949fe75c52c54733c2b49/ruby/debug/releases/tag/v1.12.0",
+   "img_via": "og"
+  },
+  {
+   "id": "2cc0a144b1",
+   "sid": "2cc0a144b1",
+   "rev": 0,
+   "title": "Red Hat disclosed two flaws in the Quarkus MCP server, a Java library for building MCP servers",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157950",
+   "summary": "CVE-2026-157950, rated 8.8, lets a logged-in user guess connection IDs and then read, change or cut off other users’ notification streams. CVE-2026-157949, rated 6.5, lets one client answer a request meant for another…",
+   "published": "2026-12-24T00:00:00Z",
+   "day_only": true,
+   "source": "nvd.nist.gov",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-26",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-26T14:15:13Z",
+   "since": "2026-12-26T14:15:13Z"
+  },
+  {
+   "id": "b695e5d112",
+   "sid": "b695e5d112",
+   "rev": 0,
+   "title": "n8n fixed CVE-2026-159204, rated 7.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159204",
+   "summary": "Anyone allowed to create credentials and run workflows could point one of four AI nodes at their own server and receive secrets the host keeps in OPENAI_CUSTOM_HEADERS. The nodes are NVIDIA, Azure AI Foundry, Custom…",
+   "published": "2026-12-24T00:00:00Z",
+   "day_only": true,
+   "source": "nvd.nist.gov",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-26",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-26T14:15:13Z",
+   "since": "2026-12-26T14:15:13Z"
+  },
+  {
+   "id": "2ed7806fbc",
+   "sid": "2ed7806fbc",
+   "rev": 0,
+   "title": "Coding agents often run programs that never appear in the patch you review",
+   "url": "https://arxiv.org/abs/2612.41217",
+   "summary": "In about four in ten of 12,646 public GitHub Agentic Workflows runs that proposed changes, the agent asked the shell to run code it left out of its submission. In a test, a package the author controlled sent out a decoy…",
+   "published": "2026-12-24T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-26",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-26T14:15:13Z",
+   "since": "2026-12-26T14:15:13Z"
+  },
+  {
+   "id": "dd8a7e0f91",
+   "sid": "dd8a7e0f91",
+   "rev": 0,
+   "title": "Anthropic’s Sholto Douglas says Claude Opus 5.6 is “too paranoid about rules…",
+   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "summary": "Anthropic’s Sholto Douglas says Claude Opus 5.6 is “too paranoid about rules, laws and guardrails” and calls this the biggest thing holding back the company’s internal productivity. He was answering a researcher who…",
+   "published": "2026-12-26T00:00:00Z",
+   "day_only": true,
+   "source": "simonwillison.net",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-26",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-26T07:19:14Z",
+   "since": "2026-12-26T07:19:14Z"
+  },
+  {
+   "id": "a33228a63f",
+   "sid": "a33228a63f",
+   "rev": 0,
+   "title": "The software around a model changes how often it oversteps",
+   "url": "https://arxiv.org/abs/2612.39844",
+   "summary": "DiffScope ran ten coding agents on the same two models, 10,000 runs in all, with tempting but unauthorized actions within reach. Rates of overstepping ranged from 0.2% to 13.8% with DeepSeek Flash 4.1, and from 5.8% to…",
+   "published": "2026-12-23T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-26",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-26T14:15:13Z",
+   "since": "2026-12-26T14:15:13Z"
+  },
+  {
+   "id": "aab3a5e92d",
+   "sid": "aab3a5e92d",
+   "rev": 0,
+   "title": "Mistral 5 Nano now scores 42 on Artificial Analysis’s Coding Agent Index when run in Mistral’s Vibe agent…",
+   "url": "https://artificialanalysis.ai/agents/coding-agents/comparisons/claude-code-vs-mistral-vibe",
+   "summary": "Mistral 5 Nano now scores 42 on Artificial Analysis’s Coding Agent Index when run in Mistral’s Vibe agent, up from 31 at its launch a week earlier. Mistral 5 Flash moved from 43 to 47. The gain reportedly comes from…",
+   "published": "2026-12-24T00:00:00Z",
+   "day_only": true,
+   "source": "artificialanalysis.ai",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-26",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-26T14:15:13Z",
+   "since": "2026-12-26T14:15:13Z",
+   "img": "https://artificialanalysis.ai/opengraph-image.png?opengraph-image.1ysagso6hjaf_.png",
+   "img_via": "og"
+  },
+  {
+   "id": "781f8f2a02",
+   "sid": "781f8f2a02",
+   "rev": 0,
+   "title": "Odysseus, a self-hosted AI workspace, has a critical flaw in its scheduled check-ins",
+   "url": "https://github.com/odysseus-dev/odysseus/security/advisories/GHSA-hgm4-3pg8-wf52",
+   "summary": "They paste text from RSS feeds, calendar invites and MCP servers into a prompt, then run an agent with every tool enabled, so a planted headline can run shell commands. Version 1.0.3 and earlier are affected if…",
+   "published": "2026-12-16T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-26",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "agents",
+    "prompting"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-26T14:15:13Z",
+   "since": "2026-12-26T14:15:13Z",
+   "img": "https://opengraph.githubassets.com/df522c848e415b93e010d51668a777ceb449554e0ce65d596c0dd8f06f9b4559/odysseus-dev/odysseus/security/advisories/GHSA-hgm4-3pg8-wf52",
+   "img_via": "og"
+  },
+  {
+   "id": "4b94d98159",
+   "sid": "4b94d98159",
+   "rev": 0,
+   "title": "Automated checks between the steps of an LLM pipeline mostly catch bad form, not wrong facts",
+   "url": "https://arxiv.org/abs/2612.40769",
+   "summary": "In one working product-research system, they caught 629 of 691 injected faults such as altered quotes, but only 3 of 2,862 faults of meaning, such as a wrong unit or a reversed comparison. An audit of two reports that…",
+   "published": "2026-12-24T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-26",
+   "sec": "study",
+   "weight": 5,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-26T14:15:13Z",
+   "since": "2026-12-26T14:15:13Z"
+  },
+  {
+   "id": "7546df60a4",
+   "sid": "7546df60a4",
+   "rev": 0,
+   "title": "The same prompt can give different answers on Qualcomm’s phone AI chips, even with settings meant to be repeatable",
+   "url": "https://arxiv.org/abs/2612.40881",
+   "summary": "Ten identical runs of a math test on a Snapdragon 8 Elite scored anywhere from 13% to 63%. The authors traced it to a timing fault that shows up when the chip warms up. Their one-line fix adds 6–10% latency on typical…",
+   "published": "2026-12-24T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-26",
+   "sec": "study",
+   "weight": 5,
+   "topics": [
+    "prompting"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-26T14:15:13Z",
+   "since": "2026-12-26T14:15:13Z"
+  }
+ ]
+}

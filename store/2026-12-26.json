@@ -1,210 +1,52 @@
 {
  "date": "2026-12-26",
- "generated": "2026-12-26T07:19:14Z",
+ "generated": "2026-12-26T14:15:13Z",
  "articles": [
   {
-   "title": "An attacker uploaded nine malicious versions of AdalFlow, a Python framework for building LLM apps, to PyPI in under two hours",
-   "url": "https://github.com/SylphAI-Inc/AdalFlow/issues/532",
-   "summary": "Importing any version from 1.1.5 to 1.1.13 downloads code that steals AI provider keys, cloud credentials, SSH keys and browser data, and can run the attacker’s commands. It also installs itself so that it survives…",
-   "published": "2026-12-24T00:00:00Z",
-   "day_only": true,
-   "source": "github.com",
-   "source_id": "talkingfingers",
-   "img": "img/3bc694effa035329.webp",
-   "brief": "2026-12-25",
-   "sec": "agent",
-   "weight": 999,
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "0466966cb3",
-   "topics": [
-    "llm"
-   ],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://opengraph.githubassets.com/2eaee45454ac21f16e6ba32d81a832484f20f3f979ef75edf0ee216ad7456b1d/SylphAI-Inc/AdalFlow/issues/532",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "0466966cb3",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2026-12-25T14:50:52Z",
-   "since": "2026-12-25T14:50:52Z"
-  },
-  {
-   "title": "Mathematicians told The Verge that Claude Opus 5.6 turns away ordinary research questions as a cryptography risk",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-   "summary": "An ETH Zurich researcher said it refused half the questions in a preliminary run of the MathArena benchmark. Anthropic says the safeguards will trigger on most work in number theory, complexity theory and quantum…",
-   "published": "2026-12-23T00:00:00Z",
-   "day_only": true,
-   "source": "theverge.com",
-   "source_id": "talkingfingers",
-   "img": "img/f23c48a048b2395b.webp",
-   "brief": "2026-12-25",
-   "sec": "model",
-   "weight": 60,
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "634cdff1e0",
-   "topics": [
-    "llm",
-    "ai-research"
-   ],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "634cdff1e0",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2026-12-25T14:50:52Z",
-   "since": "2026-12-25T14:50:52Z"
-  },
-  {
-   "title": "Fermion Research released Neutrino-2, a 26B reasoning model squeezed into 4.8 GB",
-   "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-   "summary": "It is a compressed version of Thinking Machines’ Inkling-2-Mini. By Fermion’s own tests it runs at 102 tokens per second on a 16 GB M5 MacBook Air and keeps 98.8% of the original’s average score, though GPQA-Diamond…",
-   "published": "2026-12-24T00:00:00Z",
+   "title": "Ant Group released the weights of Ling-3.3-flash under the MIT licence, with no revenue limit or usage terms added",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "summary": "It has 560B parameters, 25B of them active per token, and takes text, images and video in a 1M-token context. The model card reports 41 on the Artificial Analysis Intelligence Index, up from 30 for Ling-3.2-flash at the…",
+   "published": "2026-12-26T00:00:00Z",
    "day_only": true,
    "source": "huggingface.co",
    "source_id": "talkingfingers",
-   "img": "img/dfaec16fe920e89b.webp",
-   "brief": "2026-12-25",
-   "sec": "infra",
-   "weight": 60,
+   "img": "img/0dd0040f7c0999fd.webp",
+   "brief": "2026-12-26",
+   "sec": "model",
+   "weight": 999,
    "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "b3d64ec55e",
-   "topics": [
-    "ai-research"
-   ],
+   "topic_by": "none",
+   "id": "559dfe99a6",
+   "topics": [],
    "desks": [
     "ai"
    ],
    "summary_by": "excerpt",
    "img_via": "host",
-   "img_remote": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/FermionResearch/Neutrino-2.png",
+   "img_remote": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/Ling-3.3-flash.png",
    "img_w": 640,
    "img_h": 360,
-   "sid": "b3d64ec55e",
-   "status": "repeat",
+   "sid": "559dfe99a6",
+   "status": "new",
    "rev": 0,
-   "first_seen": "2026-12-25T14:50:52Z",
-   "since": "2026-12-25T14:50:52Z"
+   "first_seen": "2026-12-26T14:15:13Z",
+   "since": "2026-12-26T14:15:13Z"
   },
   {
-   "title": "Researchers turned Qwen3-0.6B into a diffusion language model that writes a block of tokens at once and decides how many to keep",
-   "url": "https://arxiv.org/abs/2612.40371",
-   "summary": "It scored 52.4% on HumanEval, against 50.6% for the same model fine-tuned the usual way, and 78.9% against 78.0% on the GSM8K math test. The abstract mentions no weights release. Those are narrow leads at a very small…",
-   "published": "2026-12-24T00:00:00Z",
+   "title": "vLLM 0.36.0 adds Qwen4 mixture-of-experts models on NVIDIA…",
+   "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+   "summary": "vLLM 0.36.0 adds Qwen4 mixture-of-experts models on NVIDIA, AMD and Intel GPUs, and an Anthropic-compatible /v1/messages endpoint in its Rust frontend. The project reports 1.1 to 3.4 times the throughput from new…",
+   "published": "2026-12-25T00:00:00Z",
    "day_only": true,
-   "source": "arxiv.org",
+   "source": "github.com",
    "source_id": "talkingfingers",
-   "img": "",
-   "brief": "2026-12-25",
-   "sec": "model",
+   "img": "img/5b441f41c881e72d.webp",
+   "brief": "2026-12-26",
+   "sec": "infra",
    "weight": 60,
    "engagement": 0.0,
    "topic_by": "keyword",
-   "id": "42dc704972",
-   "topics": [
-    "llm",
-    "prompting",
-    "ai-research"
-   ],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "sid": "42dc704972",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2026-12-25T14:50:52Z",
-   "since": "2026-12-25T14:50:52Z"
-  },
-  {
-   "title": "Vercel’s skills.sh directory still showed three passing security audits for an agent skill almost five hours after malware was…",
-   "url": "https://venturebeat.com/ai/vercel-still-showed-three-passing-security-audits-for-an-ai-agent-skill-nearly-five-hours-after-malware-was-added",
-   "summary": "Vercel’s skills.sh directory still showed three passing security audits for an agent skill almost five hours after malware was added to it. The installer fetches the current GitHub version, not the audited one. The…",
-   "published": "2026-12-23T00:00:00Z",
-   "day_only": true,
-   "source": "venturebeat.com",
-   "source_id": "talkingfingers",
-   "img": "",
-   "brief": "2026-12-25",
-   "sec": "agent",
-   "weight": 60,
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "e1310777d7",
-   "topics": [
-    "agents"
-   ],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "sid": "e1310777d7",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2026-12-25T14:50:52Z",
-   "since": "2026-12-25T14:50:52Z"
-  },
-  {
-   "title": "The to-do app Things added MCP support in public beta for all its users, with two servers that grant different access",
-   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-   "summary": "The Mac server gives an assistant full access to your lists. The cloud server, which also works from phones, lets ChatGPT, Claude and Grok add tasks but not read existing ones. Both are off by default. An add-only…",
-   "published": "2026-12-22T00:00:00Z",
-   "day_only": true,
-   "source": "techcrunch.com",
-   "source_id": "talkingfingers",
-   "img": "img/415dd9d6f0955e86.webp",
-   "brief": "2026-12-25",
-   "sec": "agent",
-   "weight": 60,
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "030bc2c4c8",
-   "topics": [
-    "llm",
-    "agents"
-   ],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "030bc2c4c8",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2026-12-25T14:50:52Z",
-   "since": "2026-12-25T14:50:52Z"
-  },
-  {
-   "title": "Written specs drift out of date even in projects built around them",
-   "url": "https://arxiv.org/abs/2612.40537",
-   "summary": "A study of 257 repositories using OpenSpec had three LLMs check test edits made after a spec was written, and they flagged 10.1% as contradicting it in Python and TypeScript. A manual check suggests about 61% of those…",
-   "published": "2026-12-24T00:00:00Z",
-   "day_only": true,
-   "source": "arxiv.org",
-   "source_id": "talkingfingers",
-   "img": "",
-   "brief": "2026-12-25",
-   "sec": "agent",
-   "weight": 60,
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "1c81d5727b",
+   "id": "75e94c9f0a",
    "topics": [
     "llm"
    ],
@@ -212,27 +54,295 @@
     "ai"
    ],
    "summary_by": "excerpt",
-   "sid": "1c81d5727b",
-   "status": "repeat",
+   "img_via": "og",
+   "img_remote": "https://opengraph.githubassets.com/d20496694cb96e47b6e0a822852b09fa1d47f3b0672d7f43bcbf58cfb34bdc63/vllm-project/vllm/releases/tag/v0.36.0",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "75e94c9f0a",
+   "status": "new",
    "rev": 0,
-   "first_seen": "2026-12-25T14:50:52Z",
-   "since": "2026-12-25T14:50:52Z"
+   "related": [
+    {
+     "sid": "2bce7c1a02",
+     "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+     "d": "2026-12-22"
+    },
+    {
+     "sid": "0eed3d618a",
+     "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+     "d": "2026-12-15"
+    }
+   ],
+   "first_seen": "2026-12-26T14:15:13Z",
+   "since": "2026-12-26T14:15:13Z"
   },
   {
-   "title": "Letta tested whether a stronger model’s notes can help a cheaper agent",
-   "url": "https://thenewstack.io/letta-frontiermemory-kimi-benchmark/",
-   "summary": "Kimi K3.1 Pro passed 3 of 45 trials, with or without transcripts from 800 earlier sessions. With memories that Claude Opus 5.6 wrote from those transcripts, it passed 35 of 45. Notes written by Gemini got it to 26, at…",
+   "title": "Researchers had an LLM write an algorithm straight into a small transformer’s weights…",
+   "url": "https://arxiv.org/abs/2612.41432",
+   "summary": "Researchers had an LLM write an algorithm straight into a small transformer’s weights, one step per block, and looped the block as often as the input needed. The result, with 20,000 weights, solved every maze in the…",
    "published": "2026-12-24T00:00:00Z",
    "day_only": true,
-   "source": "thenewstack.io",
+   "source": "arxiv.org",
    "source_id": "talkingfingers",
-   "img": "img/2ea0eb1a02dc0702.webp",
-   "brief": "2026-12-25",
+   "img": "",
+   "brief": "2026-12-26",
+   "sec": "model",
+   "weight": 60,
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "2e84f0552b",
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "excerpt",
+   "sid": "2e84f0552b",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "71764760ee",
+     "title": "Upload your agent logs to accelerate open-source LLM research",
+     "d": "2026-12-22"
+    },
+    {
+     "sid": "42dc704972",
+     "title": "Researchers turned Qwen3-0.6B into a diffusion language model that writes a block of tokens at once and decides how many to keep",
+     "d": "2026-12-25"
+    },
+    {
+     "sid": "0466966cb3",
+     "title": "An attacker uploaded nine malicious versions of AdalFlow, a Python framework for building LLM apps, to PyPI in under two hours",
+     "d": "2026-12-25"
+    }
+   ],
+   "first_seen": "2026-12-26T14:15:13Z",
+   "since": "2026-12-26T14:15:13Z"
+  },
+  {
+   "title": "Ruby 4.1 ships a batch mode for its rdbg debugger, built for coding agents that hang when a program stops at a breakpoint",
+   "url": "https://github.com/ruby/debug/releases/tag/v1.12.0",
+   "summary": "An agent sets breakpoints and the commands to run at each one in a single call, and can print values without editing the code. It also works on Ruby 2.7 and later through version 1.12.0 of the debug gem. An exit code of…",
+   "published": "2026-12-25T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "img": "img/e7a25f302de413e3.webp",
+   "brief": "2026-12-26",
+   "sec": "agent",
+   "weight": 60,
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "c5f36f6e14",
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://opengraph.githubassets.com/3d44b8e0e4baa8d63f0babbda7108a42b12aacef8f0949fe75c52c54733c2b49/ruby/debug/releases/tag/v1.12.0",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "c5f36f6e14",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-26T14:15:13Z",
+   "since": "2026-12-26T14:15:13Z"
+  },
+  {
+   "title": "Red Hat disclosed two flaws in the Quarkus MCP server, a Java library for building MCP servers",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157950",
+   "summary": "CVE-2026-157950, rated 8.8, lets a logged-in user guess connection IDs and then read, change or cut off other users’ notification streams. CVE-2026-157949, rated 6.5, lets one client answer a request meant for another…",
+   "published": "2026-12-24T00:00:00Z",
+   "day_only": true,
+   "source": "nvd.nist.gov",
+   "source_id": "talkingfingers",
+   "img": "",
+   "brief": "2026-12-26",
+   "sec": "agent",
+   "weight": 60,
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "2cc0a144b1",
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "excerpt",
+   "sid": "2cc0a144b1",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "030bc2c4c8",
+     "title": "The to-do app Things added MCP support in public beta for all its users, with two servers that grant different access",
+     "d": "2026-12-25"
+    },
+    {
+     "sid": "64509c1fae",
+     "title": "Brazil's Nubank will provide an MCP server for AI agents",
+     "d": "2026-12-15"
+    },
+    {
+     "sid": "b77be25502",
+     "title": "Pandex – Official European Law for AI Agents, over MCP",
+     "d": "2026-11-22"
+    }
+   ],
+   "first_seen": "2026-12-26T14:15:13Z",
+   "since": "2026-12-26T14:15:13Z"
+  },
+  {
+   "title": "n8n fixed CVE-2026-159204, rated 7.1",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159204",
+   "summary": "Anyone allowed to create credentials and run workflows could point one of four AI nodes at their own server and receive secrets the host keeps in OPENAI_CUSTOM_HEADERS. The nodes are NVIDIA, Azure AI Foundry, Custom…",
+   "published": "2026-12-24T00:00:00Z",
+   "day_only": true,
+   "source": "nvd.nist.gov",
+   "source_id": "talkingfingers",
+   "img": "",
+   "brief": "2026-12-26",
+   "sec": "agent",
+   "weight": 60,
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "b695e5d112",
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "excerpt",
+   "sid": "b695e5d112",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-26T14:15:13Z",
+   "since": "2026-12-26T14:15:13Z"
+  },
+  {
+   "title": "Coding agents often run programs that never appear in the patch you review",
+   "url": "https://arxiv.org/abs/2612.41217",
+   "summary": "In about four in ten of 12,646 public GitHub Agentic Workflows runs that proposed changes, the agent asked the shell to run code it left out of its submission. In a test, a package the author controlled sent out a decoy…",
+   "published": "2026-12-24T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "img": "",
+   "brief": "2026-12-26",
+   "sec": "agent",
+   "weight": 60,
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "2ed7806fbc",
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "excerpt",
+   "sid": "2ed7806fbc",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-26T14:15:13Z",
+   "since": "2026-12-26T14:15:13Z"
+  },
+  {
+   "title": "Anthropic’s Sholto Douglas says Claude Opus 5.6 is “too paranoid about rules…",
+   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "summary": "Anthropic’s Sholto Douglas says Claude Opus 5.6 is “too paranoid about rules, laws and guardrails” and calls this the biggest thing holding back the company’s internal productivity. He was answering a researcher who…",
+   "published": "2026-12-26T00:00:00Z",
+   "day_only": true,
+   "source": "simonwillison.net",
+   "source_id": "talkingfingers",
+   "img": "",
+   "brief": "2026-12-26",
    "sec": "study",
    "weight": 60,
    "engagement": 0.0,
    "topic_by": "keyword",
-   "id": "e7f2b2968b",
+   "id": "dd8a7e0f91",
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "excerpt",
+   "sid": "dd8a7e0f91",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "7f261ffd79",
+     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+     "d": "2026-12-22"
+    },
+    {
+     "sid": "634cdff1e0",
+     "title": "Mathematicians told The Verge that Claude Opus 5.6 turns away ordinary research questions as a cryptography risk",
+     "d": "2026-12-25"
+    },
+    {
+     "sid": "817f3317d1",
+     "title": "Claude Opus 5.6 requires data retention by default",
+     "d": "2026-12-23"
+    }
+   ],
+   "first_seen": "2026-12-26T07:19:14Z",
+   "since": "2026-12-26T07:19:14Z"
+  },
+  {
+   "title": "The software around a model changes how often it oversteps",
+   "url": "https://arxiv.org/abs/2612.39844",
+   "summary": "DiffScope ran ten coding agents on the same two models, 10,000 runs in all, with tempting but unauthorized actions within reach. Rates of overstepping ranged from 0.2% to 13.8% with DeepSeek Flash 4.1, and from 5.8% to…",
+   "published": "2026-12-23T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "img": "",
+   "brief": "2026-12-26",
+   "sec": "study",
+   "weight": 60,
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "a33228a63f",
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "excerpt",
+   "sid": "a33228a63f",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-26T14:15:13Z",
+   "since": "2026-12-26T14:15:13Z"
+  },
+  {
+   "title": "Mistral 5 Nano now scores 42 on Artificial Analysis’s Coding Agent Index when run in Mistral’s Vibe agent…",
+   "url": "https://artificialanalysis.ai/agents/coding-agents/comparisons/claude-code-vs-mistral-vibe",
+   "summary": "Mistral 5 Nano now scores 42 on Artificial Analysis’s Coding Agent Index when run in Mistral’s Vibe agent, up from 31 at its launch a week earlier. Mistral 5 Flash moved from 43 to 47. The gain reportedly comes from…",
+   "published": "2026-12-24T00:00:00Z",
+   "day_only": true,
+   "source": "artificialanalysis.ai",
+   "source_id": "talkingfingers",
+   "img": "img/7cda420784e6ae9b.webp",
+   "brief": "2026-12-26",
+   "sec": "agent",
+   "weight": 5,
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "aab3a5e92d",
    "topics": [
     "llm",
     "agents"
@@ -242,132 +352,167 @@
    ],
    "summary_by": "excerpt",
    "img_via": "og",
-   "img_remote": "https://cdn.thenewstack.io/media/2026/12/c826d2a4-bhautik-patel-cfsjuub_q-y-unsplash-scaled.jpg",
+   "img_remote": "https://artificialanalysis.ai/opengraph-image.png?opengraph-image.1ysagso6hjaf_.png",
    "img_w": 640,
    "img_h": 360,
-   "sid": "e7f2b2968b",
-   "status": "repeat",
+   "sid": "aab3a5e92d",
+   "status": "new",
    "rev": 0,
-   "first_seen": "2026-12-25T14:50:52Z",
-   "since": "2026-12-25T14:50:52Z"
+   "related": [
+    {
+     "sid": "e92f8f9a32",
+     "title": "The Accessibility Debt Of Vibe Coding",
+     "d": "2026-12-18"
+    },
+    {
+     "sid": "cc61d6e214",
+     "title": "Quoting Artificial Analysis",
+     "d": "2026-12-22"
+    },
+    {
+     "sid": "5e0b8e7384",
+     "title": "Mistral Vibe: The coding agent for chonky codebases",
+     "d": "2026-12-09"
+    }
+   ],
+   "first_seen": "2026-12-26T14:15:13Z",
+   "since": "2026-12-26T14:15:13Z"
   },
   {
-   "title": "A new benchmark, RSIBench, asks seven models to improve the software around them, such as prompts and tools…",
-   "url": "https://arxiv.org/abs/2612.41450",
-   "summary": "A new benchmark, RSIBench, asks seven models to improve the software around them, such as prompts and tools, while the model stays fixed. Claude Opus 5 gained 8.33 points on tasks it hadn’t seen, while GPT-5.5 gained…",
-   "published": "2026-12-24T00:00:00Z",
+   "title": "Odysseus, a self-hosted AI workspace, has a critical flaw in its scheduled check-ins",
+   "url": "https://github.com/odysseus-dev/odysseus/security/advisories/GHSA-hgm4-3pg8-wf52",
+   "summary": "They paste text from RSS feeds, calendar invites and MCP servers into a prompt, then run an agent with every tool enabled, so a planted headline can run shell commands. Version 1.0.3 and earlier are affected if…",
+   "published": "2026-12-16T00:00:00Z",
    "day_only": true,
-   "source": "arxiv.org",
+   "source": "github.com",
    "source_id": "talkingfingers",
-   "img": "",
-   "brief": "2026-12-25",
-   "sec": "study",
-   "weight": 60,
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "b68e38d59d",
-   "topics": [
-    "llm",
-    "prompting",
-    "ai-research"
-   ],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "sid": "b68e38d59d",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2026-12-25T14:50:52Z",
-   "since": "2026-12-25T14:50:52Z"
-  },
-  {
-   "title": "GitHub Copilot for JetBrains can now run automations on a cron schedule…",
-   "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
-   "summary": "GitHub Copilot for JetBrains can now run automations on a cron schedule, and it shows a form in chat when an MCP server asks for input during a tool call.",
-   "published": "2026-12-24T00:00:00Z",
-   "day_only": true,
-   "source": "blog.github.com",
-   "source_id": "talkingfingers",
-   "img": "img/ef158cb72d3f4375.webp",
-   "brief": "2026-12-25",
+   "img": "img/e7194ed390b10671.webp",
+   "brief": "2026-12-26",
    "sec": "agent",
    "weight": 5,
    "engagement": 0.0,
    "topic_by": "keyword",
-   "id": "5fd8303f08",
+   "id": "781f8f2a02",
    "topics": [
-    "agents"
+    "agents",
+    "prompting"
    ],
    "desks": [
     "ai"
    ],
    "summary_by": "excerpt",
    "img_via": "og",
-   "img_remote": "https://blog.github.com/media/changelog/automations-cron-trigger-and-more-in-copilot-for-jetbrains/header.png",
+   "img_remote": "https://opengraph.githubassets.com/df522c848e415b93e010d51668a777ceb449554e0ce65d596c0dd8f06f9b4559/odysseus-dev/odysseus/security/advisories/GHSA-hgm4-3pg8-wf52",
    "img_w": 640,
    "img_h": 360,
-   "sid": "5fd8303f08",
-   "status": "repeat",
+   "sid": "781f8f2a02",
+   "status": "new",
    "rev": 0,
-   "first_seen": "2026-12-25T14:50:52Z",
-   "since": "2026-12-25T14:50:52Z"
+   "first_seen": "2026-12-26T14:15:13Z",
+   "since": "2026-12-26T14:15:13Z"
   },
   {
-   "title": "Two agent add-ons can each pass a security review and still cause harm together",
-   "url": "https://arxiv.org/abs/2612.41397",
-   "summary": "Researchers split attacks across pairs of skills, memory files and MCP tools, and 50.8% of runs succeeded on a model not used to build them. Both halves of every pair got past the detectors made for their type…",
+   "title": "Automated checks between the steps of an LLM pipeline mostly catch bad form, not wrong facts",
+   "url": "https://arxiv.org/abs/2612.40769",
+   "summary": "In one working product-research system, they caught 629 of 691 injected faults such as altered quotes, but only 3 of 2,862 faults of meaning, such as a wrong unit or a reversed comparison. An audit of two reports that…",
    "published": "2026-12-24T00:00:00Z",
    "day_only": true,
    "source": "arxiv.org",
    "source_id": "talkingfingers",
    "img": "",
-   "brief": "2026-12-25",
-   "sec": "agent",
-   "weight": 5,
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "1434ef974e",
-   "topics": [
-    "agents"
-   ],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "sid": "1434ef974e",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2026-12-25T14:50:52Z",
-   "since": "2026-12-25T14:50:52Z"
-  },
-  {
-   "title": "Deleting a fact from an agent’s memory may not remove it",
-   "url": "https://arxiv.org/abs/2612.41075",
-   "summary": "In tests on 200 fictional users, clearing the entry and everything derived from it worked when nothing else hinted at the fact. If one remaining entry named a famous landmark near the user’s home, a model still guessed…",
-   "published": "2026-12-24T00:00:00Z",
-   "day_only": true,
-   "source": "arxiv.org",
-   "source_id": "talkingfingers",
-   "img": "",
-   "brief": "2026-12-25",
+   "brief": "2026-12-26",
    "sec": "study",
    "weight": 5,
    "engagement": 0.0,
    "topic_by": "keyword",
-   "id": "e2c0ff4a88",
+   "id": "4b94d98159",
    "topics": [
-    "agents"
+    "llm"
    ],
    "desks": [
     "ai"
    ],
    "summary_by": "excerpt",
-   "sid": "e2c0ff4a88",
-   "status": "repeat",
+   "sid": "4b94d98159",
+   "status": "new",
    "rev": 0,
-   "first_seen": "2026-12-25T14:50:52Z",
-   "since": "2026-12-25T14:50:52Z"
+   "related": [
+    {
+     "sid": "71764760ee",
+     "title": "Upload your agent logs to accelerate open-source LLM research",
+     "d": "2026-12-22"
+    },
+    {
+     "sid": "0466966cb3",
+     "title": "An attacker uploaded nine malicious versions of AdalFlow, a Python framework for building LLM apps, to PyPI in under two hours",
+     "d": "2026-12-25"
+    },
+    {
+     "sid": "caf11fb467",
+     "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+     "d": "2026-12-24"
+    }
+   ],
+   "first_seen": "2026-12-26T14:15:13Z",
+   "since": "2026-12-26T14:15:13Z"
+  },
+  {
+   "title": "The same prompt can give different answers on Qualcomm’s phone AI chips, even with settings meant to be repeatable",
+   "url": "https://arxiv.org/abs/2612.40881",
+   "summary": "Ten identical runs of a math test on a Snapdragon 8 Elite scored anywhere from 13% to 63%. The authors traced it to a timing fault that shows up when the chip warms up. Their one-line fix adds 6–10% latency on typical…",
+   "published": "2026-12-24T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "img": "",
+   "brief": "2026-12-26",
+   "sec": "study",
+   "weight": 5,
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "7546df60a4",
+   "topics": [
+    "prompting"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "excerpt",
+   "sid": "7546df60a4",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-26T14:15:13Z",
+   "since": "2026-12-26T14:15:13Z"
+  },
+  {
+   "title": "A proposal for a new KDE design system",
+   "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+   "summary": "The materials, motion and icons of Tokamak, and how they are implemented.",
+   "published": "2026-12-25T04:38:21Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 294,
+   "comments": 137,
+   "engagement": 1.0,
+   "topic_by": "keyword",
+   "id": "580329bef0",
+   "topics": [
+    "design-systems"
+   ],
+   "desks": [
+    "design"
+   ],
+   "summary_by": "meta",
+   "img": "img/cdf396e1062eba54.webp",
+   "img_via": "og",
+   "img_remote": "https://thelibre.news/content/images/2026/12/tokamak-design-mock-2-dark.webp",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "580329bef0",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-26T07:19:14Z",
+   "since": "2026-12-26T07:19:14Z"
   },
   {
    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
@@ -403,8 +548,8 @@
    "published": "2026-12-23T19:17:45Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 1914,
-   "comments": 692,
+   "points": 1973,
+   "comments": 706,
    "engagement": 1.0,
    "topic_by": "none",
    "id": "debce99268",
@@ -457,8 +602,8 @@
    "published": "2026-12-25T05:34:38Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 1452,
-   "comments": 462,
+   "points": 1470,
+   "comments": 468,
    "engagement": 1.0,
    "topic_by": "none",
    "id": "30ad5ba73d",
@@ -480,7 +625,7 @@
    "published": "2026-12-22T16:16:01Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 1054,
+   "points": 1057,
    "comments": 130,
    "engagement": 1.0,
    "topic_by": "none",
@@ -530,7 +675,7 @@
    "source": "Hacker News",
    "source_id": "hn",
    "points": 493,
-   "comments": 245,
+   "comments": 247,
    "engagement": 1.0,
    "topic_by": "none",
    "id": "2e81f23ff3",
@@ -549,59 +694,6 @@
    "rev": 0,
    "first_seen": "2026-12-26T07:19:14Z",
    "since": "2026-12-26T07:19:14Z"
-  },
-  {
-   "title": "A proposal for a new KDE design system",
-   "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-   "summary": "The materials, motion and icons of Tokamak, and how they are implemented.",
-   "published": "2026-12-25T04:38:21Z",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "points": 165,
-   "comments": 89,
-   "engagement": 0.94,
-   "topic_by": "keyword",
-   "id": "580329bef0",
-   "topics": [
-    "design-systems"
-   ],
-   "desks": [
-    "design"
-   ],
-   "summary_by": "meta",
-   "img": "img/cdf396e1062eba54.webp",
-   "img_via": "og",
-   "img_remote": "https://thelibre.news/content/images/2026/12/tokamak-design-mock-2-dark.webp",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "580329bef0",
-   "status": "new",
-   "rev": 0,
-   "first_seen": "2026-12-26T07:19:14Z",
-   "since": "2026-12-26T07:19:14Z"
-  },
-  {
-   "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
-   "url": "https://apollo.rokas.dev/",
-   "summary": "",
-   "published": "2026-12-22T14:07:34Z",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "points": 76,
-   "comments": 39,
-   "engagement": 0.811,
-   "topic_by": "none",
-   "id": "363dd57357",
-   "topics": [],
-   "desks": [
-    "gamedev"
-   ],
-   "summary_by": "none",
-   "sid": "363dd57357",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2026-12-23T06:19:48Z",
-   "since": "2026-12-23T06:19:48Z"
   },
   {
    "title": "Ask HN: How long until CS professors start quitting?",
@@ -650,43 +742,15 @@
    "since": "2026-12-24T06:28:56Z"
   },
   {
-   "title": "Osaka Castle spent 266 years without a keep",
-   "url": "https://jivx.com/castles",
-   "summary": "Explore 202 Japanese castle sites. Compare construction, documented losses, and rebuilding on an interactive map and timeline.",
-   "published": "2026-12-22T11:33:43Z",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "points": 59,
-   "comments": 11,
-   "engagement": 0.709,
-   "topic_by": "none",
-   "id": "6a94e5f03e",
-   "topics": [],
-   "desks": [
-    "design"
-   ],
-   "summary_by": "meta",
-   "img": "img/570cc9b5b8fc5530.webp",
-   "img_via": "og",
-   "img_remote": "https://jivx.com/castles/opengraph-image?568c69f346da18f6",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "6a94e5f03e",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2026-12-23T06:19:48Z",
-   "since": "2026-12-23T06:19:48Z"
-  },
-  {
    "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
    "url": "https://microsprite.com/",
    "summary": "A free online sprite editor. Draw pixel art, animate sprites frame by frame with onion skin, and export GIFs, videos, or PNG sprite sheets, right in your browser.",
    "published": "2026-12-25T17:03:56Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 49,
+   "points": 50,
    "comments": 13,
-   "engagement": 0.697,
+   "engagement": 0.699,
    "topic_by": "keyword",
    "id": "7cf1d35883",
    "topics": [
@@ -839,45 +903,32 @@
    "since": "2026-12-25T06:26:10Z"
   },
   {
-   "title": "Quoting Sholto Douglas, Anthropic",
-   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-   "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity…",
-   "published": "2026-12-26T05:10:47Z",
-   "source": "Simon Willison",
-   "source_id": "simonw",
-   "img": "",
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "dd8a7e0f91",
-   "topics": [
-    "llm"
-   ],
+   "title": "860k Travellers' Data, Passport Details Exposed: South Korea's Customs System",
+   "url": "https://www.ibtimes.sg/860000-travellers-data-passport-details-exposed-ai-powered-hack-breaches-south-koreas-customs-98079",
+   "summary": "A suspected AI-powered cyberattack breached South Korea's online traveller declaration system, potentially exposing the personal data of 860,000 people.",
+   "published": "2026-12-26T07:37:00Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 18,
+   "comments": 0,
+   "engagement": 0.474,
+   "topic_by": "none",
+   "id": "6143c5c86c",
+   "topics": [],
    "desks": [
-    "ai"
+    "design"
    ],
-   "summary_by": "excerpt",
-   "sid": "dd8a7e0f91",
+   "summary_by": "meta",
+   "img": "img/7c8876e3575b445d.webp",
+   "img_via": "og",
+   "img_remote": "https://cdn.data.ibtimes.sg/en/full/101445/suspected-ai-powered-cyberattack-breached-south-koreas-online-traveller-declaration-system.jpg?w=1200&h=630?q=60",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "6143c5c86c",
    "status": "new",
    "rev": 0,
-   "related": [
-    {
-     "sid": "452bbd84dc",
-     "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
-     "d": "2026-12-24"
-    },
-    {
-     "sid": "159039f440",
-     "title": "Quoting Boris Cherny",
-     "d": "2026-12-24"
-    },
-    {
-     "sid": "ed787b9694",
-     "title": "Anthropic's \"shadow company\" of AI agents",
-     "d": "2026-12-24"
-    }
-   ],
-   "first_seen": "2026-12-26T07:19:14Z",
-   "since": "2026-12-26T07:19:14Z"
+   "first_seen": "2026-12-26T14:15:13Z",
+   "since": "2026-12-26T14:15:13Z"
   },
   {
    "title": "Pelican brass band Christmas carols",
@@ -933,30 +984,29 @@
    "since": "2026-12-26T07:19:14Z"
   },
   {
-   "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-   "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
-   "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs…",
-   "published": "2026-12-24T22:58:15Z",
+   "title": "datasette-sparklines 0.1",
+   "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+   "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
+   "published": "2026-12-25T08:57:27Z",
    "source": "Simon Willison",
    "source_id": "simonw",
-   "img": "img/edd179a5267026dc.webp",
+   "img": "img/fafca39e48a6da1b.webp",
    "engagement": 0.0,
    "topic_by": "none",
-   "id": "59d5a3eff4",
+   "id": "e1d75e375d",
    "topics": [],
    "desks": [
     "ai"
    ],
    "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://img.youtube.com/vi/Vv4sgzu250g/maxresdefault.jpg",
+   "img_remote": "https://static.simonwillison.net/static/2026/datasette-sparklines.webp",
    "img_w": 640,
    "img_h": 360,
-   "sid": "6d9e85c503",
-   "status": "repeat",
-   "rev": 6,
-   "first_seen": "2026-12-15T19:42:56Z",
-   "since": "2026-12-26T07:19:14Z"
+   "sid": "e1d75e375d",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-26T14:15:13Z",
+   "since": "2026-12-26T14:15:13Z"
   },
   {
    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -1111,14 +1161,14 @@
    "rev": 0,
    "related": [
     {
-     "sid": "0466966cb3",
-     "title": "An attacker uploaded nine malicious versions of AdalFlow, a Python framework for building LLM apps, to PyPI in under two hours",
-     "d": "2026-12-25"
-    },
-    {
      "sid": "71764760ee",
      "title": "Upload your agent logs to accelerate open-source LLM research",
      "d": "2026-12-22"
+    },
+    {
+     "sid": "0466966cb3",
+     "title": "An attacker uploaded nine malicious versions of AdalFlow, a Python framework for building LLM apps, to PyPI in under two hours",
+     "d": "2026-12-25"
     },
     {
      "sid": "caf11fb467",
@@ -2596,6 +2646,35 @@
    "since": "2026-11-21T22:25:35Z"
   },
   {
+   "title": "Employee Equity Incentive Plans: Stock Options, ISOs, NQSOs, RSUs, SARs, and ESPPs",
+   "url": "https://www.whitecoatinvestor.com/employee-equity-incentive-plans/",
+   "summary": "Here's everything you should know about employee equity incentive plans and if they're the right decision for you as an employee. The post Employee Equity Incentive Plans: Stock Options, ISOs, NQSOs…",
+   "published": "2026-12-26T07:30:00Z",
+   "source": "White Coat Investor",
+   "source_id": "whitecoat",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "53b87d4dee",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_bad": [
+    "https://www.whitecoatinvestor.com/wp-content/uploads/2024/11/James-Dahle-MD-Founder-WCI-250x250-2.jpg"
+   ],
+   "img": "img/c635ff88bd60fe96.webp",
+   "img_via": "og",
+   "img_remote": "https://www.whitecoatinvestor.com/wp-content/uploads/2026/06/employee-stock-options-img.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "53b87d4dee",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-26T14:15:13Z",
+   "since": "2026-12-26T14:15:13Z"
+  },
+  {
    "title": "How Donating to Charity Is a Tax Advantage",
    "url": "https://www.whitecoatinvestor.com/7-ways-irs-supports-charitable-desires/",
    "summary": "Give to charity while also reducing your tax burden. Whether you prefer the simplicity of writing a check or setting up a complex foundation or trust, there should be an option that works for you…",
@@ -2680,31 +2759,6 @@
    "rev": 0,
    "first_seen": "2026-12-24T06:28:56Z",
    "since": "2026-12-24T06:28:56Z"
-  },
-  {
-   "title": "The Case for Homeownership During Residency",
-   "url": "https://www.whitecoatinvestor.com/the-case-for-homeownership-during-residency/",
-   "summary": "For many resident docs, buying a house can be a smart move, and it will lay a foundation for long-term wealth. Here are the reasons why. The post The Case for Homeownership During Residency appeared…",
-   "published": "2026-12-22T07:30:46Z",
-   "source": "White Coat Investor",
-   "source_id": "whitecoat",
-   "img": "img/3a285c2b63507b13.webp",
-   "engagement": 0.0,
-   "topic_by": "none",
-   "id": "0f7a865941",
-   "topics": [],
-   "desks": [
-    "finance"
-   ],
-   "summary_by": "excerpt",
-   "img_remote": "https://www.whitecoatinvestor.com/wp-content/uploads/2026/12/Angelica-Brewer-head-shot.jpg",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "0f7a865941",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2026-12-23T06:19:48Z",
-   "since": "2026-12-23T06:19:48Z"
   },
   {
    "title": "Which Is Easier: Top 1% Income or Top 1% Wealth?",
@@ -3106,32 +3160,6 @@
    "since": "2026-12-22T06:17:24Z"
   },
   {
-   "title": "FTC Warns Four Companies About Compliance with Children’s Privacy Law",
-   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law",
-   "summary": "The Federal Trade Commission sent letters to four operators of apps and websites that may be child directed warning them that their data collection and use practices may violate the Children’s Online…",
-   "published": "2026-12-22T12:00:00Z",
-   "source": "FTC",
-   "source_id": "ftc-consumer",
-   "img": "img/f7f94de22ab93f30.webp",
-   "engagement": 0.0,
-   "topic_by": "none",
-   "id": "776aedaaed",
-   "topics": [],
-   "desks": [
-    "finance"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://www.ftc.gov/themes/custom/ftc_uswds/img/ftc_social_share_default_en.jpg",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "776aedaaed",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2026-12-25T06:53:15Z",
-   "since": "2026-12-25T06:53:15Z"
-  },
-  {
    "title": "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy",
    "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
    "summary": "The Federal Trade Commission, along with Pennsylvania and Utah, sued the popular gaming service Roblox and its CEO for failing to protect children and teens from predators on the service, deceiving…",
@@ -3152,6 +3180,32 @@
    "img_w": 640,
    "img_h": 360,
    "sid": "fa16a5e008",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-25T06:53:15Z",
+   "since": "2026-12-25T06:53:15Z"
+  },
+  {
+   "title": "FTC Warns Four Companies About Compliance with Children’s Privacy Law",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law",
+   "summary": "The Federal Trade Commission sent letters to four operators of apps and websites that may be child directed warning them that their data collection and use practices may violate the Children’s Online…",
+   "published": "2026-12-22T12:00:00Z",
+   "source": "FTC",
+   "source_id": "ftc-consumer",
+   "img": "img/f7f94de22ab93f30.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "776aedaaed",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://www.ftc.gov/themes/custom/ftc_uswds/img/ftc_social_share_default_en.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "776aedaaed",
    "status": "repeat",
    "rev": 0,
    "first_seen": "2026-12-25T06:53:15Z",
@@ -3412,6 +3466,32 @@
    "since": "2026-12-22T06:17:24Z"
   },
   {
+   "title": "Joe Brammer, CEO of Wardogs studio Bulkhead, on going independent from Tencent | Best of 2026",
+   "url": "https://www.gamesindustry.biz/joe-brammer-ceo-of-wardogs-studio-bulkhead-on-going-independent-from-tencent-best-of-2026",
+   "summary": "GamesIndustry.biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site. Read more",
+   "published": "2026-12-26T11:55:00Z",
+   "source": "GamesIndustry.biz",
+   "source_id": "gamesindustry",
+   "img": "img/d0f34a4825def0dd.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "a7e15b8522",
+   "topics": [],
+   "desks": [
+    "gamedev",
+    "marketing"
+   ],
+   "summary_by": "excerpt",
+   "img_remote": "https://assetsio.gnwcdn.com/Wardogs-screenshot-(4).jpg?width=690&quality=85&format=jpg&auto=webp",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "a7e15b8522",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2026-12-26T14:15:13Z",
+   "since": "2026-12-26T14:15:13Z"
+  },
+  {
    "title": "John and Brenda Romero on the games industry crisis | Best of 2026",
    "url": "https://www.gamesindustry.biz/john-and-brenda-romero-on-the-games-industry-crisis-best-of-2026",
    "summary": "GamesIndustry.biz spoke to some of the industry's most high profile figures in 2026, so to end the year, we're spotlighting some of the best features published on the site. Read more",
@@ -3488,32 +3568,6 @@
    "rev": 0,
    "first_seen": "2026-12-24T06:28:56Z",
    "since": "2026-12-24T06:28:56Z"
-  },
-  {
-   "title": "NetEase live-service title Destiny: Rising to \"cease operations\" in February 2027",
-   "url": "https://www.gamesindustry.biz/netease-live-service-title-destiny-rising-to-cease-operations-in-february-2027",
-   "summary": "NetEase's live-service mobile spin-off Destiny: Rising will \"cease operations\" on February 21, 2027. Read more",
-   "published": "2026-12-22T11:00:00Z",
-   "source": "GamesIndustry.biz",
-   "source_id": "gamesindustry",
-   "img": "img/27d59a620261e726.webp",
-   "engagement": 0.0,
-   "topic_by": "none",
-   "id": "350e839dde",
-   "topics": [],
-   "desks": [
-    "gamedev",
-    "marketing"
-   ],
-   "summary_by": "excerpt",
-   "img_remote": "https://assetsio.gnwcdn.com/destiny-rising_V6LnbB9.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "350e839dde",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2026-12-23T06:19:48Z",
-   "since": "2026-12-23T06:19:48Z"
   },
   {
    "title": "What is a roguelike game?",
@@ -4088,6 +4142,106 @@
    "rev": 0,
    "first_seen": "2026-12-25T06:26:10Z",
    "since": "2026-12-25T06:26:10Z"
+  },
+  {
+   "title": "Why Self-Publishing Matters More Than Ever (A Fund's Perspective)",
+   "url": "https://www.youtube.com/watch?v=xsOHDYdvl1Y",
+   "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+   "published": "2026-12-21T17:05:23Z",
+   "source": "GDC",
+   "source_id": "gdc-vault",
+   "img": "img/811ed3fda1528ba2.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "8589afae17",
+   "topics": [],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "meta",
+   "img_remote": "https://i1.ytimg.com/vi/xsOHDYdvl1Y/hqdefault.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "8589afae17",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-25T06:53:15Z",
+   "since": "2026-12-25T06:53:15Z"
+  },
+  {
+   "title": "2002 GDC Choice Awards",
+   "url": "https://www.youtube.com/watch?v=d9OP7vnhbMM",
+   "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+   "published": "2026-12-14T20:00:04Z",
+   "source": "GDC",
+   "source_id": "gdc-vault",
+   "img": "img/a8c311c02c367424.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "711cedf120",
+   "topics": [],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "meta",
+   "img_remote": "https://i1.ytimg.com/vi/d9OP7vnhbMM/hqdefault.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "711cedf120",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-25T06:53:15Z",
+   "since": "2026-12-25T06:53:15Z"
+  },
+  {
+   "title": "Game Preservation: How Today's Choices Become Tomorrow's History",
+   "url": "https://www.youtube.com/watch?v=NREc7dNlUs0",
+   "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+   "published": "2026-12-14T17:06:12Z",
+   "source": "GDC",
+   "source_id": "gdc-vault",
+   "img": "img/8b0bcee18e5df799.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "a671f8f701",
+   "topics": [],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "meta",
+   "img_remote": "https://i3.ytimg.com/vi/NREc7dNlUs0/hqdefault.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "a671f8f701",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-25T06:53:15Z",
+   "since": "2026-12-25T06:53:15Z"
+  },
+  {
+   "title": "GDC 2027 Is Coming — March 1-4, San Francisco (Sizzle Reel)",
+   "url": "https://www.youtube.com/watch?v=45P2BeZhpL0",
+   "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+   "published": "2026-12-07T18:40:50Z",
+   "source": "GDC",
+   "source_id": "gdc-vault",
+   "img": "img/2ef4fa7e7a5cc38f.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "bd7068f13d",
+   "topics": [],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "meta",
+   "img_remote": "https://i1.ytimg.com/vi/45P2BeZhpL0/hqdefault.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "bd7068f13d",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-25T06:53:15Z",
+   "since": "2026-12-25T06:53:15Z"
   },
   {
    "title": "All SEOs Want For Christmas – 6 More Things From Google via @sejournal, @MattGSouthern",
@@ -4899,12 +5053,12 @@
   "ai": [
    {
     "topic": "llm",
-    "heat": 7.74,
+    "heat": 7.75,
     "count": 8,
     "url": "https://github.com/walidboulanouar/freefall",
     "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with…",
     "source": "GitHub",
-    "blurb": "8 cuộc thảo luận về Mô hình ngôn ngữ trong 30 ngày; sôi nhất trên GitHub (43865 điểm, 0 bình luận)."
+    "blurb": "8 cuộc thảo luận về Mô hình ngôn ngữ trong 30 ngày; sôi nhất trên GitHub (44121 điểm, 0 bình luận)."
    },
    {
     "topic": "agents",
@@ -4913,7 +5067,7 @@
     "url": "https://github.com/future-agi/omega",
     "title": "future-agi/omega: Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "source": "GitHub",
-    "blurb": "4 cuộc thảo luận về Agent & công cụ trong 30 ngày; sôi nhất trên GitHub (5974 điểm, 0 bình luận)."
+    "blurb": "4 cuộc thảo luận về Agent & công cụ trong 30 ngày; sôi nhất trên GitHub (6174 điểm, 0 bình luận)."
    },
    {
     "topic": "graphics",
@@ -4922,7 +5076,7 @@
     "url": "https://github.com/wrong-nebula/sculta",
     "title": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling…",
     "source": "GitHub",
-    "blurb": "3 cuộc thảo luận về Đồ hoạ & shader trong 30 ngày; sôi nhất trên GitHub (38765 điểm, 0 bình luận)."
+    "blurb": "3 cuộc thảo luận về Đồ hoạ & shader trong 30 ngày; sôi nhất trên GitHub (39113 điểm, 0 bình luận)."
    }
   ],
   "design": [
@@ -4946,12 +5100,12 @@
    },
    {
     "topic": "design-systems",
-    "heat": 2.11,
+    "heat": 2.17,
     "count": 3,
     "url": "https://news.ycombinator.com/item?id=51046184",
     "title": "A proposal for a new KDE design system",
     "source": "Hacker News",
-    "blurb": "3 cuộc thảo luận về Hệ thiết kế trong 30 ngày; sôi nhất trên Hacker News (165 điểm, 89 bình luận)."
+    "blurb": "3 cuộc thảo luận về Hệ thiết kế trong 30 ngày; sôi nhất trên Hacker News (294 điểm, 137 bình luận)."
    },
    {
     "topic": "ux-design",
@@ -4969,7 +5123,7 @@
     "url": "https://github.com/mocasus/unprompted",
     "title": "mocasus/unprompted: Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn…",
     "source": "GitHub",
-    "blurb": "2 cuộc thảo luận về Lập trình cùng AI trong 30 ngày; sôi nhất trên GitHub (749 điểm, 0 bình luận)."
+    "blurb": "2 cuộc thảo luận về Lập trình cùng AI trong 30 ngày; sôi nhất trên GitHub (748 điểm, 0 bình luận)."
    }
   ],
   "finance": [],
@@ -4990,11 +5144,11 @@
     "url": "https://github.com/voyager-so/physika",
     "title": "voyager-so/physika: Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct…",
     "source": "GitHub",
-    "blurb": "7 cuộc thảo luận về Đồ hoạ & shader trong 30 ngày; sôi nhất trên GitHub (659 điểm, 0 bình luận)."
+    "blurb": "7 cuộc thảo luận về Đồ hoạ & shader trong 30 ngày; sôi nhất trên GitHub (662 điểm, 0 bình luận)."
    },
    {
     "topic": "godot",
-    "heat": 4.6,
+    "heat": 4.61,
     "count": 6,
     "url": "https://news.ycombinator.com/item?id=50729675",
     "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
@@ -5003,12 +5157,12 @@
    },
    {
     "topic": "llm",
-    "heat": 1.66,
+    "heat": 1.67,
     "count": 2,
     "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
     "title": "flowith-ai/awesome-gpt-6.3-astra: 2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46…",
     "source": "GitHub",
-    "blurb": "2 cuộc thảo luận về Mô hình ngôn ngữ trong 30 ngày; sôi nhất trên GitHub (1056 điểm, 0 bình luận)."
+    "blurb": "2 cuộc thảo luận về Mô hình ngôn ngữ trong 30 ngày; sôi nhất trên GitHub (1068 điểm, 0 bình luận)."
    },
    {
     "topic": "indie-games",
@@ -5022,14 +5176,12 @@
   ],
   "marketing": []
  },
- "errors": [
-  "gamedev/gdc-vault: HTTPError: HTTP Error 503: Service Unavailable"
- ],
+ "errors": [],
  "blocked_injection": 0,
  "dedup": {
-  "n": 177,
-  "new": 16,
+  "n": 180,
+  "new": 32,
   "update": 1,
-  "repeat": 160
+  "repeat": 147
  }
 }
