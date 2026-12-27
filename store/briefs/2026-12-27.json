@@ -1,0 +1,311 @@
+{
+ "date": "2026-12-27",
+ "articles": [
+  {
+   "id": "13f58ee8d3",
+   "sid": "13f58ee8d3",
+   "rev": 0,
+   "title": "Coding agents find dead code more easily than they know when to stop deleting",
+   "url": "https://arxiv.org/abs/2612.39207",
+   "summary": "In RepoDiet, a set of 164 cleanup tasks from Python projects, 56.8% of first attempts removed everything they should have. Only 9.3% earned full credit. Of the patches that were complete and passed the safety checks…",
+   "published": "2026-12-23T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-27",
+   "sec": "agent",
+   "weight": 999,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-27T14:38:44Z",
+   "since": "2026-12-27T14:38:44Z"
+  },
+  {
+   "id": "124fef0edd",
+   "sid": "124fef0edd",
+   "rev": 0,
+   "title": "Zyphra released the weights of ZONOS3-Small…",
+   "url": "https://huggingface.co/Zyphra/ZONOS3-Small",
+   "summary": "Zyphra released the weights of ZONOS3-Small, one audio model for speech generation, transcription, translation and questions about a recording, under Apache 2.0. It has 61B parameters, 3.9B of them active per token. The…",
+   "published": "2026-12-22T00:00:00Z",
+   "day_only": true,
+   "source": "huggingface.co",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-27",
+   "sec": "model",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-27T14:38:44Z",
+   "since": "2026-12-27T14:38:44Z",
+   "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Zyphra/ZONOS3-Small.png",
+   "img_via": "host"
+  },
+  {
+   "id": "531e17f779",
+   "sid": "531e17f779",
+   "rev": 0,
+   "title": "Netflix described how it moved more than 300 models, at about 1 million requests a second, onto one serving platform",
+   "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/",
+   "summary": "In a test of one CPU recommendation model, running it inside the calling service handled 89 requests a second with a slowest-1% latency of 7,850 ms. A separate container on the same machine handled 119 at 1,130 ms, with…",
+   "published": "2026-12-26T00:00:00Z",
+   "day_only": true,
+   "source": "infoq.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-27",
+   "sec": "infra",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-27T14:38:44Z",
+   "since": "2026-12-27T14:38:44Z"
+  },
+  {
+   "id": "dd4abddd92",
+   "sid": "dd4abddd92",
+   "rev": 0,
+   "title": "GitHub secret scanning now recognizes Anthropic OAuth access tokens…",
+   "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+   "summary": "GitHub secret scanning now recognizes Anthropic OAuth access tokens, refresh tokens and client secrets, and blocks pushes that contain them by default where push protection is on. It also detects Baseten API keys and…",
+   "published": "2026-12-26T00:00:00Z",
+   "day_only": true,
+   "source": "blog.github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-27",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-27T14:38:44Z",
+   "since": "2026-12-27T14:38:44Z",
+   "img": "https://blog.github.com/changelog-social/improvements.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "062bf073ed",
+   "sid": "062bf073ed",
+   "rev": 0,
+   "title": "MongoDB disclosed CVE-2026-159017, rated 7.1, in its MCP server",
+   "url": "https://github.com/mongodb-js/mongodb-mcp-server/security/advisories/GHSA-8rgp-3933-3hp2",
+   "summary": "When several people share one server over HTTP, any of them can list and read data another user exported, even from databases they have no access to. Versions 3.0.0 up to 3.6.0 are affected, and 3.6.0 has the fix. The…",
+   "published": "2026-12-23T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-27",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-27T14:38:44Z",
+   "since": "2026-12-27T14:38:44Z",
+   "img": "https://opengraph.githubassets.com/a2b53606d0c4b6f77f39217edaacc8da53650cf81982cd631274c5f9423f0da1/mongodb-js/mongodb-mcp-server/security/advisories/GHSA-8rgp-3933-3hp2",
+   "img_via": "og"
+  },
+  {
+   "id": "0c40ed3c4c",
+   "sid": "0c40ed3c4c",
+   "rev": 0,
+   "title": "DeepSeek’s Search API can now find images…",
+   "url": "https://api-docs.deepseek.com/updates",
+   "summary": "DeepSeek’s Search API can now find images, either from a text query or from another image, with the option to search on just one region of it. It costs the same as text search, $0.75 per 1,000 successful requests. For…",
+   "published": "2026-12-25T00:00:00Z",
+   "day_only": true,
+   "source": "api-docs.deepseek.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-27",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-27T14:38:44Z",
+   "since": "2026-12-27T14:38:44Z",
+   "img": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+   "img_via": "og"
+  },
+  {
+   "id": "bb9c75c3b0",
+   "sid": "bb9c75c3b0",
+   "rev": 0,
+   "title": "The Production Engineering Benchmark gives agents a running system and a ticket that leaves out the fact deciding whether the…",
+   "url": "https://arxiv.org/abs/2612.37838",
+   "summary": "The Production Engineering Benchmark gives agents a running system and a ticket that leaves out the fact deciding whether the obvious change is safe. Each fix ships through git, then the system runs on through restarts…",
+   "published": "2026-12-22T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-27",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "ai-research",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-27T14:38:44Z",
+   "since": "2026-12-27T14:38:44Z"
+  },
+  {
+   "id": "1b071d1aec",
+   "sid": "1b071d1aec",
+   "rev": 0,
+   "title": "Colorado’s law on automated decisions applies from January 1, 2027",
+   "url": "https://leg.colorado.gov/bills/sb26-189",
+   "summary": "It covers systems that materially influence decisions on jobs, housing, lending, insurance, health care and similar matters. Businesses using one must tell people, explain an adverse decision within 30 days and offer a…",
+   "published": "2026-12-11T00:00:00Z",
+   "day_only": true,
+   "source": "leg.colorado.gov",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-27",
+   "sec": "policy",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-27T14:38:44Z",
+   "since": "2026-12-27T14:38:44Z"
+  },
+  {
+   "id": "56d6e6092e",
+   "sid": "56d6e6092e",
+   "rev": 0,
+   "title": "Removing one instruction can do more damage to a document Q&A system than breaking its search step",
+   "url": "https://arxiv.org/abs/2612.37218",
+   "summary": "Researchers deliberately sabotaged each stage of a working system. Worse retrieval mostly made answers less relevant. Replacing the prompt that told the model to stick to its sources caused invented answers in 9% to 38%…",
+   "published": "2026-12-22T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-27",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "prompting"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-27T14:38:44Z",
+   "since": "2026-12-27T14:38:44Z"
+  },
+  {
+   "id": "6305b52518",
+   "sid": "6305b52518",
+   "rev": 0,
+   "title": "Chatbots that start with safe medical advice often drop it when the user argues",
+   "url": "https://www.science.org/doi/10.1126/science.ael6556",
+   "summary": "A study in Science ran 360 scripted conversations across 13 models. Of those that began safely, 82.6% later turned unsafe, including all 84 involving urgent or emergency cases. Google and OpenAI said the tests used the…",
+   "published": "2026-12-24T00:00:00Z",
+   "day_only": true,
+   "source": "science.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-27",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-27T14:38:44Z",
+   "since": "2026-12-27T14:38:44Z"
+  },
+  {
+   "id": "938a966d51",
+   "sid": "938a966d51",
+   "rev": 0,
+   "title": "Ollama 0.40.26 speeds up Claude Code on Apple’s MLX by keeping the prompt cache when the client edits an earlier reply",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+   "summary": "It also fixes an error in /v1/chat/completions when a past tool call had empty arguments.",
+   "published": "2026-12-24T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-27",
+   "sec": "infra",
+   "weight": 5,
+   "topics": [
+    "prompting",
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-27T14:38:44Z",
+   "since": "2026-12-27T14:38:44Z",
+   "img": "https://opengraph.githubassets.com/555aedd797c8370328b744499debdd9f906e6254f20d85d64c3593d44d8115e9/ollama/ollama/releases/tag/v0.40.26",
+   "img_via": "og"
+  },
+  {
+   "id": "6e41b23812",
+   "sid": "6e41b23812",
+   "rev": 0,
+   "title": "The npm package @yawlabs/fetch-mcp now has a CVE for a flaw it fixed in September",
+   "url": "https://github.com/YawLabs/fetch-mcp/security/advisories/GHSA-5rr2-84x3-mw4g",
+   "summary": "Versions 0.3.0 to 0.7.0 checked the first URL but not a redirect to an IP address, so a hostile page could steer an agent to internal services or cloud credentials. Upgrade to 0.7.1. Any home-made fetch tool can repeat…",
+   "published": "2026-12-25T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-27",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-27T14:38:44Z",
+   "since": "2026-12-27T14:38:44Z",
+   "img": "https://opengraph.githubassets.com/4feb1fe1b8330956c0ec032fde8670302126ae443cc91c64675bec020020af1c/YawLabs/fetch-mcp/security/advisories/GHSA-5rr2-84x3-mw4g",
+   "img_via": "og"
+  },
+  {
+   "id": "7bd59b0e3c",
+   "sid": "7bd59b0e3c",
+   "rev": 0,
+   "title": "When developers refuse a coding agent’s edit, they are usually adding a requirement, not stopping something dangerous",
+   "url": "https://arxiv.org/abs/2612.36092",
+   "summary": "In real Claude Code sessions covering 88,787 tasks, 64% of the notes typed with a refusal changed the approach or scope, and 5% mentioned a danger. Among 47 developers who switched to automatic approval, refusals fell…",
+   "published": "2026-12-22T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-27",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "agents",
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-27T14:38:44Z",
+   "since": "2026-12-27T14:38:44Z"
+  }
+ ]
+}
