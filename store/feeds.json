@@ -1,6 +1,6 @@
 {
 "https://80.lv/feed/": {
-"etag": "W/\"2ab2-2zs3iM66cN9C4orQeo+v45byesA\"",
+"etag": "W/\"2b52-oMWld5yZYTNCYBCVOwzppd1QTAc\"",
 "lm": ""
 },
 "https://ahrefs.com/blog/feed/": {
@@ -9,30 +9,30 @@
 },
 "https://alistapart.com/main/feed/": {
 "etag": "",
-"lm": "Sun, 27 Dec 2026 14:32:20 GMT"
+"lm": "Mon, 28 Dec 2026 07:53:27 GMT"
 },
 "https://awealthofcommonsense.com/feed/": {
-"etag": "\"024a2b3833afc7499d0810baf2e9bbfe\"",
-"lm": "Thu, 24 Dec 2026 14:30:40 GMT"
+"etag": "\"a8925507f394f251fd980c8c6c69d984\"",
+"lm": "Mon, 28 Dec 2026 03:46:23 GMT"
 },
 "https://backlinko.com/feed": {
-"etag": "W/\"d1f3f-1a2b7efcf45\"",
-"lm": "Sun, 27 Dec 2026 14:37:56 GMT"
+"etag": "W/\"d1f3f-1a2bbb2a7e1\"",
+"lm": "Mon, 28 Dec 2026 08:09:37 GMT"
 },
 "https://bair.berkeley.edu/blog/feed.xml": {
 "etag": "\"ac257-6632c7c3921e3\"",
 "lm": "Mon, 21 Dec 2026 22:36:14 GMT"
 },
 "https://collabfund.com/feed": {
-"etag": "\"6b22daf3-1a6bd\"",
-"lm": "Wed, 16 Dec 2026 18:39:47 GMT"
+"etag": "\"6b22daf2-1a6bd\"",
+"lm": "Wed, 16 Dec 2026 18:39:46 GMT"
 },
 "https://css-tricks.com/feed/": {
 "etag": "\"403ecfba94e425f2048444d5a8d24020\"",
 "lm": "Tue, 22 Dec 2026 17:04:04 GMT"
 },
 "https://deepmind.google/blog/rss.xml": {
-"etag": "\"rqVg8g\"",
+"etag": "\"CpES5g\"",
 "lm": ""
 },
 "https://gamefromscratch.com/feed/": {
@@ -52,16 +52,16 @@
 "lm": ""
 },
 "https://lobste.rs/t/ai.rss": {
-"etag": "\"dnvl9h189ypl-cmr\"",
-"lm": "Sun, 27 Dec 2026 14:35:38 GMT"
+"etag": "\"dnw7lse1mgl4-du5\"",
+"lm": "Mon, 28 Dec 2026 08:06:07 GMT"
 },
 "https://lobste.rs/t/design.rss": {
 "etag": "W/\"326369df753a7d0ac59d417a268383a9\"",
 "lm": ""
 },
 "https://lobste.rs/t/games.rss": {
-"etag": "\"dnvlaloq069e-d5n\"",
-"lm": "Sun, 27 Dec 2026 14:37:06 GMT"
+"etag": "\"dnw7n83sn28y-d5n\"",
+"lm": "Mon, 28 Dec 2026 08:08:00 GMT"
 },
 "https://mobilegamer.biz/feed/": {
 "etag": "\"b5471c39ba0f9a7c5ad9b6e703acb680\"",
@@ -80,8 +80,8 @@
 "lm": "Sun, 27 Dec 2026 12:25:25 GMT"
 },
 "https://talkingfingers.net/news.xml": {
-"etag": "W/\"6b311b8a-5af6c\"",
-"lm": "Sun, 27 Dec 2026 14:07:06 GMT"
+"etag": "W/\"6b31afd1-5af6c\"",
+"lm": "Mon, 28 Dec 2026 00:39:45 GMT"
 },
 "https://web.dev/feed.xml": {
 "etag": "",
@@ -96,8 +96,8 @@
 "lm": "Mon, 23 Nov 2026 01:41:57 GMT"
 },
 "https://www.ftc.gov/feeds/press-release-consumer-protection.xml": {
-"etag": "W/\"1798382058\"",
-"lm": "Sun, 27 Dec 2026 14:34:18 GMT"
+"etag": "W/\"1798445377\"",
+"lm": "Mon, 28 Dec 2026 08:09:37 GMT"
 },
 "https://www.gamedev.net/rss/": {
 "etag": "",
@@ -105,11 +105,11 @@
 },
 "https://www.gamedeveloper.com/rss.xml": {
 "etag": "",
-"lm": "Sun, 27 Dec 2026 14:38:15 GMT"
+"lm": "Mon, 28 Dec 2026 08:09:58 GMT"
 },
 "https://www.gamesindustry.biz/feed": {
 "etag": "",
-"lm": "Sat, 26 Dec 2026 11:55:00 GMT"
+"lm": "Sun, 27 Dec 2026 16:12:00 GMT"
 },
 "https://www.mrmoneymustache.com/feed/": {
 "etag": "\"bbf685707e6694e3412fa8436122977f\"",
@@ -121,7 +121,7 @@
 },
 "https://www.pocketgamer.biz/index.rss": {
 "etag": "",
-"lm": "Thu, 24 Dec 2026 22:41:59 GMT"
+"lm": "Thu, 24 Dec 2026 22:18:09 GMT"
 },
 "https://www.pocketgamer.biz/rss/": {
 "etag": "",
@@ -129,18 +129,18 @@
 },
 "https://www.searchenginejournal.com/feed/": {
 "etag": "",
-"lm": "Sun, 27 Dec 2026 06:20:33 GMT"
+"lm": "Mon, 28 Dec 2026 08:06:41 GMT"
 },
 "https://www.sec.gov/news/pressreleases.rss": {
-"etag": "\"1798381127\"",
-"lm": "Sun, 27 Dec 2026 14:18:47 GMT"
+"etag": "\"1798442688\"",
+"lm": "Mon, 28 Dec 2026 07:24:48 GMT"
 },
 "https://www.smashingmagazine.com/feed/": {
-"etag": "\"e8c79a75bdb2b891ae14b3b487e00685-ssl\"",
+"etag": "\"2f8ca1e1ee4d3aeff929b9cfa3a7fa6d-ssl\"",
 "lm": ""
 },
 "https://www.whitecoatinvestor.com/feed/": {
-"etag": "\"2a6b8225b065df4448f29be2389b3c32\"",
-"lm": "Sun, 27 Dec 2026 13:49:17 GMT"
+"etag": "\"d3a8538a39e39911433440bd90227a94\"",
+"lm": "Mon, 28 Dec 2026 07:30:11 GMT"
 }
 }
