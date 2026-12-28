@@ -1,0 +1,289 @@
+{
+ "date": "2026-12-28",
+ "articles": [
+  {
+   "id": "b8ecf05da1",
+   "sid": "b8ecf05da1",
+   "rev": 0,
+   "title": "Mistral confirmed that an intruder reached a limited number of Vibe cloud sandboxes created on November 3 and 4",
+   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "summary": "They may have held source code from GitHub, uploaded files, session history, and stored passwords, keys and tokens. Mistral says it cut off access within hours, but “cannot confirm precisely” what was there or what was…",
+   "published": "2026-12-27T00:00:00Z",
+   "day_only": true,
+   "source": "thehackernews.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-28",
+   "sec": "agent",
+   "weight": 999,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-28T17:55:35Z",
+   "since": "2026-12-28T17:55:35Z",
+   "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1600/mistral.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "b6231b7ed1",
+   "sid": "b6231b7ed1",
+   "rev": 0,
+   "title": "Ant Group released the weights of two Agent-Venus models, tuned for tool use, terminal work and controlling a computer",
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+   "summary": "The smaller has 35B parameters, 3B active, under Apache 2.0, and its example setup runs on one GPU. The larger has 125B, 6B active, under the Qwen Community License 1.0. In Ant’s own tests the larger one came first on…",
+   "published": "2026-12-23T00:00:00Z",
+   "day_only": true,
+   "source": "huggingface.co",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-28",
+   "sec": "model",
+   "weight": 60,
+   "topics": [
+    "agents",
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-28T17:55:35Z",
+   "since": "2026-12-28T17:55:35Z",
+   "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/Agent-Venus-35BA3B.png",
+   "img_via": "host"
+  },
+  {
+   "id": "e883d011cc",
+   "sid": "e883d011cc",
+   "rev": 0,
+   "title": "Picking the right server saves far more than tuning it",
+   "url": "https://arxiv.org/abs/2612.40066",
+   "summary": "Amazon researchers found that the cloud instance, serving framework, number format and number of GPUs changed the cost of running a model by up to 4 times. Engine settings usually moved it by a few percent. Their open…",
+   "published": "2026-12-23T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-28",
+   "sec": "infra",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-28T17:55:35Z",
+   "since": "2026-12-28T17:55:35Z"
+  },
+  {
+   "id": "364f97facb",
+   "sid": "364f97facb",
+   "rev": 0,
+   "title": "Most trouble with building MCP servers is ordinary software trouble",
+   "url": "https://arxiv.org/abs/2612.38522",
+   "summary": "A study of 485 GitHub issues from FastMCP and the Python, TypeScript and C# SDKs found that misusing the framework, bad configuration and server code errors caused 57% of them. When a build failed, dependencies…",
+   "published": "2026-12-23T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-28",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-28T17:55:35Z",
+   "since": "2026-12-28T17:55:35Z"
+  },
+  {
+   "id": "9ec1b0b832",
+   "sid": "9ec1b0b832",
+   "rev": 0,
+   "title": "An agent’s long-term memory can end up granting permissions nobody gave",
+   "url": "https://arxiv.org/abs/2612.40629",
+   "summary": "A web page plants an address, a later summary merges it with a real request, and the agent sends the report there. Researchers added a check that a user had approved each sensitive value before the tool runs…",
+   "published": "2026-12-24T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-28",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-28T17:55:35Z",
+   "since": "2026-12-28T17:55:35Z"
+  },
+  {
+   "id": "8c0905a306",
+   "sid": "8c0905a306",
+   "rev": 0,
+   "title": "Perplexity has a coding agent check the previous day’s merged pull requests against production speed every weekday morning",
+   "url": "https://thenewstack.io/perplexity-agents-faster-sessions/",
+   "summary": "When a page gets slower, the agent reproduces the problem and drafts a fix with before-and-after timings. An engineer reviews and merges it. The company says switching sessions has become 37% faster since early…",
+   "published": "2026-12-26T00:00:00Z",
+   "day_only": true,
+   "source": "thenewstack.io",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-28",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-28T17:55:35Z",
+   "since": "2026-12-28T17:55:35Z",
+   "img": "https://cdn.thenewstack.io/media/2026/12/f5e03689-getty-images-gqt9thjodyc-unsplash-scaled.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "37eefa4e55",
+   "sid": "37eefa4e55",
+   "rev": 0,
+   "title": "Web agents often read page code full of things no user can see or click",
+   "url": "https://arxiv.org/abs/2612.38033",
+   "summary": "Stripping hidden and disabled elements made page snapshots more than half smaller across 42 test tasks and three models. Success was 60.3% with the filter and 57.1% without, too close to call a real gain. The code is…",
+   "published": "2026-12-22T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-28",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-28T17:55:35Z",
+   "since": "2026-12-28T17:55:35Z"
+  },
+  {
+   "id": "3cbd52fb1c",
+   "sid": "3cbd52fb1c",
+   "rev": 0,
+   "title": "Notes passed from one agent to the next can change the decision even when no topic is lost",
+   "url": "https://arxiv.org/abs/2612.40097",
+   "summary": "Across 360 tasks, agents working from a handoff note reversed 32.7% of the decisions they made with the full record. In 16.8% of single handoffs, a claim changed status, such as a requirement turning into a suggestion…",
+   "published": "2026-12-24T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-28",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-28T17:55:35Z",
+   "since": "2026-12-28T17:55:35Z"
+  },
+  {
+   "id": "0f1ee0be94",
+   "sid": "0f1ee0be94",
+   "rev": 0,
+   "title": "Google is limiting what its Gemini Carbon and Neon models will do with cryptography",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "summary": "They should refuse to help break widely used schemes or weaken the math behind them. Porting code to post-quantum cryptography, studying attacks and formal proofs stay allowed. Google admits some refusals will be…",
+   "published": "2026-12-27T00:00:00Z",
+   "day_only": true,
+   "source": "deepmind.google",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-28",
+   "sec": "model",
+   "weight": 5,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-28T08:10:27Z",
+   "since": "2026-12-28T08:10:27Z"
+  },
+  {
+   "id": "29b8e9ed2a",
+   "sid": "29b8e9ed2a",
+   "rev": 0,
+   "title": "Some Chinese developers are putting their work under a “No Claude” licence, MITNC-1.0",
+   "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
+   "summary": "It follows MIT but gives no rights to Anthropic, after the company limited help with AI pretraining research. An Ant Group team used it for RefineICL-2, a model for tabular data. Ordinary users may still work on the…",
+   "published": "2026-12-27T00:00:00Z",
+   "day_only": true,
+   "source": "scmp.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-28",
+   "sec": "model",
+   "weight": 5,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-28T17:55:35Z",
+   "since": "2026-12-28T17:55:35Z",
+   "img": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/27/5ef49e1d-8b0e-4ab3-a245-35bcb7e32fc3_fa6059ed.jpg?itok=xNaR72i8&v=1798361898",
+   "img_via": "og"
+  },
+  {
+   "id": "8d2fc22c3a",
+   "sid": "8d2fc22c3a",
+   "rev": 0,
+   "title": "Claude Desktop for Windows reportedly contained a hidden device check that ran after sign-in",
+   "url": "https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md",
+   "summary": "An unofficial teardown says it could build a 136-field report covering hardware, security settings and proxy use. The author tested it offline and doesn’t know what real sessions sent or how Anthropic used it. Press…",
+   "published": "2026-12-28T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-28",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-28T17:55:35Z",
+   "since": "2026-12-28T17:55:35Z",
+   "img": "https://opengraph.githubassets.com/e88da9a6fd1f4ef057d6a26e91eb71e74c5d750bd5d12ef659a499ae1c09764d/LiteLoaderCC/claude-risk-control-report",
+   "img_via": "og"
+  },
+  {
+   "id": "626b39bb7f",
+   "sid": "626b39bb7f",
+   "rev": 0,
+   "title": "Giving an AI reviewer the spec in pieces finds more bugs than giving it all at once",
+   "url": "https://arxiv.org/abs/2612.37939",
+   "summary": "Researchers had an agent check code against a written specification in 87 cases with a known bug. Separate sessions for each group of requirements found 26 of the 87, against 18 for one long session, but used the most…",
+   "published": "2026-12-22T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-28",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-28T17:55:35Z",
+   "since": "2026-12-28T17:55:35Z"
+  }
+ ]
+}
