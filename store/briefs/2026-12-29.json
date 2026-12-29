@@ -1,0 +1,359 @@
+{
+ "date": "2026-12-29",
+ "articles": [
+  {
+   "id": "10b019e789",
+   "sid": "10b019e789",
+   "rev": 0,
+   "title": "Attackers are exploiting CVE-2026-81735, rated 10.0, in the MCP servers from ByteDance’s UI-TARS-desktop project",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "summary": "In HTTP mode they listen on every network interface and ask for no login, so anyone who can reach the port can run commands or open files. The fix was merged on GitHub in July but never published to npm, and the project…",
+   "published": "2026-12-29T00:00:00Z",
+   "day_only": true,
+   "source": "thehackernews.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-29",
+   "sec": "agent",
+   "weight": 999,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-29T15:39:49Z",
+   "since": "2026-12-29T15:39:49Z",
+   "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWd0uL7sGy1-VZQHmPolv98vhTACJphpWo-LFw5O7iSR9pFzRuII_-EdHZ6FqUIP39U5DFSpYNal1v5kr6OGT29aT94KTkkCBPMDvsDWiObj4PnCExOWYdn0o85fxgfqZiQZsbwztY7j5AbWbyhH-UTUycpLfNdo4jc9X6e2dGREp0_BOKa35JFnvqJ84j/s1600/byte.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "83b318f37c",
+   "sid": "83b318f37c",
+   "rev": 0,
+   "title": "Moonshot opened API access to Kimi K3.2 Flash, six days after launching it in its own apps",
+   "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart.md",
+   "summary": "The model ID is kimi-k3.2-flash, with a 1M-token context, at $0.30 input, $1.20 output and $0.006 cached input per million tokens. Thinking can’t be turned off, and the default effort is max. Moonshot suggests low to…",
+   "published": "2026-12-28T00:00:00Z",
+   "day_only": true,
+   "source": "platform.kimi.ai",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-29",
+   "sec": "model",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-29T15:39:49Z",
+   "since": "2026-12-29T15:39:49Z"
+  },
+  {
+   "id": "0ba1ee97f8",
+   "sid": "0ba1ee97f8",
+   "rev": 0,
+   "title": "An inference server can drop old tool results from an agent’s cache with little effect on what the agent does next",
+   "url": "https://arxiv.org/abs/2612.44916",
+   "summary": "Researchers tested three open-weight models on coding and search tasks. Removing up to 81.4% of the context changed the next action at least 83.7% less than wiping the whole history. Rebuilding an evicted cache from…",
+   "published": "2026-12-28T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-29",
+   "sec": "infra",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-29T15:39:49Z",
+   "since": "2026-12-29T15:39:49Z"
+  },
+  {
+   "id": "e2350a6569",
+   "sid": "e2350a6569",
+   "rev": 0,
+   "title": "Ant Group released LLaDA3.0-Live, a Chinese and English voice model that listens while it talks",
+   "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live",
+   "summary": "It drafts several tokens at once by diffusion, then checks them in order, averaging 2.63 tokens per step. It has 7.9B parameters, 1.3B active, and a live demo runs on one GPU. Ant reports that it stops talking about 600…",
+   "published": "2026-12-28T00:00:00Z",
+   "day_only": true,
+   "source": "huggingface.co",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-29",
+   "sec": "model",
+   "weight": 60,
+   "topics": [
+    "ai-research"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-29T15:39:49Z",
+   "since": "2026-12-29T15:39:49Z",
+   "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/LLaDA3.0-Live.png",
+   "img_via": "host"
+  },
+  {
+   "id": "02098b1a61",
+   "sid": "02098b1a61",
+   "rev": 0,
+   "title": "Anthropic has confirmed the hidden device check in Claude Desktop reported yesterday",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "summary": "It says the fraud-prevention test ran from December 15 to 27 on fewer than 10% of Free, Pro, Max and Ultra accounts, and collected device, hardware, system and network details. It says the test didn’t read chats…",
+   "published": "2026-12-28T00:00:00Z",
+   "day_only": true,
+   "source": "support.claude.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-29",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-29T15:39:49Z",
+   "since": "2026-12-29T15:39:49Z"
+  },
+  {
+   "id": "eb2ba05f71",
+   "sid": "eb2ba05f71",
+   "rev": 0,
+   "title": "AWS published its first full guide to Bedrock Managed Agents for OpenAI, in preview since September",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+   "summary": "AWS runs the Codex agent loop and stores the sessions, while commands run on your machines or in your AWS account. It is available in three US regions and Mumbai. There is no fee beyond model and AWS usage. The docs…",
+   "published": "2026-12-28T00:00:00Z",
+   "day_only": true,
+   "source": "aws.amazon.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-29",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents",
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-29T15:39:49Z",
+   "since": "2026-12-29T15:39:49Z",
+   "img": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-22647-featured-image-1-1121x630.png",
+   "img_via": "og"
+  },
+  {
+   "id": "527dadd40d",
+   "sid": "527dadd40d",
+   "rev": 0,
+   "title": "An AI code reviewer gets cheaper when it is handed the evidence up front instead of searching for it",
+   "url": "https://arxiv.org/abs/2612.45092",
+   "summary": "FlashCodeReview collects a change and the code it depends on, then runs two reviews side by side: one for errors, one for behavior that changed. Across five models it used 59.6% to 95.4% fewer tokens per pull request…",
+   "published": "2026-12-28T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-29",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "ai-coding"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-29T15:39:49Z",
+   "since": "2026-12-29T15:39:49Z"
+  },
+  {
+   "id": "306051bca8",
+   "sid": "306051bca8",
+   "rev": 0,
+   "title": "Google will start charging extra to store prompts in the cache on all Gemini 4 models from January 12, 2027",
+   "url": "https://ai.google.dev/gemini-api/docs/caching",
+   "summary": "Cache writes will cost 1.25 times the normal input rate. Reads keep their 95% discount, and cached prompts will last at least five minutes. Caching is on by default, so requests that rarely repeat will cost more unless…",
+   "published": "2026-12-11T00:00:00Z",
+   "day_only": true,
+   "source": "ai.google.dev",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-29",
+   "sec": "infra",
+   "weight": 60,
+   "topics": [
+    "prompting",
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-29T15:39:49Z",
+   "since": "2026-12-29T15:39:49Z",
+   "img": "https://ai.google.dev/static/site-assets/images/share-ais-513315318.png",
+   "img_via": "og"
+  },
+  {
+   "id": "1bf85f75fe",
+   "sid": "1bf85f75fe",
+   "rev": 0,
+   "title": "Netflix cut the time to run its machine learning over a new episode from about nine hours to one, using the same models",
+   "url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4",
+   "summary": "Measuring first showed that only 39% of the time was computing. The rest was waiting on job queues, start-up and repeated work. The new platform skips finished work, avoids queuing for GPUs it won’t use and gives every…",
+   "published": "2026-12-28T00:00:00Z",
+   "day_only": true,
+   "source": "netflixtechblog.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-29",
+   "sec": "study",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-29T15:39:49Z",
+   "since": "2026-12-29T15:39:49Z"
+  },
+  {
+   "id": "ca957500b4",
+   "sid": "ca957500b4",
+   "rev": 0,
+   "title": "A test of five Chinese open-weight models found no sign of hidden malice, though it can’t rule out a secret trigger",
+   "url": "https://arxiv.org/abs/2612.45073",
+   "summary": "In 14,067 agent sessions seeded with fake credentials, none sent one to an unrelated host. When Python’s package index was blocked, they tried a Chinese mirror in 30% of sessions, against 2% for US models. DeepSeek V4.1…",
+   "published": "2026-12-28T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-29",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-29T15:39:49Z",
+   "since": "2026-12-29T15:39:49Z"
+  },
+  {
+   "id": "11e7eb67fd",
+   "sid": "11e7eb67fd",
+   "rev": 0,
+   "title": "A good grade on code says little about whether the student can explain it",
+   "url": "https://arxiv.org/abs/2612.43630",
+   "summary": "In nearly 600 written exams across two programming courses, an AI asked students about specific lines they had submitted. Higher code scores didn’t go with better explanations in either course, including the one that…",
+   "published": "2026-12-27T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-29",
+   "sec": "study",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-29T15:39:49Z",
+   "since": "2026-12-29T15:39:49Z"
+  },
+  {
+   "id": "27e5dd0797",
+   "sid": "27e5dd0797",
+   "rev": 0,
+   "title": "The payments company WEX described the shared MCP gateway that nearly 6,500 employees and its agents use to reach Jira…",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+   "summary": "The payments company WEX described the shared MCP gateway that nearly 6,500 employees and its agents use to reach Jira, GitHub, Splunk and other systems. Calls made for a person run with that person’s own permissions…",
+   "published": "2026-12-28T00:00:00Z",
+   "day_only": true,
+   "source": "aws.amazon.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-29",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-29T15:39:49Z",
+   "since": "2026-12-29T15:39:49Z",
+   "img": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-20428-featured-image-1121x630.png",
+   "img_via": "og"
+  },
+  {
+   "id": "80a567fdb1",
+   "sid": "80a567fdb1",
+   "rev": 0,
+   "title": "Google will remove base_environment from its Gemini managed agents API on January 15, 2027",
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "summary": "Existing calls work until then. Agents used by one person should switch to environment, which keeps a sandbox between sessions. Agents serving several people should move to the new agent templates, which give each user…",
+   "published": "2026-12-22T00:00:00Z",
+   "day_only": true,
+   "source": "ai.google.dev",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-29",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-29T15:39:49Z",
+   "since": "2026-12-29T15:39:49Z",
+   "img": "https://ai.google.dev/static/site-assets/images/share-ais-513315318.png",
+   "img_via": "og"
+  },
+  {
+   "id": "9a1e48027e",
+   "sid": "9a1e48027e",
+   "rev": 0,
+   "title": "An attacker who broke into a company’s web app took the master key of its LiteLLM gateway and created a new key with a $1 million…",
+   "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+   "summary": "An attacker who broke into a company’s web app took the master key of its LiteLLM gateway and created a new key with a $1 million budget. The researchers at Lupovis say the attacker then confirmed nine working AI…",
+   "published": "2026-12-28T00:00:00Z",
+   "day_only": true,
+   "source": "thehackernews.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-29",
+   "sec": "agent",
+   "weight": 5,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-29T15:39:49Z",
+   "since": "2026-12-29T15:39:49Z",
+   "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhet9U4XF9y-7neLhAkXNmHy_Jc-sHzZZTH95ruVsQ-xeLB6gZyg5Mq1tOWAVkMuJlEBn4WWljxeBTzbwkn_LquWjqqyrArRKapJJFZb5vcPRgyjg_Ct2rPUxfwSVQLIylUY5XKQTtkgg_dPz9fBJc0IHVt8fOqHHYYexvXLPyr_E0ITBJTeqIfSxajpRI_/s1600/llm-keys.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "b21333ec0d",
+   "sid": "b21333ec0d",
+   "rev": 0,
+   "title": "Claude Code’s creator, Boris Cherny, asked Claude to study a project’s past bugs and write the automated checks that would have…",
+   "url": "https://thenewstack.io/claude-generated-ci-checks/",
+   "summary": "Claude Code’s creator, Boris Cherny, asked Claude to study a project’s past bugs and write the automated checks that would have stopped them, with a target of 90%. He says it reached 30% to 40% on Claude Code’s own…",
+   "published": "2026-12-28T00:00:00Z",
+   "day_only": true,
+   "source": "thenewstack.io",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-29",
+   "sec": "study",
+   "weight": 5,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-29T15:39:49Z",
+   "since": "2026-12-29T15:39:49Z",
+   "img": "https://cdn.thenewstack.io/media/2026/12/dda1616d-imkara-visual-euloim1zo1s-unsplash-scaled.jpg",
+   "img_via": "og"
+  }
+ ]
+}
