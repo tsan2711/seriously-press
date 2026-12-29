@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated": "2026-12-29T15:39:49Z",
+ "generated": "2026-12-29T15:51:05Z",
  "articles": [
   {
    "title": "Attackers are exploiting CVE-2026-81735, rated 10.0, in the MCP servers from ByteDance’s UI-TARS-desktop project",
@@ -592,7 +592,7 @@
    "published": "2026-12-27T18:46:34Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 412,
+   "points": 413,
    "comments": 150,
    "engagement": 1.0,
    "topic_by": "keyword",
@@ -646,8 +646,8 @@
    "published": "2026-12-28T07:38:47Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 2078,
-   "comments": 865,
+   "points": 2079,
+   "comments": 866,
    "engagement": 1.0,
    "topic_by": "none",
    "id": "d026d5f2b1",
@@ -694,7 +694,7 @@
    "published": "2026-12-28T01:14:56Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 260,
+   "points": 261,
    "comments": 681,
    "engagement": 1.0,
    "topic_by": "none",
@@ -763,7 +763,7 @@
    "published": "2026-12-27T23:05:55Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 622,
+   "points": 623,
    "comments": 440,
    "engagement": 1.0,
    "topic_by": "keyword",
@@ -812,8 +812,8 @@
    "published": "2026-12-29T11:37:46Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 399,
-   "comments": 224,
+   "points": 408,
+   "comments": 227,
    "engagement": 1.0,
    "topic_by": "none",
    "id": "275a1740d5",
@@ -861,12 +861,12 @@
   {
    "title": "SomebodyGPT – Humans Replace AI",
    "url": "https://somebodygpt.com/",
-   "summary": "",
+   "summary": "Slower, moodier and wrong more often. Ask it anything, or be the upgrade.",
    "published": "2026-12-28T12:39:41Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 393,
-   "comments": 178,
+   "points": 394,
+   "comments": 180,
    "engagement": 1.0,
    "topic_by": "none",
    "id": "3afe6d22ea",
@@ -874,7 +874,12 @@
    "desks": [
     "marketing"
    ],
-   "summary_by": "none",
+   "summary_by": "meta",
+   "img": "img/661b0f4ab3aec1ad.webp",
+   "img_via": "og",
+   "img_remote": "https://somebodygpt.com/og.png?v=2",
+   "img_w": 640,
+   "img_h": 360,
    "sid": "3afe6d22ea",
    "status": "new",
    "rev": 0,
@@ -3190,32 +3195,6 @@
    "since": "2026-12-24T06:28:56Z"
   },
   {
-   "title": "FTC Warns Four Companies About Compliance with Children’s Privacy Law",
-   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law",
-   "summary": "The Federal Trade Commission sent letters to four operators of apps and websites that may be child directed warning them that their data collection and use practices may violate the Children’s Online…",
-   "published": "2026-12-22T12:00:00Z",
-   "source": "FTC",
-   "source_id": "ftc-consumer",
-   "img": "img/f7f94de22ab93f30.webp",
-   "engagement": 0.0,
-   "topic_by": "none",
-   "id": "776aedaaed",
-   "topics": [],
-   "desks": [
-    "finance"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://www.ftc.gov/themes/custom/ftc_uswds/img/ftc_social_share_default_en.jpg",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "776aedaaed",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2026-12-25T06:53:15Z",
-   "since": "2026-12-25T06:53:15Z"
-  },
-  {
    "title": "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy",
    "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
    "summary": "The Federal Trade Commission, along with Pennsylvania and Utah, sued the popular gaming service Roblox and its CEO for failing to protect children and teens from predators on the service, deceiving…",
@@ -3236,6 +3215,32 @@
    "img_w": 640,
    "img_h": 360,
    "sid": "fa16a5e008",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-25T06:53:15Z",
+   "since": "2026-12-25T06:53:15Z"
+  },
+  {
+   "title": "FTC Warns Four Companies About Compliance with Children’s Privacy Law",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law",
+   "summary": "The Federal Trade Commission sent letters to four operators of apps and websites that may be child directed warning them that their data collection and use practices may violate the Children’s Online…",
+   "published": "2026-12-22T12:00:00Z",
+   "source": "FTC",
+   "source_id": "ftc-consumer",
+   "img": "img/f7f94de22ab93f30.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "776aedaaed",
+   "topics": [],
+   "desks": [
+    "finance"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://www.ftc.gov/themes/custom/ftc_uswds/img/ftc_social_share_default_en.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "776aedaaed",
    "status": "repeat",
    "rev": 0,
    "first_seen": "2026-12-25T06:53:15Z",
@@ -5086,7 +5091,7 @@
     "url": "https://github.com/walidboulanouar/freefall",
     "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with…",
     "source": "GitHub",
-    "blurb": "8 cuộc thảo luận về Mô hình ngôn ngữ trong 30 ngày; sôi nhất trên GitHub (46804 điểm, 0 bình luận)."
+    "blurb": "8 cuộc thảo luận về Mô hình ngôn ngữ trong 30 ngày; sôi nhất trên GitHub (46812 điểm, 0 bình luận)."
    },
    {
     "topic": "agents",
@@ -5095,7 +5100,7 @@
     "url": "https://github.com/future-agi/omega",
     "title": "future-agi/omega: Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "source": "GitHub",
-    "blurb": "7 cuộc thảo luận về Agent & công cụ trong 30 ngày; sôi nhất trên GitHub (7632 điểm, 0 bình luận)."
+    "blurb": "7 cuộc thảo luận về Agent & công cụ trong 30 ngày; sôi nhất trên GitHub (7637 điểm, 0 bình luận)."
    },
    {
     "topic": "graphics",
@@ -5104,7 +5109,7 @@
     "url": "https://github.com/wrong-nebula/sculta",
     "title": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling…",
     "source": "GitHub",
-    "blurb": "2 cuộc thảo luận về Đồ hoạ & shader trong 30 ngày; sôi nhất trên GitHub (41726 điểm, 0 bình luận)."
+    "blurb": "2 cuộc thảo luận về Đồ hoạ & shader trong 30 ngày; sôi nhất trên GitHub (41731 điểm, 0 bình luận)."
    }
   ],
   "design": [
