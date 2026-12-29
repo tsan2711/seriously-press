@@ -517,6 +517,16 @@ def render_all(ctx):
     bind(ctx)
     out = {"index.html": page("home", "Trang chủ", home()), "article.html": page("article", L["title"], article(), "none"), "picker.html": page("picker", "Chọn người đọc", picker(), "me"),
            "me.html": page("me", "Của tôi", me())}
+    # Số chọn lọc có ngày và đường dẫn riêng, độc lập với ngày của nguồn RSS.
+    for path in sorted(glob.glob(f"{ROOT}/web/chon-loc-????-??-??.html")):
+        name = os.path.basename(path)
+        with open(path, encoding="utf8") as issue:
+            out[name] = issue.read()
+        date = dt.date.fromisoformat(name[9:-5])
+        title = re.search(r"<h1>([^<]+)</h1>", out[name])[1]
+        link = (f'<aside class="mk"><a href="{e(name)}"><strong>Chọn lọc {date:%d/%m/%Y}</strong>'
+                f' · {e(title)} →</a></aside>')
+        out["index.html"] = out["index.html"].replace('<div class="home">', '<div class="home">' + link, 1)
     for x in B.DAYS[:-1]: out[daily.name(x)] = page("home", f"Bản tin {day_label(x)}", day_page(x), "none")
     for old, tab in (("journal", "lich-su"), ("memory", "bo-nho"), ("settings", "cai-dat")): out[f"{old}.html"] = redirect(f"me.html#{tab}")
     out["topics.html"] = page("desk", "Chủ đề", topics_index(), "topics")
