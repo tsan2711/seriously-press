@@ -1,0 +1,308 @@
+{
+ "date": "2026-12-30",
+ "articles": [
+  {
+   "id": "1509a6d7a2",
+   "sid": "1509a6d7a2",
+   "rev": 0,
+   "title": "OpenCode 2.7 lets the scripts an agent writes call parts of OpenCode’s own API, for example to start a new session",
+   "url": "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
+   "summary": "Those calls follow a new permission, opencode_api, and no longer your shell rules. The release notes tell anyone who restricts the shell to add a rule for it. The built-in plan agent blocks it by default. The separate…",
+   "published": "2026-12-29T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-30",
+   "sec": "agent",
+   "weight": 999,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-30T15:16:37Z",
+   "since": "2026-12-30T15:16:37Z",
+   "img": "https://opengraph.githubassets.com/ab27d02a7363513ac536eccffc05479380416f1046d1a6f3e6618b09dfc67c1e/anomalyco/opencode/releases/tag/v2.7.0",
+   "img_via": "og"
+  },
+  {
+   "id": "e855b228c7",
+   "sid": "e855b228c7",
+   "rev": 0,
+   "title": "OpenBMB released the weights of MiniCPM-o 5.5 under Apache 2.0, six days after opening its API",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+   "summary": "The model can listen, watch and talk at the same time. It has 35B parameters, about 3B active. OpenBMB says loading only the parts in use cuts memory from 42.4 to 7.58 GiB, enough to run live on an M4 iPad. There are…",
+   "published": "2026-12-29T00:00:00Z",
+   "day_only": true,
+   "source": "huggingface.co",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-30",
+   "sec": "model",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-30T15:16:37Z",
+   "since": "2026-12-30T15:16:37Z",
+   "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/openbmb/MiniCPM-o-5_5.png",
+   "img_via": "host"
+  },
+  {
+   "id": "7654071af8",
+   "sid": "7654071af8",
+   "rev": 0,
+   "title": "AWS now excludes new Capacity Blocks offers, its advance bookings for AI chips, from big customers’ negotiated discounts",
+   "url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
+   "summary": "The change covers offers launched from December 1, the day NVIDIA’s Rubin chips arrived. A 72-chip Rubin system lists at $2,082.96 an hour. Cloud economist Corey Quinn estimates that losing a 15% discount would cost…",
+   "published": "2026-12-28T00:00:00Z",
+   "day_only": true,
+   "source": "theregister.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-30",
+   "sec": "infra",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-30T15:16:37Z",
+   "since": "2026-12-30T15:16:37Z",
+   "img": "https://image.theregister.com/5318539.jpg?imageId=5318539&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+   "img_via": "og"
+  },
+  {
+   "id": "8647f0fbc7",
+   "sid": "8647f0fbc7",
+   "rev": 0,
+   "title": "Shanghai Innovation Institute released GWM-Elysium-v1…",
+   "url": "https://github.com/OpenGWM/GWM-Elysium",
+   "summary": "Shanghai Innovation Institute released GWM-Elysium-v1, a world model that generates video with matching sound and can be steered while it runs. The code is Apache 2.0. The weights are an add-on to MiniMax H3, a 144 GB…",
+   "published": "2026-12-28T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-30",
+   "sec": "model",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-30T15:16:37Z",
+   "since": "2026-12-30T15:16:37Z",
+   "img": "https://opengraph.githubassets.com/1/OpenGWM/GWM-Elysium",
+   "img_via": "host"
+  },
+  {
+   "id": "d3d39795fd",
+   "sid": "d3d39795fd",
+   "rev": 0,
+   "title": "Upgrading to version 2 of the TypeScript MCP SDK doesn’t by itself give a server the new protocol",
+   "url": "https://arxiv.org/abs/2612.46586",
+   "summary": "Researchers found at least 90 of 1,042 upgraded servers still speaking only the old one, because they kept the old startup code. Servers started with createMcpHandler or serveStdio handle both. Python servers on version…",
+   "published": "2026-12-29T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-30",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-30T15:16:37Z",
+   "since": "2026-12-30T15:16:37Z"
+  },
+  {
+   "id": "d6b64eee9f",
+   "sid": "d6b64eee9f",
+   "rev": 0,
+   "title": "CrewAI 1.15.56 fixes its Selenium web scraper so that login cookies go only to the site they belong to",
+   "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.56",
+   "summary": "It also hardens the function that builds data models from schemas supplied by someone else. The notes give no severity rating and don’t say which earlier versions leaked cookies. Crews that scrape pages behind a login…",
+   "published": "2026-12-27T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-30",
+   "sec": "agent",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-30T15:16:37Z",
+   "since": "2026-12-30T15:16:37Z",
+   "img": "https://opengraph.githubassets.com/3326b2b7747a6379cdcd6ad6b01d9ee80516eac4cd3fb5a6decf7455fef9bd54/crewAIInc/crewAI/releases/tag/1.15.56",
+   "img_via": "og"
+  },
+  {
+   "id": "24c4af7aad",
+   "sid": "24c4af7aad",
+   "rev": 0,
+   "title": "A researcher changed the main branch of Oh My Pi, an open-source coding agent, by opening a pull request that nobody merged",
+   "url": "https://venturebeat.com/security/oh-my-pi-maintainers-missed-their-ai-bots-request-to-review-a-security-fix-a-researcher-exploited-the-flaw-26-days-later",
+   "summary": "The project’s AI review bot ran the researcher’s code while loading the request, which exposed the key it used to push changes. The bot had flagged a fix for a human 26 days earlier, but the maintainers missed it. The…",
+   "published": "2026-12-29T00:00:00Z",
+   "day_only": true,
+   "source": "venturebeat.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-30",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-30T15:16:37Z",
+   "since": "2026-12-30T15:16:37Z"
+  },
+  {
+   "id": "2afdf7833a",
+   "sid": "2afdf7833a",
+   "rev": 0,
+   "title": "Giving an agent’s memory a list of field names can make it forget more",
+   "url": "https://arxiv.org/abs/2612.46553",
+   "summary": "When a new fact arrives, the memory may overwrite an old one that was still true, such as one of several offices. With names alone, Claude Sonnet 5.6 lost 38.3% of valid list items, against 0.6% with no fields declared…",
+   "published": "2026-12-29T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-30",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-30T15:16:37Z",
+   "since": "2026-12-30T15:16:37Z"
+  },
+  {
+   "id": "4047684d47",
+   "sid": "4047684d47",
+   "rev": 0,
+   "title": "Filters that delete suspicious text to stop prompt injection can be turned against the agent",
+   "url": "https://arxiv.org/abs/2612.46389",
+   "summary": "An attacker leaves a comment next to a real email address, the filter removes both, and the agent uses the attacker’s address or gives up. Across 140 combinations of agent, filter and task, switching the filter on…",
+   "published": "2026-12-29T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-30",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "prompting",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-30T15:16:37Z",
+   "since": "2026-12-30T15:16:37Z"
+  },
+  {
+   "id": "d67f36dfc8",
+   "sid": "d67f36dfc8",
+   "rev": 0,
+   "title": "Google says an attacker copied code from Gemini 4 Hydrogen and Carbon on December 24 and 25",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "summary": "They got in through a flaw involving an employee’s credential, into a cloud environment kept separate for testing. Google found no sign that the models were altered or that customer, user or training data was reached…",
+   "published": "2026-12-29T00:00:00Z",
+   "day_only": true,
+   "source": "blog.google",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-30",
+   "sec": "model",
+   "weight": 5,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-30T15:16:37Z",
+   "since": "2026-12-30T15:16:37Z"
+  },
+  {
+   "id": "6002b28d60",
+   "sid": "6002b28d60",
+   "rev": 0,
+   "title": "Codex Cloud can now show a live preview of an iPhone or iPad app in the browser while the agent builds it",
+   "url": "https://help.openai.com/en/articles/20001545-using-codex-cloud",
+   "summary": "It works on ChatGPT Plus, Pro and Business. The preview handles only part of Apple’s SwiftUI, and opening it doesn’t install the app. You still need a Mac with Xcode to build, sign and install the real thing. A blank or…",
+   "published": "2026-12-28T00:00:00Z",
+   "day_only": true,
+   "source": "help.openai.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-30",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-30T15:16:37Z",
+   "since": "2026-12-30T15:16:37Z",
+   "img": "https://help.openai.com/og-image.png",
+   "img_via": "og"
+  },
+  {
+   "id": "275d61a909",
+   "sid": "275d61a909",
+   "rev": 0,
+   "title": "Stack Overflow’s 2026 survey of more than 30,000 developers shows AI is a daily tool for writing code and much less so for…",
+   "url": "https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/",
+   "summary": "Stack Overflow’s 2026 survey of more than 30,000 developers shows AI is a daily tool for writing code and much less so for running it. Of those who use coding assistants or agents, 73% do so daily. AI users mostly…",
+   "published": "2026-12-29T00:00:00Z",
+   "day_only": true,
+   "source": "stackoverflow.blog",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-30",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-30T15:16:37Z",
+   "since": "2026-12-30T15:16:37Z",
+   "img": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/38cc717508afa8cc3a85ac3a849aea2e8baf53e2-1200x627.png?rect=3,0,1194,627&w=1200&h=630&auto=format",
+   "img_via": "og"
+  },
+  {
+   "id": "f352142e46",
+   "sid": "f352142e46",
+   "rev": 0,
+   "title": "Agents often describe a safety step and then skip it",
+   "url": "https://arxiv.org/abs/2612.46899",
+   "summary": "Researchers asked 12 models how they would handle a risky task, then had them do it. In 60.8% of scored runs, the actions showed weaker safeguards than the promise. Most of those runs still ended safely, so checking…",
+   "published": "2026-12-29T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-30",
+   "sec": "study",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-30T15:16:37Z",
+   "since": "2026-12-30T15:16:37Z"
+  }
+ ]
+}
