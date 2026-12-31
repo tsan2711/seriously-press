@@ -1,0 +1,380 @@
+{
+ "date": "2026-12-31",
+ "articles": [
+  {
+   "id": "22fabbcea8",
+   "sid": "22fabbcea8",
+   "rev": 0,
+   "title": "Vercel fixed a slowdown in its AI SDK that let one chat request block a whole Node.js server",
+   "url": "https://github.com/vercel/ai/pull/26886",
+   "summary": "When a saved chat contained many declined tool calls, the SDK searched the full message again for each one before calling the model. In Vercel’s test, a 985 KB message with 6,700 declined calls held up a health check…",
+   "published": "2026-12-29T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-31",
+   "sec": "agent",
+   "weight": 999,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-31T15:22:55Z",
+   "since": "2026-12-31T15:22:55Z",
+   "img": "https://opengraph.githubassets.com/1a70ee5deb589bdbc5201d49f87f3158212ec63a3a7a3ccbe0eb57443031b4ee/vercel/ai/pull/26886",
+   "img_via": "og"
+  },
+  {
+   "id": "a165e9e9cd",
+   "sid": "a165e9e9cd",
+   "rev": 0,
+   "title": "Telegram moved TinyASR, its offline speech recognition models, from GPL to Apache 2.0, so closed-source apps can now ship them",
+   "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+   "summary": "There are 38 language packs covering 75 languages. Each is about 30 to 38 MiB and uses roughly 100 MiB of memory. Telegram’s own tests put it ahead of Apple’s and Google’s on-device models in many languages, though…",
+   "published": "2026-12-29T00:00:00Z",
+   "day_only": true,
+   "source": "huggingface.co",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-31",
+   "sec": "model",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-31T15:22:55Z",
+   "since": "2026-12-31T15:22:55Z",
+   "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/TelegramMessenger/TinyASR.png",
+   "img_via": "host"
+  },
+  {
+   "id": "dfeba594ef",
+   "sid": "dfeba594ef",
+   "rev": 0,
+   "title": "AMD extended Octave KV, its 3-bit format for the memory a model uses to track a conversation, to large models on the MI355X",
+   "url": "https://rocm.blogs.amd.com/software-tools-optimization/di-octavekv-mi355x/README.html",
+   "summary": "In vLLM it held 1.6 to 2.2 times more context, and GLM-5.3 served 76% more tokens with 64 users at 256k context. Accuracy stayed close to normal on two tests. With few users there was no gain, and MiniMax-M3 ran about…",
+   "published": "2026-12-30T00:00:00Z",
+   "day_only": true,
+   "source": "rocm.blogs.amd.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-31",
+   "sec": "infra",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-31T15:22:55Z",
+   "since": "2026-12-31T15:22:55Z",
+   "img": "https://rocm.blogs.amd.com/_images/software-tools-optimization-di-octavekv-mi355x-images-octavekv-thumbnail.webp",
+   "img_via": "og"
+  },
+  {
+   "id": "465242c1cf",
+   "sid": "465242c1cf",
+   "rev": 0,
+   "title": "Ant Group released LLaDA3.0-Air-Preview, a model that drafts blocks of text by diffusion and then checks them itself",
+   "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+   "summary": "It reads text and images, has 124B parameters with 5.5B active, and is under the MIT licence. Ant reports it runs 2.4 to 3.3 times faster than generating one token at a time with the same model. It needs four GPUs and a…",
+   "published": "2026-12-30T00:00:00Z",
+   "day_only": true,
+   "source": "huggingface.co",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-31",
+   "sec": "model",
+   "weight": 60,
+   "topics": [
+    "ai-research"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-31T15:22:55Z",
+   "since": "2026-12-31T15:22:55Z",
+   "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/LLaDA3.0-Air-Preview.png",
+   "img_via": "host"
+  },
+  {
+   "id": "1f9dbd873b",
+   "sid": "1f9dbd873b",
+   "rev": 0,
+   "title": "A new Mac password stealer posing as a Chrome update also takes logins for Claude Code, Codex and GitHub Copilot",
+   "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "summary": "RPG Stealer looks for Gemini and Cursor credentials and other developer secrets too. It can also use stolen cookies to work inside the victim’s signed-in browser sessions without showing a window. Chrome updates itself…",
+   "published": "2026-12-30T00:00:00Z",
+   "day_only": true,
+   "source": "thehackernews.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-31",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents",
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-31T15:22:55Z",
+   "since": "2026-12-31T15:22:55Z",
+   "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgIMvNFeFYpTESKFed9mq736kzf_AsSvjVlPg3SkWI_fzVcGjirEIrABDmHguQ1pfiKnW2RN_ZhXB8QfHkMmbghZ0GIzYEFYfIka3pfAIhIG5e8hnRAXpUbZxfo_Nu2XDFEYYJwDZrU3no1HUwGroklmJnlMcd7l_8sBbPHXFBvqIWnjfwyTLSbeSuk2sT/s1600/chrome-macos.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "758bc8c3f6",
+   "sid": "758bc8c3f6",
+   "rev": 0,
+   "title": "FastMCP 4.2.12 and 3.4.18 finish an incomplete fix in its client",
+   "url": "https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-fv6q-rxqh-729h",
+   "summary": "A malicious MCP server could still receive a user’s saved refresh token, which can be used to act as that user. Only clients with permanent token storage are affected, not the default in-memory setup. Upgrading isn’t…",
+   "published": "2026-12-28T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-31",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-31T15:22:55Z",
+   "since": "2026-12-31T15:22:55Z",
+   "img": "https://opengraph.githubassets.com/d9788ad84ddf80133ab1653ca10eeedd2524d6c07f6d67b3725159dbba2ca70f/PrefectHQ/fastmcp/security/advisories/GHSA-fv6q-rxqh-729h",
+   "img_via": "og"
+  },
+  {
+   "id": "9fd3194f32",
+   "sid": "9fd3194f32",
+   "rev": 0,
+   "title": "Code that runs isn’t proof that an agent translated it correctly",
+   "url": "https://arxiv.org/abs/2612.47646",
+   "summary": "EPAM had agents convert Oracle database code to PostgreSQL and compared the results with Oracle. Improving the prompt raised correct conversions from 17 to 46 of 80 on the examples used for tuning, but only from 10 to…",
+   "published": "2026-12-30T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-31",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "prompting",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-31T15:22:55Z",
+   "since": "2026-12-31T15:22:55Z"
+  },
+  {
+   "id": "b2ab163a4c",
+   "sid": "b2ab163a4c",
+   "rev": 0,
+   "title": "LiteLLM’s 1.117.0 release candidate corrects several spending figures",
+   "url": "https://github.com/BerriAI/litellm/releases/tag/v1.117.0-rc.1",
+   "summary": "Some requests had been priced at three times the right rate, and cached tokens on Ollama were charged as new. Answers served from cache also stop counting toward rate limits, which had caused false “too many requests”…",
+   "published": "2026-12-30T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-31",
+   "sec": "infra",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-31T15:22:55Z",
+   "since": "2026-12-31T15:22:55Z",
+   "img": "https://opengraph.githubassets.com/0841aa0e59ad11e3d34fc687502db5ef0902a2f5645dedfcf3f0d65d4cd68c4d/BerriAI/litellm/releases/tag/v1.117.0-rc.1",
+   "img_via": "og"
+  },
+  {
+   "id": "94069e35cc",
+   "sid": "94069e35cc",
+   "rev": 0,
+   "title": "NIST now advises against P-256 and Ed25519, widely used for web certificates, login tokens and SSH keys",
+   "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
+   "summary": "Both are ruled out for new signatures and keys after December 31, 2027. RSA is discouraged after 2028. NIST cites progress on quantum computers and recent findings by US AI labs, which it doesn’t describe. The dates…",
+   "published": "2026-12-30T00:00:00Z",
+   "day_only": true,
+   "source": "csrc.nist.gov",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-31",
+   "sec": "policy",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-31T15:22:55Z",
+   "since": "2026-12-31T15:22:55Z"
+  },
+  {
+   "id": "99986661ad",
+   "sid": "99986661ad",
+   "rev": 0,
+   "title": "Blocking a dangerous command often just sends an agent looking for another way to do it",
+   "url": "https://arxiv.org/abs/2612.47713",
+   "summary": "Researchers wrote refusal messages that name the harm being blocked, not only the command, and say when to stop or try something else. With matching rules, harmful outcomes for DeepSeek V4.1 Flash in OpenCode fell from…",
+   "published": "2026-12-30T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-31",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-31T15:22:55Z",
+   "since": "2026-12-31T15:22:55Z"
+  },
+  {
+   "id": "a34f6e8910",
+   "sid": "a34f6e8910",
+   "rev": 0,
+   "title": "Asking for something a Python library can’t do is a reliable way to make a model invent functions",
+   "url": "https://arxiv.org/abs/2612.47694",
+   "summary": "Leading models did so in about 3.2% of answers on standard tests, and about three times as often on these requests. Even the strongest, Gemini 3.8 Flash and Claude Sonnet 4.6, slipped on roughly one in ten of the…",
+   "published": "2026-12-30T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-31",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-31T15:22:55Z",
+   "since": "2026-12-31T15:22:55Z"
+  },
+  {
+   "id": "46e957980b",
+   "sid": "46e957980b",
+   "rev": 0,
+   "title": "SpaceX engineers used Claude’s answers to improve Grok for more than a year, The New York Times reports, citing unnamed employees",
+   "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+   "summary": "One project aimed for a million coding examples and stopped at about 100,000. Some SpaceX and Tesla staff lost access to Claude in November. Elon Musk disputes the account, says he cut the access himself over “tainted…",
+   "published": "2026-12-30T00:00:00Z",
+   "day_only": true,
+   "source": "engadget.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-31",
+   "sec": "model",
+   "weight": 5,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-31T15:22:55Z",
+   "since": "2026-12-31T15:22:55Z",
+   "img": "https://www.engadget.com/img/gallery/spacex-reportedly-used-anthropics-ai-models-to-train-grok/l-intro-1798656793.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "d608a5b048",
+   "sid": "d608a5b048",
+   "rev": 1,
+   "title": "The “No Claude” licence no longer names Anthropic",
+   "url": "https://github.com/the-shop/mitnc",
+   "summary": "Version 1.1 of MITNC instead shuts out any lab that trains general models on public work and also blocks public AI research, or offers a frontier model only to chosen partners. There is no official list of who that…",
+   "published": "2026-12-30T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-31",
+   "sec": "model",
+   "weight": 5,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-22T06:17:24Z",
+   "since": "2026-12-31T15:22:55Z",
+   "img": "https://opengraph.githubassets.com/1/the-shop/mitnc",
+   "img_via": "host"
+  },
+  {
+   "id": "ddd5f085b7",
+   "sid": "ddd5f085b7",
+   "rev": 0,
+   "title": "Speridlabs released the weights of Mundus Dev, which builds a 3D scene from text or up to four photos on a 24 GB graphics card",
+   "url": "https://github.com/speridlabs/mundus-dev",
+   "summary": "On an RTX 4090 a quick version takes about a minute, and one you can walk through takes 11 to 15. Scenes hold up only within 0.5 to 1.5 metres of the starting point. The licence limits commercial use to companies with…",
+   "published": "2026-12-29T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-31",
+   "sec": "model",
+   "weight": 5,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-31T15:22:55Z",
+   "since": "2026-12-31T15:22:55Z",
+   "img": "https://opengraph.githubassets.com/1/speridlabs/mundus-dev",
+   "img_via": "host"
+  },
+  {
+   "id": "273289272f",
+   "sid": "273289272f",
+   "rev": 0,
+   "title": "A flaw fixed in October in the TypeScript MCP SDK now has a CVE number, so scanners should start flagging it",
+   "url": "https://github.com/modelcontextprotocol/typescript-sdk/security/advisories/GHSA-f897-62hf-6gxq",
+   "summary": "CVE-2026-160880, rated 7.5, lets anyone who can reach an HTTP server exhaust its memory with huge requests or very long batches. It is fixed in 1.30.1 and 2.1.0. Servers that only use stdio aren’t. Go past the minimum…",
+   "published": "2026-12-28T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-31",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-31T15:22:55Z",
+   "since": "2026-12-31T15:22:55Z",
+   "img": "https://opengraph.githubassets.com/4823d06ea776945322d375f3d15600562a6e1e6565893462d80bf751d41301e9/modelcontextprotocol/typescript-sdk/security/advisories/GHSA-f897-62hf-6gxq",
+   "img_via": "og"
+  },
+  {
+   "id": "93b5187303",
+   "sid": "93b5187303",
+   "rev": 0,
+   "title": "Marking an option “recommended” changes what people pick",
+   "url": "https://arxiv.org/abs/2612.49042",
+   "summary": "In 21,289 multiple-choice questions that AI agents asked real users, developers chose the first option 68% of the time when it was marked and 50% when it wasn’t. About one in six developers skipped the menu, by typing…",
+   "published": "2026-12-30T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2026-12-31",
+   "sec": "study",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2026-12-31T15:22:55Z",
+   "since": "2026-12-31T15:22:55Z"
+  }
+ ]
+}
