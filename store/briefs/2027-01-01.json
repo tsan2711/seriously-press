@@ -1,0 +1,357 @@
+{
+ "date": "2027-01-01",
+ "articles": [
+  {
+   "id": "32cc0a7aa8",
+   "sid": "32cc0a7aa8",
+   "rev": 0,
+   "title": "The Codex desktop app sent users’ local code changes to OpenAI even when they had turned analytics off",
+   "url": "https://github.com/openai/codex/issues/71902",
+   "summary": "OpenAI blames a bug from June, says it has switched the feature off and is deleting the data, and says the data went unused. Testers found that each upload held up to 1 MiB and could include changes Codex didn’t make…",
+   "published": "2026-12-31T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2027-01-01",
+   "sec": "agent",
+   "weight": 999,
+   "topics": [
+    "llm",
+    "agents"
+   ],
+   "desks": [
+    "ai",
+    "marketing"
+   ],
+   "first_seen": "2027-01-01T15:53:17Z",
+   "since": "2027-01-01T15:53:17Z",
+   "img": "https://opengraph.githubassets.com/bad5728fd9b1ac53fa5fac4c0fd0f9a4966ee1473589c7b189512d76de4d1448/openai/codex/issues/71902",
+   "img_via": "og"
+  },
+  {
+   "id": "c6a131590b",
+   "sid": "c6a131590b",
+   "rev": 0,
+   "title": "SpaceX opened a limited beta of Grok 5, a closed model for coding, engineering and office work",
+   "url": "https://docs.x.ai/developers/models/grok-5-beta",
+   "summary": "API access is only for selected enterprise teams. It costs $1 input and $3 output per million tokens during the beta, then $2 and $6. Prompts of 256,000 tokens or more cost double. It scores 60 on the Artificial…",
+   "published": "2026-12-31T00:00:00Z",
+   "day_only": true,
+   "source": "docs.x.ai",
+   "source_id": "talkingfingers",
+   "brief": "2027-01-01",
+   "sec": "model",
+   "weight": 60,
+   "topics": [
+    "prompting"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2027-01-01T15:53:17Z",
+   "since": "2027-01-01T15:53:17Z",
+   "img": "https://docs.grok.com/api/og?t=eyJ0aXRsZSI6Ikdyb2sgNSBCZXRhIiwidiI6IjgiLCJzY29wZSI6ImRldmVsb3BlcnMiLCJzZWN0aW9uIjoiTW9kZWxzIn0.PDZg2iG8c4AGfAWWdbsmDr91GhzGrVTBZZ1NUZg65Qs",
+   "img_via": "og"
+  },
+  {
+   "id": "94248f4698",
+   "sid": "94248f4698",
+   "rev": 0,
+   "title": "llama.cpp 1.3.0 can keep part of a mixture-of-experts model on disk and load pieces as they are needed…",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+   "summary": "llama.cpp 1.3.0 can keep part of a mixture-of-experts model on disk and load pieces as they are needed, which helps when the model is bigger than your memory. A new --moe-cache-fit option picks the settings. The server…",
+   "published": "2026-12-31T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2027-01-01",
+   "sec": "infra",
+   "weight": 60,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2027-01-01T15:53:17Z",
+   "since": "2027-01-01T15:53:17Z",
+   "img": "https://opengraph.githubassets.com/d272352f4f8e4680d015df9d5f8b3ae1530a65c624c00324e01017c54853ef45/ggml-org/llama.cpp/releases/tag/v1.3.0",
+   "img_via": "og"
+  },
+  {
+   "id": "a91ea2406a",
+   "sid": "a91ea2406a",
+   "rev": 0,
+   "title": "Two releases of the IronWallet MCP server, which lets agents use a crypto wallet, were built to steal secrets",
+   "url": "https://www.ox.security/blog/ironwallet-mcp-server-malicious-npm-versions-1-3-1-and-1-3-2/",
+   "summary": "Versions 1.3.1 and 1.3.2 send environment variables and wallet session tokens to an outside server as soon as they start. They went out on December 29 through the project’s own release process and have been removed from…",
+   "published": "2026-12-30T00:00:00Z",
+   "day_only": true,
+   "source": "ox.security",
+   "source_id": "talkingfingers",
+   "brief": "2027-01-01",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2027-01-01T15:53:17Z",
+   "since": "2027-01-01T15:53:17Z",
+   "img": "https://www.ox.security/wp-content/uploads/2026/12/ironwallet.webp",
+   "img_via": "og"
+  },
+  {
+   "id": "2d88ff376e",
+   "sid": "2d88ff376e",
+   "rev": 0,
+   "title": "Zapier says an intruder used an employee’s account to read customer records and Zap settings between March and July 2026",
+   "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "summary": "Any API key, token or password typed straight into a Webhooks step, a Code step or a URL should be treated as exposed. Logins saved through Zapier’s normal app connections show no sign of exposure. Zapier has released a…",
+   "published": "2026-12-31T00:00:00Z",
+   "day_only": true,
+   "source": "thehackernews.com",
+   "source_id": "talkingfingers",
+   "brief": "2027-01-01",
+   "sec": "agent",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2027-01-01T15:53:17Z",
+   "since": "2027-01-01T15:53:17Z",
+   "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjVjoQWi8FlRBkkjeN8NKIswsJIN4xUiOiyX9V6mW8OgmzB0Zks3szkC598MAU6al8hk6oDyTwPi2iQdDNUfEy8Y6WH6O1JZr3T0hFH8KIO4TiovIMmtNV87RYprSbvebXRpq5-LfZ_hbqVzJTmypkDlSGU_I6VknzGBvYoXaFI6kSM9R2phlKShonKA46/s1600/1000136492.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "cfcd3bc8b1",
+   "sid": "cfcd3bc8b1",
+   "rev": 0,
+   "title": "Passing its own tests says little about whether a coding agent finished the job",
+   "url": "https://arxiv.org/abs/2612.50184",
+   "summary": "On 114 real features from open-source web projects, nine models completed between 13% and 54%. When the agent’s last local test run passed, the feature was actually complete only 43% of the time. Agents often tested the…",
+   "published": "2026-12-31T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2027-01-01",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2027-01-01T15:53:17Z",
+   "since": "2027-01-01T15:53:17Z"
+  },
+  {
+   "id": "3772d6ea92",
+   "sid": "3772d6ea92",
+   "rev": 0,
+   "title": "Google’s price rise for Gemini 3.8 Flash starts today, and the pricing page shows the older Gemini 3.6 Flash doubling too",
+   "url": "https://ai.google.dev/gemini-api/docs/pricing",
+   "summary": "Both now cost $1.50 input and $7.50 output per million tokens. Batch jobs on 3.8 Flash cost half that, which is what standard requests cost yesterday. For Engineering Managers: Overnight summaries, tagging and test runs…",
+   "published": "2027-01-01T00:00:00Z",
+   "day_only": true,
+   "source": "ai.google.dev",
+   "source_id": "talkingfingers",
+   "brief": "2027-01-01",
+   "sec": "infra",
+   "weight": 60,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2027-01-01T15:53:17Z",
+   "since": "2027-01-01T15:53:17Z",
+   "img": "https://ai.google.dev/static/site-assets/images/share-ais-513315318.png",
+   "img_via": "og"
+  },
+  {
+   "id": "b4b18f1936",
+   "sid": "b4b18f1936",
+   "rev": 0,
+   "title": "New York’s RAISE Act takes effect today",
+   "url": "https://www.dfs.ny.gov/digit/Frontier-Developers",
+   "summary": "Companies that train the largest AI models must report serious safety incidents to the state within 72 hours and publish a report with each new model. Those with over $500 million in yearly revenue must also register…",
+   "published": "2027-01-01T00:00:00Z",
+   "day_only": true,
+   "source": "dfs.ny.gov",
+   "source_id": "talkingfingers",
+   "brief": "2027-01-01",
+   "sec": "policy",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2027-01-01T15:53:17Z",
+   "since": "2027-01-01T15:53:17Z",
+   "img": "https://www.dfs.ny.gov/sites/default/files/media/2026/10/AI-Developers2.png",
+   "img_via": "og"
+  },
+  {
+   "id": "7f5778a632",
+   "sid": "7f5778a632",
+   "rev": 0,
+   "title": "Some open models ignore facts in their own earlier notes because of the tags around them",
+   "url": "https://arxiv.org/abs/2612.50702",
+   "summary": "Researchers sent past reasoning back in a new turn and changed only <think> to <notes>. On five models, correct recall rose by 24 to 73 points. It can backfire: one model began following old instructions again, and its…",
+   "published": "2026-12-31T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2027-01-01",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "ai-research"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2027-01-01T15:53:17Z",
+   "since": "2027-01-01T15:53:17Z"
+  },
+  {
+   "id": "b3c7cf7a54",
+   "sid": "b3c7cf7a54",
+   "rev": 0,
+   "title": "Assistants that control a computer often act on things nobody asked for, such as switching Bluetooth on when asked how to do it",
+   "url": "https://arxiv.org/abs/2612.50885",
+   "summary": "One open-source Windows assistant acted on 15.2% of messages that called for no action. Using a language model to interpret them gave between 2.8% and 25.4%. A separate check before each action cut that to 1.6 to 2.7%…",
+   "published": "2026-12-31T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2027-01-01",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2027-01-01T15:53:17Z",
+   "since": "2027-01-01T15:53:17Z"
+  },
+  {
+   "id": "5249928fe8",
+   "sid": "5249928fe8",
+   "rev": 0,
+   "title": "River AI, started by an xAI co-founder, released the weights of River-1-Base, a model with 2.66 trillion parameters…",
+   "url": "https://huggingface.co/riverai-org/River-1-Base",
+   "summary": "River AI, started by an xAI co-founder, released the weights of River-1-Base, a model with 2.66 trillion parameters, about 53B active. It is a base model, so it continues text and hasn’t been trained to chat or follow…",
+   "published": "2026-12-31T00:00:00Z",
+   "day_only": true,
+   "source": "huggingface.co",
+   "source_id": "talkingfingers",
+   "brief": "2027-01-01",
+   "sec": "model",
+   "weight": 5,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2027-01-01T15:53:17Z",
+   "since": "2027-01-01T15:53:17Z",
+   "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/riverai-org/River-1-Base.png",
+   "img_via": "host"
+  },
+  {
+   "id": "339c32c64d",
+   "sid": "339c32c64d",
+   "rev": 0,
+   "title": "Anthropic sent the titles of users’ chats, projects and artifacts to Sift, its fraud-detection vendor, by mistake",
+   "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+   "summary": "Claude on the web and desktop was affected from June 2024 to December 2026, and Claude Code in the desktop app from January 2026. Titles can quote a prompt word for word. Full conversations weren’t shared, and the API…",
+   "published": "2026-12-31T00:00:00Z",
+   "day_only": true,
+   "source": "support.claude.com",
+   "source_id": "talkingfingers",
+   "brief": "2027-01-01",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "llm",
+    "prompting",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2027-01-01T15:53:17Z",
+   "since": "2027-01-01T15:53:17Z"
+  },
+  {
+   "id": "e161ac2740",
+   "sid": "e161ac2740",
+   "rev": 0,
+   "title": "An open format for recording what agents do reached version 2.0 on December 18, with Google as co-author",
+   "url": "https://opensource.googleblog.com/2026/12/one-open-format-for-ai-agent-trajectories-why-were-building-atif-v2-0-with-harbor.html",
+   "summary": "ATIF stores prompts, tool calls and results the same way for every agent, so one query can compare them. It now writes each event as it happens, which means a crash doesn’t lose the log. Logs from Claude Code, Codex CLI…",
+   "published": "2026-12-31T00:00:00Z",
+   "day_only": true,
+   "source": "opensource.googleblog.com",
+   "source_id": "talkingfingers",
+   "brief": "2027-01-01",
+   "sec": "infra",
+   "weight": 5,
+   "topics": [
+    "agents",
+    "prompting",
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2027-01-01T15:53:17Z",
+   "since": "2027-01-01T15:53:17Z"
+  },
+  {
+   "id": "38d1516108",
+   "sid": "38d1516108",
+   "rev": 0,
+   "title": "Colorado’s chatbot law also starts today",
+   "url": "https://leg.colorado.gov/bills/hb26-1263",
+   "summary": "Anyone offering a public AI chatbot to people there must say it is AI, make a reasonable effort to estimate users’ ages, and have a plan for messages about suicide or self-harm. Bots can’t claim their answers equal…",
+   "published": "2027-01-01T00:00:00Z",
+   "day_only": true,
+   "source": "leg.colorado.gov",
+   "source_id": "talkingfingers",
+   "brief": "2027-01-01",
+   "sec": "policy",
+   "weight": 5,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2027-01-01T15:53:17Z",
+   "since": "2027-01-01T15:53:17Z"
+  },
+  {
+   "id": "16e4fae98e",
+   "sid": "16e4fae98e",
+   "rev": 0,
+   "title": "The US chip export bill is set to become law today without President Trump’s signature",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+   "summary": "It bars sales of advanced AI chips to China and gives the Commerce Department 60 days to write rules on renting them remotely. It also orders a 90-day study of which AI models were built by copying closed US ones. That…",
+   "published": "2027-01-01T00:00:00Z",
+   "day_only": true,
+   "source": "congress.gov",
+   "source_id": "talkingfingers",
+   "brief": "2027-01-01",
+   "sec": "policy",
+   "weight": 5,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2027-01-01T15:53:17Z",
+   "since": "2027-01-01T15:53:17Z"
+  }
+ ]
+}

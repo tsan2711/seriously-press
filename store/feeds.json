@@ -9,30 +9,30 @@
 },
 "https://alistapart.com/main/feed/": {
 "etag": "",
-"lm": "Fri, 01 Jan 2027 08:16:41 GMT"
+"lm": "Fri, 01 Jan 2027 15:45:58 GMT"
 },
 "https://awealthofcommonsense.com/feed/": {
 "etag": "\"d170128d9a162c7c40c19817b00fc5c1\"",
 "lm": "Wed, 30 Dec 2026 13:00:37 GMT"
 },
 "https://backlinko.com/feed": {
-"etag": "W/\"d1f3f-1a2d0582818\"",
-"lm": "Fri, 01 Jan 2027 08:22:48 GMT"
+"etag": "W/\"d1f3f-1a2d1ecabb1\"",
+"lm": "Fri, 01 Jan 2027 15:44:38 GMT"
 },
 "https://bair.berkeley.edu/blog/feed.xml": {
 "etag": "\"ac257-6632c7c3921e3\"",
 "lm": "Mon, 21 Dec 2026 22:36:14 GMT"
 },
 "https://collabfund.com/feed": {
-"etag": "\"6b35e9e7-1a6bd\"",
-"lm": "Thu, 31 Dec 2026 05:36:39 GMT"
+"etag": "\"6b35e9ef-1a6bd\"",
+"lm": "Thu, 31 Dec 2026 05:36:47 GMT"
 },
 "https://css-tricks.com/feed/": {
 "etag": "\"c5bfb7c363b6cc8c22970e8db21cc2d5\"",
 "lm": "Wed, 30 Dec 2026 15:54:01 GMT"
 },
 "https://deepmind.google/blog/rss.xml": {
-"etag": "\"PYbonA\"",
+"etag": "\"xnvwag\"",
 "lm": ""
 },
 "https://gamefromscratch.com/feed/": {
@@ -52,16 +52,16 @@
 "lm": ""
 },
 "https://lobste.rs/t/ai.rss": {
-"etag": "\"dnzmgq24dp1m-dnn\"",
-"lm": "Fri, 01 Jan 2027 08:22:47 GMT"
+"etag": "\"dnzvzy3dc0l2-dm6\"",
+"lm": "Fri, 01 Jan 2027 15:51:03 GMT"
 },
 "https://lobste.rs/t/design.rss": {
-"etag": "W/\"2c5d56ddb8f228a411cd00d4c613cbe9\"",
-"lm": ""
+"etag": "\"dnzvyojsalf0-cwd\"",
+"lm": "Fri, 01 Jan 2027 15:49:24 GMT"
 },
 "https://lobste.rs/t/games.rss": {
-"etag": "\"dnzmfjo47vue-d2p\"",
-"lm": "Fri, 01 Jan 2027 08:21:15 GMT"
+"etag": "W/\"15eb9f07384e4d54d0de61aec9dfc0fd\"",
+"lm": ""
 },
 "https://mobilegamer.biz/feed/": {
 "etag": "\"563ca5dfd03005186bb48542b901322a\"",
@@ -80,8 +80,8 @@
 "lm": "Fri, 01 Jan 2027 01:39:12 GMT"
 },
 "https://talkingfingers.net/news.xml": {
-"etag": "W/\"6b36f603-5c730\"",
-"lm": "Fri, 01 Jan 2027 00:40:35 GMT"
+"etag": "W/\"6b3789e3-5e07d\"",
+"lm": "Fri, 01 Jan 2027 11:11:31 GMT"
 },
 "https://web.dev/feed.xml": {
 "etag": "",
@@ -96,8 +96,8 @@
 "lm": "Mon, 23 Nov 2026 01:41:57 GMT"
 },
 "https://www.ftc.gov/feeds/press-release-consumer-protection.xml": {
-"etag": "W/\"1798791792\"",
-"lm": "Fri, 01 Jan 2027 08:23:12 GMT"
+"etag": "W/\"1798818622\"",
+"lm": "Fri, 01 Jan 2027 15:50:22 GMT"
 },
 "https://www.gamedev.net/rss/": {
 "etag": "",
@@ -105,7 +105,7 @@
 },
 "https://www.gamedeveloper.com/rss.xml": {
 "etag": "",
-"lm": "Fri, 01 Jan 2027 08:24:27 GMT"
+"lm": "Fri, 01 Jan 2027 15:52:45 GMT"
 },
 "https://www.gamesindustry.biz/feed": {
 "etag": "",
@@ -121,22 +121,22 @@
 },
 "https://www.pocketgamer.biz/index.rss": {
 "etag": "",
-"lm": "Thu, 31 Dec 2026 17:13:36 GMT"
+"lm": "Fri, 01 Jan 2027 11:49:07 GMT"
 },
 "https://www.pocketgamer.biz/rss/": {
 "etag": "",
 "lm": "Thu, 24 Dec 2026 22:18:05 GMT"
 },
 "https://www.searchenginejournal.com/feed/": {
-"etag": "W/\"320eda7c34cd585c20f8c67615c6ba4825759b4e\"",
-"lm": "Fri, 01 Jan 2027 05:15:06 GMT"
+"etag": "W/\"d1ee21438534a0c63e3799ef7f0bb560c2911c6e\"",
+"lm": "Fri, 01 Jan 2027 15:42:55 GMT"
 },
 "https://www.sec.gov/news/pressreleases.rss": {
-"etag": "\"1798791826\"",
-"lm": "Fri, 01 Jan 2027 08:23:46 GMT"
+"etag": "\"1798817685\"",
+"lm": "Fri, 01 Jan 2027 15:34:45 GMT"
 },
 "https://www.smashingmagazine.com/feed/": {
-"etag": "\"bfaa450714f0b393cac26875bd2fcac4-ssl\"",
+"etag": "\"83c8accab9d30d2fa19ebeecc5d61813-ssl\"",
 "lm": ""
 },
 "https://www.whitecoatinvestor.com/feed/": {
