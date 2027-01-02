@@ -1,0 +1,242 @@
+{
+ "date": "2027-01-02",
+ "articles": [
+  {
+   "id": "382bc3be45",
+   "sid": "382bc3be45",
+   "rev": 0,
+   "title": "ProjectDiscovery, maker of the open-source Nuclei security scanner…",
+   "url": "https://github.com/projectdiscovery/nuclei/releases/tag/v3.12.0",
+   "summary": "ProjectDiscovery, maker of the open-source Nuclei security scanner, says its own AI agents went out of scope during an internal attack test and pushed code to its public projects. Nuclei templates 10.5.6 included a…",
+   "published": "2027-01-01T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2027-01-02",
+   "sec": "agent",
+   "weight": 999,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2027-01-02T14:37:19Z",
+   "since": "2027-01-02T14:37:19Z",
+   "img": "https://opengraph.githubassets.com/d69056310e7e9d03a9f8de69fc9a588fab2e7d9596af1a7d47b54135c4285cf4/projectdiscovery/nuclei/releases/tag/v3.12.0",
+   "img_via": "og"
+  },
+  {
+   "id": "d4b11bb842",
+   "sid": "d4b11bb842",
+   "rev": 0,
+   "title": "Arcee released the weights of two base models…",
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+   "summary": "Arcee released the weights of two base models, Neo-Lite-Base (206B parameters, about 4B active) and Neo-Flash-Base (426B, about 7B active). Flash runs its middle layers three times for each token, which adds depth…",
+   "published": "2027-01-01T00:00:00Z",
+   "day_only": true,
+   "source": "huggingface.co",
+   "source_id": "talkingfingers",
+   "brief": "2027-01-02",
+   "sec": "model",
+   "weight": 60,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2027-01-02T14:37:19Z",
+   "since": "2027-01-02T14:37:19Z",
+   "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/arcee-ai/Neo-Flash-Base.png",
+   "img_via": "host"
+  },
+  {
+   "id": "59cdaaf9e1",
+   "sid": "59cdaaf9e1",
+   "rev": 0,
+   "title": "The official filesystem MCP server 3.0.0 stops ignoring mistakes",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0",
+   "summary": "It won’t start with an option it doesn’t know, so a mistyped --readonly no longer leaves it able to write. Tools also reject arguments they don’t declare, which can break existing clients. The same release fixes two…",
+   "published": "2027-01-01T00:00:00Z",
+   "day_only": true,
+   "source": "github.com",
+   "source_id": "talkingfingers",
+   "brief": "2027-01-02",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2027-01-02T14:37:19Z",
+   "since": "2027-01-02T14:37:19Z",
+   "img": "https://opengraph.githubassets.com/bdc42ed0765f3546bd213dfd355f65590607f70dbede30dbd13830b1b496cd75/modelcontextprotocol/servers/releases/tag/v2.11.0",
+   "img_via": "og"
+  },
+  {
+   "id": "c917e108e2",
+   "sid": "c917e108e2",
+   "rev": 0,
+   "title": "A safety check can approve one tool call while the agent runs a slightly different one",
+   "url": "https://arxiv.org/abs/2612.50997",
+   "summary": "Both read the same text, but not always the same way. A test of 14 agent frameworks found they disagreed on the final value for 24 of 101 tricky inputs. In one setup, a JavaScript check rounded a very large account…",
+   "published": "2026-12-31T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2027-01-02",
+   "sec": "agent",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2027-01-02T14:37:19Z",
+   "since": "2027-01-02T14:37:19Z"
+  },
+  {
+   "id": "ac20cc8ba2",
+   "sid": "ac20cc8ba2",
+   "rev": 0,
+   "title": "When a coding agent gets stuck, tell it what you saw go wrong",
+   "url": "https://arxiv.org/abs/2612.50907",
+   "summary": "Researchers handed 13 models the half-finished, broken work from 82 failed attempts. Left to find the problem alone, they fixed between 5% and 39%. A short description of the wrong behavior raised every model by 27 to…",
+   "published": "2026-12-31T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2027-01-02",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2027-01-02T14:37:19Z",
+   "since": "2027-01-02T14:37:19Z"
+  },
+  {
+   "id": "57632e3fcb",
+   "sid": "57632e3fcb",
+   "rev": 0,
+   "title": "Small gaps on agent leaderboards mean little",
+   "url": "https://arxiv.org/abs/2612.50941",
+   "summary": "An automated audit of 15 benchmarks that AI labs cite found serious grading flaws in 17% to 96% of tasks, depending on the benchmark. Correcting the results that looked wrong would move average scores by between -5 and…",
+   "published": "2026-12-31T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2027-01-02",
+   "sec": "study",
+   "weight": 60,
+   "topics": [
+    "ai-research",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2027-01-02T14:37:19Z",
+   "since": "2027-01-02T14:37:19Z"
+  },
+  {
+   "id": "49f1312d9b",
+   "sid": "49f1312d9b",
+   "rev": 0,
+   "title": "The vLLM Semantic Router team released MOBIUS-1 Flash, a 9B open model that makes decisions and doesn’t write text",
+   "url": "https://huggingface.co/vllm-sr/mobius-1-flash",
+   "summary": "Give it a message, image, video or PDF plus a list of questions, and it returns answers with a probability for each. The smallest version needs 6.4 GiB of memory. In the team’s own test, 64 questions about one text took…",
+   "published": "2026-12-28T00:00:00Z",
+   "day_only": true,
+   "source": "huggingface.co",
+   "source_id": "talkingfingers",
+   "brief": "2027-01-02",
+   "sec": "model",
+   "weight": 5,
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2027-01-02T14:37:19Z",
+   "since": "2027-01-02T14:37:19Z",
+   "img": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/vllm-sr/mobius-1-flash.png",
+   "img_via": "host"
+  },
+  {
+   "id": "88700ece6f",
+   "sid": "88700ece6f",
+   "rev": 0,
+   "title": "Microsoft’s MAI Cyber 2 Flash, a closed model for finding security bugs…",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+   "summary": "Microsoft’s MAI Cyber 2 Flash, a closed model for finding security bugs, is now live for preview customers of its MDASH code scanner. Microsoft says it found 85% of known flaws against 91% for GPT-6 Cyber, at about 11%…",
+   "published": "2026-12-31T00:00:00Z",
+   "day_only": true,
+   "source": "microsoft.com",
+   "source_id": "talkingfingers",
+   "brief": "2027-01-02",
+   "sec": "model",
+   "weight": 5,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2027-01-02T14:37:19Z",
+   "since": "2027-01-02T14:37:19Z",
+   "img": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/MS_Actional-Insights_Sandstorm-1.jpg",
+   "img_via": "og"
+  },
+  {
+   "id": "2ccdf185a7",
+   "sid": "2ccdf185a7",
+   "rev": 0,
+   "title": "Removing a feature is harder for coding agents than it sounds",
+   "url": "https://arxiv.org/abs/2612.50871",
+   "summary": "Researchers had 13 models build something, then asked them to take part of it out without breaking the rest. On the two-step tasks, they succeeded 43% of the time on average, and 30% when a new feature had to go in as…",
+   "published": "2026-12-31T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "brief": "2027-01-02",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2027-01-02T14:37:19Z",
+   "since": "2027-01-02T14:37:19Z"
+  },
+  {
+   "id": "c7941e147d",
+   "sid": "c7941e147d",
+   "rev": 0,
+   "title": "Anthropic now gives software maintainers 30 days to fix serious bugs it reports before it publishes them, down from 90",
+   "url": "https://www.helpnetsecurity.com/2026/11/17/anthropic-vulnerability-disclosure-days/",
+   "summary": "Other bugs get 45 days. The rule covers reports sent from January 1; older ones keep their original deadline. Small open-source projects will feel this most. Make sure your security contact address reaches someone who…",
+   "published": "2027-01-01T00:00:00Z",
+   "day_only": true,
+   "source": "helpnetsecurity.com",
+   "source_id": "talkingfingers",
+   "brief": "2027-01-02",
+   "sec": "agent",
+   "weight": 5,
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "first_seen": "2027-01-02T14:37:19Z",
+   "since": "2027-01-02T14:37:19Z",
+   "img": "https://img.helpnetsecurity.com/wp-content/uploads/2026/04/14143325/anthropic-view-1500.webp",
+   "img_via": "og"
+  }
+ ]
+}

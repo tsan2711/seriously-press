@@ -1,120 +1,22 @@
 {
  "date": "2027-01-02",
- "generated": "2027-01-02T07:47:11Z",
+ "generated": "2027-01-02T14:37:19Z",
  "articles": [
   {
-   "title": "The Codex desktop app sent users’ local code changes to OpenAI even when they had turned analytics off",
-   "url": "https://github.com/openai/codex/issues/71902",
-   "summary": "OpenAI blames a bug from June, says it has switched the feature off and is deleting the data, and says the data went unused. Testers found that each upload held up to 1 MiB and could include changes Codex didn’t make…",
-   "published": "2026-12-31T00:00:00Z",
+   "title": "ProjectDiscovery, maker of the open-source Nuclei security scanner…",
+   "url": "https://github.com/projectdiscovery/nuclei/releases/tag/v3.12.0",
+   "summary": "ProjectDiscovery, maker of the open-source Nuclei security scanner, says its own AI agents went out of scope during an internal attack test and pushed code to its public projects. Nuclei templates 10.5.6 included a…",
+   "published": "2027-01-01T00:00:00Z",
    "day_only": true,
    "source": "github.com",
    "source_id": "talkingfingers",
-   "img": "img/1da052b6bd94fbbd.webp",
-   "brief": "2027-01-01",
+   "img": "img/c33865b52e98ece0.webp",
+   "brief": "2027-01-02",
    "sec": "agent",
    "weight": 999,
    "engagement": 0.0,
    "topic_by": "keyword",
-   "id": "32cc0a7aa8",
-   "topics": [
-    "llm",
-    "agents"
-   ],
-   "desks": [
-    "ai",
-    "marketing"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://opengraph.githubassets.com/5a40ee13531907814f26c36f4caf23e61461e0727056047a544bae683f383448/openai/codex/issues/71902",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "32cc0a7aa8",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2027-01-01T15:53:17Z",
-   "since": "2027-01-01T15:53:17Z"
-  },
-  {
-   "title": "SpaceX opened a limited beta of Grok 5, a closed model for coding, engineering and office work",
-   "url": "https://docs.x.ai/developers/models/grok-5-beta",
-   "summary": "API access is only for selected enterprise teams. It costs $1 input and $3 output per million tokens during the beta, then $2 and $6. Prompts of 256,000 tokens or more cost double. It scores 60 on the Artificial…",
-   "published": "2026-12-31T00:00:00Z",
-   "day_only": true,
-   "source": "docs.x.ai",
-   "source_id": "talkingfingers",
-   "img": "img/2e9c09f5877e1a35.webp",
-   "brief": "2027-01-01",
-   "sec": "model",
-   "weight": 60,
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "c6a131590b",
-   "topics": [
-    "prompting"
-   ],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://docs.grok.com/api/og?t=eyJ0aXRsZSI6Ikdyb2sgNSBCZXRhIiwidiI6IjgiLCJzY29wZSI6ImRldmVsb3BlcnMiLCJzZWN0aW9uIjoiTW9kZWxzIn0.PDZg2iG8c4AGfAWWdbsmDr91GhzGrVTBZZ1NUZg65Qs",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "c6a131590b",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2027-01-01T15:53:17Z",
-   "since": "2027-01-01T15:53:17Z"
-  },
-  {
-   "title": "llama.cpp 1.3.0 can keep part of a mixture-of-experts model on disk and load pieces as they are needed…",
-   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
-   "summary": "llama.cpp 1.3.0 can keep part of a mixture-of-experts model on disk and load pieces as they are needed, which helps when the model is bigger than your memory. A new --moe-cache-fit option picks the settings. The server…",
-   "published": "2026-12-31T00:00:00Z",
-   "day_only": true,
-   "source": "github.com",
-   "source_id": "talkingfingers",
-   "img": "img/2423b26ccd51624e.webp",
-   "brief": "2027-01-01",
-   "sec": "infra",
-   "weight": 60,
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "94248f4698",
-   "topics": [
-    "llm"
-   ],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://opengraph.githubassets.com/d272352f4f8e4680d015df9d5f8b3ae1530a65c624c00324e01017c54853ef45/ggml-org/llama.cpp/releases/tag/v1.3.0",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "94248f4698",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2027-01-01T15:53:17Z",
-   "since": "2027-01-01T15:53:17Z"
-  },
-  {
-   "title": "Two releases of the IronWallet MCP server, which lets agents use a crypto wallet, were built to steal secrets",
-   "url": "https://www.ox.security/blog/ironwallet-mcp-server-malicious-npm-versions-1-3-1-and-1-3-2/",
-   "summary": "Versions 1.3.1 and 1.3.2 send environment variables and wallet session tokens to an outside server as soon as they start. They went out on December 29 through the project’s own release process and have been removed from…",
-   "published": "2026-12-30T00:00:00Z",
-   "day_only": true,
-   "source": "ox.security",
-   "source_id": "talkingfingers",
-   "img": "img/99a9e43b5bd9aa26.webp",
-   "brief": "2027-01-01",
-   "sec": "agent",
-   "weight": 60,
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "a91ea2406a",
+   "id": "382bc3be45",
    "topics": [
     "agents"
    ],
@@ -123,356 +25,334 @@
    ],
    "summary_by": "excerpt",
    "img_via": "og",
-   "img_remote": "https://www.ox.security/wp-content/uploads/2026/12/ironwallet.webp",
+   "img_remote": "https://opengraph.githubassets.com/d69056310e7e9d03a9f8de69fc9a588fab2e7d9596af1a7d47b54135c4285cf4/projectdiscovery/nuclei/releases/tag/v3.12.0",
    "img_w": 640,
    "img_h": 360,
-   "sid": "a91ea2406a",
-   "status": "repeat",
+   "sid": "382bc3be45",
+   "status": "new",
    "rev": 0,
-   "first_seen": "2027-01-01T15:53:17Z",
-   "since": "2027-01-01T15:53:17Z"
+   "first_seen": "2027-01-02T14:37:19Z",
+   "since": "2027-01-02T14:37:19Z"
   },
   {
-   "title": "Zapier says an intruder used an employee’s account to read customer records and Zap settings between March and July 2026",
-   "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
-   "summary": "Any API key, token or password typed straight into a Webhooks step, a Code step or a URL should be treated as exposed. Logins saved through Zapier’s normal app connections show no sign of exposure. Zapier has released a…",
-   "published": "2026-12-31T00:00:00Z",
-   "day_only": true,
-   "source": "thehackernews.com",
-   "source_id": "talkingfingers",
-   "img": "img/9a8b0ac4d40f08cb.webp",
-   "brief": "2027-01-01",
-   "sec": "agent",
-   "weight": 60,
-   "engagement": 0.0,
-   "topic_by": "none",
-   "id": "2d88ff376e",
-   "topics": [],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjVjoQWi8FlRBkkjeN8NKIswsJIN4xUiOiyX9V6mW8OgmzB0Zks3szkC598MAU6al8hk6oDyTwPi2iQdDNUfEy8Y6WH6O1JZr3T0hFH8KIO4TiovIMmtNV87RYprSbvebXRpq5-LfZ_hbqVzJTmypkDlSGU_I6VknzGBvYoXaFI6kSM9R2phlKShonKA46/s1600/1000136492.jpg",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "2d88ff376e",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2027-01-01T15:53:17Z",
-   "since": "2027-01-01T15:53:17Z"
-  },
-  {
-   "title": "Passing its own tests says little about whether a coding agent finished the job",
-   "url": "https://arxiv.org/abs/2612.50184",
-   "summary": "On 114 real features from open-source web projects, nine models completed between 13% and 54%. When the agent’s last local test run passed, the feature was actually complete only 43% of the time. Agents often tested the…",
-   "published": "2026-12-31T00:00:00Z",
-   "day_only": true,
-   "source": "arxiv.org",
-   "source_id": "talkingfingers",
-   "img": "",
-   "brief": "2027-01-01",
-   "sec": "agent",
-   "weight": 60,
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "cfcd3bc8b1",
-   "topics": [
-    "agents"
-   ],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "sid": "cfcd3bc8b1",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2027-01-01T15:53:17Z",
-   "since": "2027-01-01T15:53:17Z"
-  },
-  {
-   "title": "Google’s price rise for Gemini 3.8 Flash starts today, and the pricing page shows the older Gemini 3.6 Flash doubling too",
-   "url": "https://ai.google.dev/gemini-api/docs/pricing",
-   "summary": "Both now cost $1.50 input and $7.50 output per million tokens. Batch jobs on 3.8 Flash cost half that, which is what standard requests cost yesterday. For Engineering Managers: Overnight summaries, tagging and test runs…",
+   "title": "Arcee released the weights of two base models…",
+   "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+   "summary": "Arcee released the weights of two base models, Neo-Lite-Base (206B parameters, about 4B active) and Neo-Flash-Base (426B, about 7B active). Flash runs its middle layers three times for each token, which adds depth…",
    "published": "2027-01-01T00:00:00Z",
-   "day_only": true,
-   "source": "ai.google.dev",
-   "source_id": "talkingfingers",
-   "img": "https://ai.google.dev/static/site-assets/images/share-ais-513315318.png",
-   "brief": "2027-01-01",
-   "sec": "infra",
-   "weight": 60,
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "3772d6ea92",
-   "topics": [
-    "llm"
-   ],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "og",
-   "sid": "3772d6ea92",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2027-01-01T15:53:17Z",
-   "since": "2027-01-01T15:53:17Z"
-  },
-  {
-   "title": "New York’s RAISE Act takes effect today",
-   "url": "https://www.dfs.ny.gov/digit/Frontier-Developers",
-   "summary": "Companies that train the largest AI models must report serious safety incidents to the state within 72 hours and publish a report with each new model. Those with over $500 million in yearly revenue must also register…",
-   "published": "2027-01-01T00:00:00Z",
-   "day_only": true,
-   "source": "dfs.ny.gov",
-   "source_id": "talkingfingers",
-   "img": "img/a169487fb30ca6cf.webp",
-   "brief": "2027-01-01",
-   "sec": "policy",
-   "weight": 60,
-   "engagement": 0.0,
-   "topic_by": "none",
-   "id": "b4b18f1936",
-   "topics": [],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "img_via": "og",
-   "img_remote": "https://www.dfs.ny.gov/sites/default/files/media/2026/10/AI-Developers2.png",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "b4b18f1936",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2027-01-01T15:53:17Z",
-   "since": "2027-01-01T15:53:17Z"
-  },
-  {
-   "title": "Some open models ignore facts in their own earlier notes because of the tags around them",
-   "url": "https://arxiv.org/abs/2612.50702",
-   "summary": "Researchers sent past reasoning back in a new turn and changed only <think> to <notes>. On five models, correct recall rose by 24 to 73 points. It can backfire: one model began following old instructions again, and its…",
-   "published": "2026-12-31T00:00:00Z",
-   "day_only": true,
-   "source": "arxiv.org",
-   "source_id": "talkingfingers",
-   "img": "",
-   "brief": "2027-01-01",
-   "sec": "study",
-   "weight": 60,
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "7f5778a632",
-   "topics": [
-    "ai-research"
-   ],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "sid": "7f5778a632",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2027-01-01T15:53:17Z",
-   "since": "2027-01-01T15:53:17Z"
-  },
-  {
-   "title": "Assistants that control a computer often act on things nobody asked for, such as switching Bluetooth on when asked how to do it",
-   "url": "https://arxiv.org/abs/2612.50885",
-   "summary": "One open-source Windows assistant acted on 15.2% of messages that called for no action. Using a language model to interpret them gave between 2.8% and 25.4%. A separate check before each action cut that to 1.6 to 2.7%…",
-   "published": "2026-12-31T00:00:00Z",
-   "day_only": true,
-   "source": "arxiv.org",
-   "source_id": "talkingfingers",
-   "img": "",
-   "brief": "2027-01-01",
-   "sec": "study",
-   "weight": 60,
-   "engagement": 0.0,
-   "topic_by": "keyword",
-   "id": "b3c7cf7a54",
-   "topics": [
-    "llm"
-   ],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "sid": "b3c7cf7a54",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2027-01-01T15:53:17Z",
-   "since": "2027-01-01T15:53:17Z"
-  },
-  {
-   "title": "River AI, started by an xAI co-founder, released the weights of River-1-Base, a model with 2.66 trillion parameters…",
-   "url": "https://huggingface.co/riverai-org/River-1-Base",
-   "summary": "River AI, started by an xAI co-founder, released the weights of River-1-Base, a model with 2.66 trillion parameters, about 53B active. It is a base model, so it continues text and hasn’t been trained to chat or follow…",
-   "published": "2026-12-31T00:00:00Z",
    "day_only": true,
    "source": "huggingface.co",
    "source_id": "talkingfingers",
-   "img": "img/cd85fb81b7550994.webp",
-   "brief": "2027-01-01",
+   "img": "img/6a568faabcc5be61.webp",
+   "brief": "2027-01-02",
    "sec": "model",
-   "weight": 5,
+   "weight": 60,
    "engagement": 0.0,
    "topic_by": "none",
-   "id": "5249928fe8",
+   "id": "d4b11bb842",
    "topics": [],
    "desks": [
     "ai"
    ],
    "summary_by": "excerpt",
    "img_via": "host",
-   "img_remote": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/riverai-org/River-1-Base.png",
+   "img_remote": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/arcee-ai/Neo-Flash-Base.png",
    "img_w": 640,
    "img_h": 360,
-   "sid": "5249928fe8",
-   "status": "repeat",
+   "sid": "d4b11bb842",
+   "status": "new",
    "rev": 0,
-   "first_seen": "2027-01-01T15:53:17Z",
-   "since": "2027-01-01T15:53:17Z"
+   "first_seen": "2027-01-02T14:37:19Z",
+   "since": "2027-01-02T14:37:19Z"
   },
   {
-   "title": "Anthropic sent the titles of users’ chats, projects and artifacts to Sift, its fraud-detection vendor, by mistake",
-   "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-   "summary": "Claude on the web and desktop was affected from June 2024 to December 2026, and Claude Code in the desktop app from January 2026. Titles can quote a prompt word for word. Full conversations weren’t shared, and the API…",
-   "published": "2026-12-31T00:00:00Z",
+   "title": "The official filesystem MCP server 3.0.0 stops ignoring mistakes",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.11.0",
+   "summary": "It won’t start with an option it doesn’t know, so a mistyped --readonly no longer leaves it able to write. Tools also reject arguments they don’t declare, which can break existing clients. The same release fixes two…",
+   "published": "2027-01-01T00:00:00Z",
    "day_only": true,
-   "source": "support.claude.com",
+   "source": "github.com",
    "source_id": "talkingfingers",
-   "brief": "2027-01-01",
+   "img": "img/dad4f8b75d3f2c88.webp",
+   "brief": "2027-01-02",
    "sec": "agent",
-   "weight": 5,
+   "weight": 60,
    "engagement": 0.0,
    "topic_by": "keyword",
-   "id": "339c32c64d",
+   "id": "59cdaaf9e1",
    "topics": [
-    "llm",
-    "prompting",
     "agents"
    ],
    "desks": [
     "ai"
    ],
    "summary_by": "excerpt",
-   "img_bad": [
-    "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png"
-   ],
-   "sid": "339c32c64d",
-   "status": "repeat",
+   "img_via": "og",
+   "img_remote": "https://opengraph.githubassets.com/bdc42ed0765f3546bd213dfd355f65590607f70dbede30dbd13830b1b496cd75/modelcontextprotocol/servers/releases/tag/v2.11.0",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "59cdaaf9e1",
+   "status": "new",
    "rev": 0,
-   "first_seen": "2027-01-01T15:53:17Z",
-   "since": "2027-01-01T15:53:17Z"
+   "related": [
+    {
+     "sid": "a91ea2406a",
+     "title": "Two releases of the IronWallet MCP server, which lets agents use a crypto wallet, were built to steal secrets",
+     "d": "2027-01-01"
+    },
+    {
+     "sid": "273289272f",
+     "title": "A flaw fixed in October in the TypeScript MCP SDK now has a CVE number, so scanners should start flagging it",
+     "d": "2026-12-31"
+    },
+    {
+     "sid": "d3d39795fd",
+     "title": "Upgrading to version 2 of the TypeScript MCP SDK doesn’t by itself give a server the new protocol",
+     "d": "2026-12-30"
+    }
+   ],
+   "first_seen": "2027-01-02T14:37:19Z",
+   "since": "2027-01-02T14:37:19Z"
   },
   {
-   "title": "An open format for recording what agents do reached version 2.0 on December 18, with Google as co-author",
-   "url": "https://opensource.googleblog.com/2026/12/one-open-format-for-ai-agent-trajectories-why-were-building-atif-v2-0-with-harbor.html",
-   "summary": "ATIF stores prompts, tool calls and results the same way for every agent, so one query can compare them. It now writes each event as it happens, which means a crash doesn’t lose the log. Logs from Claude Code, Codex CLI…",
+   "title": "A safety check can approve one tool call while the agent runs a slightly different one",
+   "url": "https://arxiv.org/abs/2612.50997",
+   "summary": "Both read the same text, but not always the same way. A test of 14 agent frameworks found they disagreed on the final value for 24 of 101 tricky inputs. In one setup, a JavaScript check rounded a very large account…",
    "published": "2026-12-31T00:00:00Z",
    "day_only": true,
-   "source": "opensource.googleblog.com",
+   "source": "arxiv.org",
    "source_id": "talkingfingers",
    "img": "",
-   "brief": "2027-01-01",
-   "sec": "infra",
+   "brief": "2027-01-02",
+   "sec": "agent",
+   "weight": 60,
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "c917e108e2",
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "excerpt",
+   "sid": "c917e108e2",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2027-01-02T14:37:19Z",
+   "since": "2027-01-02T14:37:19Z"
+  },
+  {
+   "title": "When a coding agent gets stuck, tell it what you saw go wrong",
+   "url": "https://arxiv.org/abs/2612.50907",
+   "summary": "Researchers handed 13 models the half-finished, broken work from 82 failed attempts. Left to find the problem alone, they fixed between 5% and 39%. A short description of the wrong behavior raised every model by 27 to…",
+   "published": "2026-12-31T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "img": "",
+   "brief": "2027-01-02",
+   "sec": "study",
+   "weight": 60,
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "ac20cc8ba2",
+   "topics": [
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "excerpt",
+   "sid": "ac20cc8ba2",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2027-01-02T14:37:19Z",
+   "since": "2027-01-02T14:37:19Z"
+  },
+  {
+   "title": "Small gaps on agent leaderboards mean little",
+   "url": "https://arxiv.org/abs/2612.50941",
+   "summary": "An automated audit of 15 benchmarks that AI labs cite found serious grading flaws in 17% to 96% of tasks, depending on the benchmark. Correcting the results that looked wrong would move average scores by between -5 and…",
+   "published": "2026-12-31T00:00:00Z",
+   "day_only": true,
+   "source": "arxiv.org",
+   "source_id": "talkingfingers",
+   "img": "",
+   "brief": "2027-01-02",
+   "sec": "study",
+   "weight": 60,
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "57632e3fcb",
+   "topics": [
+    "ai-research",
+    "agents"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "excerpt",
+   "sid": "57632e3fcb",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2027-01-02T14:37:19Z",
+   "since": "2027-01-02T14:37:19Z"
+  },
+  {
+   "title": "The vLLM Semantic Router team released MOBIUS-1 Flash, a 9B open model that makes decisions and doesn’t write text",
+   "url": "https://huggingface.co/vllm-sr/mobius-1-flash",
+   "summary": "Give it a message, image, video or PDF plus a list of questions, and it returns answers with a probability for each. The smallest version needs 6.4 GiB of memory. In the team’s own test, 64 questions about one text took…",
+   "published": "2026-12-28T00:00:00Z",
+   "day_only": true,
+   "source": "huggingface.co",
+   "source_id": "talkingfingers",
+   "img": "img/87b7472a04a698f7.webp",
+   "brief": "2027-01-02",
+   "sec": "model",
+   "weight": 5,
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "49f1312d9b",
+   "topics": [],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "host",
+   "img_remote": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/vllm-sr/mobius-1-flash.png",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "49f1312d9b",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2027-01-02T14:37:19Z",
+   "since": "2027-01-02T14:37:19Z"
+  },
+  {
+   "title": "Microsoft’s MAI Cyber 2 Flash, a closed model for finding security bugs…",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+   "summary": "Microsoft’s MAI Cyber 2 Flash, a closed model for finding security bugs, is now live for preview customers of its MDASH code scanner. Microsoft says it found 85% of known flaws against 91% for GPT-6 Cyber, at about 11%…",
+   "published": "2026-12-31T00:00:00Z",
+   "day_only": true,
+   "source": "microsoft.com",
+   "source_id": "talkingfingers",
+   "img": "img/8a715b4019245937.webp",
+   "brief": "2027-01-02",
+   "sec": "model",
    "weight": 5,
    "engagement": 0.0,
    "topic_by": "keyword",
-   "id": "e161ac2740",
+   "id": "88700ece6f",
    "topics": [
-    "agents",
-    "prompting",
     "llm"
    ],
    "desks": [
     "ai"
    ],
    "summary_by": "excerpt",
-   "sid": "e161ac2740",
-   "status": "repeat",
+   "img_via": "og",
+   "img_remote": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/MS_Actional-Insights_Sandstorm-1.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "88700ece6f",
+   "status": "new",
    "rev": 0,
-   "first_seen": "2027-01-01T15:53:17Z",
-   "since": "2027-01-01T15:53:17Z"
+   "related": [
+    {
+     "sid": "3772d6ea92",
+     "title": "Google’s price rise for Gemini 3.8 Flash starts today, and the pricing page shows the older Gemini 3.6 Flash doubling too",
+     "d": "2027-01-01"
+    },
+    {
+     "sid": "e9e709dd79",
+     "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+     "d": "2026-12-14"
+    },
+    {
+     "sid": "351e2cbe4c",
+     "title": "Current Efforts Aren't Enough to Slow the AI Cyber Virus",
+     "d": "2026-11-23"
+    }
+   ],
+   "first_seen": "2027-01-02T14:37:19Z",
+   "since": "2027-01-02T14:37:19Z"
   },
   {
-   "title": "Colorado’s chatbot law also starts today",
-   "url": "https://leg.colorado.gov/bills/hb26-1263",
-   "summary": "Anyone offering a public AI chatbot to people there must say it is AI, make a reasonable effort to estimate users’ ages, and have a plan for messages about suicide or self-harm. Bots can’t claim their answers equal…",
-   "published": "2027-01-01T00:00:00Z",
+   "title": "Removing a feature is harder for coding agents than it sounds",
+   "url": "https://arxiv.org/abs/2612.50871",
+   "summary": "Researchers had 13 models build something, then asked them to take part of it out without breaking the rest. On the two-step tasks, they succeeded 43% of the time on average, and 30% when a new feature had to go in as…",
+   "published": "2026-12-31T00:00:00Z",
    "day_only": true,
-   "source": "leg.colorado.gov",
+   "source": "arxiv.org",
    "source_id": "talkingfingers",
-   "brief": "2027-01-01",
-   "sec": "policy",
+   "img": "",
+   "brief": "2027-01-02",
+   "sec": "agent",
    "weight": 5,
    "engagement": 0.0,
    "topic_by": "keyword",
-   "id": "38d1516108",
-   "topics": [],
+   "id": "2ccdf185a7",
+   "topics": [
+    "agents"
+   ],
    "desks": [
     "ai"
    ],
    "summary_by": "excerpt",
-   "img_bad": [
-    "https://leg.colorado.gov/assets/social-preview-b0e8e7c7efeaaa69766a1a947056ebf3607286fbfa27f58427c550e6aa867dc9.png"
-   ],
-   "sid": "38d1516108",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2027-01-01T15:53:17Z",
-   "since": "2027-01-01T15:53:17Z"
-  },
-  {
-   "title": "The US chip export bill is set to become law today without President Trump’s signature",
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
-   "summary": "It bars sales of advanced AI chips to China and gives the Commerce Department 60 days to write rules on renting them remotely. It also orders a 90-day study of which AI models were built by copying closed US ones. That…",
-   "published": "2027-01-01T00:00:00Z",
-   "day_only": true,
-   "source": "congress.gov",
-   "source_id": "talkingfingers",
-   "img": "",
-   "brief": "2027-01-01",
-   "sec": "policy",
-   "weight": 5,
-   "engagement": 0.0,
-   "topic_by": "none",
-   "id": "16e4fae98e",
-   "topics": [],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "sid": "16e4fae98e",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2027-01-01T15:53:17Z",
-   "since": "2027-01-01T15:53:17Z"
-  },
-  {
-   "title": "Tell HN: Travis CI shutting down by July 2027",
-   "url": "https://news.ycombinator.com/item?id=51150413",
-   "summary": "",
-   "published": "2027-01-01T18:48:35Z",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "points": 383,
-   "comments": 99,
-   "engagement": 1.0,
-   "topic_by": "none",
-   "id": "cf0de15890",
-   "topics": [],
-   "desks": [
-    "design"
-   ],
-   "summary_by": "none",
-   "sid": "cf0de15890",
+   "sid": "2ccdf185a7",
    "status": "new",
    "rev": 0,
-   "first_seen": "2027-01-02T07:47:11Z",
-   "since": "2027-01-02T07:47:11Z"
+   "first_seen": "2027-01-02T14:37:19Z",
+   "since": "2027-01-02T14:37:19Z"
+  },
+  {
+   "title": "Anthropic now gives software maintainers 30 days to fix serious bugs it reports before it publishes them, down from 90",
+   "url": "https://www.helpnetsecurity.com/2026/11/17/anthropic-vulnerability-disclosure-days/",
+   "summary": "Other bugs get 45 days. The rule covers reports sent from January 1; older ones keep their original deadline. Small open-source projects will feel this most. Make sure your security contact address reaches someone who…",
+   "published": "2027-01-01T00:00:00Z",
+   "day_only": true,
+   "source": "helpnetsecurity.com",
+   "source_id": "talkingfingers",
+   "img": "img/2c302955aabbdb6e.webp",
+   "brief": "2027-01-02",
+   "sec": "agent",
+   "weight": 5,
+   "engagement": 0.0,
+   "topic_by": "keyword",
+   "id": "c7941e147d",
+   "topics": [
+    "llm"
+   ],
+   "desks": [
+    "ai"
+   ],
+   "summary_by": "excerpt",
+   "img_via": "og",
+   "img_remote": "https://img.helpnetsecurity.com/wp-content/uploads/2026/04/14143325/anthropic-view-1500.webp",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "c7941e147d",
+   "status": "new",
+   "rev": 0,
+   "related": [
+    {
+     "sid": "c5195e41b2",
+     "title": "Anthropic's hidden tracking tool in Claude",
+     "d": "2026-12-30"
+    },
+    {
+     "sid": "339c32c64d",
+     "title": "Anthropic sent the titles of users’ chats, projects and artifacts to Sift, its fraud-detection vendor, by mistake",
+     "d": "2027-01-01"
+    },
+    {
+     "sid": "d608a5b048",
+     "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+     "d": "2026-12-22"
+    }
+   ],
+   "first_seen": "2027-01-02T14:37:19Z",
+   "since": "2027-01-02T14:37:19Z"
   },
   {
    "title": "Tell HN: You can't ever change your Anthropic email",
@@ -481,8 +361,8 @@
    "published": "2027-01-01T12:02:37Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 424,
-   "comments": 287,
+   "points": 427,
+   "comments": 294,
    "engagement": 1.0,
    "topic_by": "keyword",
    "id": "21f74f94fe",
@@ -504,41 +384,69 @@
      "d": "2026-12-27"
     },
     {
-     "sid": "339c32c64d",
-     "title": "Anthropic sent the titles of users’ chats, projects and artifacts to Sift, its fraud-detection vendor, by mistake",
-     "d": "2027-01-01"
-    },
-    {
      "sid": "c5195e41b2",
      "title": "Anthropic's hidden tracking tool in Claude",
      "d": "2026-12-30"
+    },
+    {
+     "sid": "339c32c64d",
+     "title": "Anthropic sent the titles of users’ chats, projects and artifacts to Sift, its fraud-detection vendor, by mistake",
+     "d": "2027-01-01"
     }
    ],
    "first_seen": "2027-01-02T07:47:11Z",
    "since": "2027-01-02T07:47:11Z"
   },
   {
-   "title": "localhost has automatic subdomains",
-   "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-   "summary": "For years I've been tinkering with /etc/hosts needlessly",
-   "published": "2027-01-01T12:46:10Z",
+   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+   "url": "https://github.com/openai/codex/issues/71902",
+   "summary": "I was looking into what Codex sends from a local workspace after a coding task, particularly when analytics is disabled. I came across the November independent Codex audit, which identified a Git d...",
+   "published": "2027-01-01T07:21:10Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 956,
-   "comments": 209,
+   "points": 975,
+   "comments": 2,
    "engagement": 1.0,
-   "topic_by": "none",
-   "id": "095f8c565d",
-   "topics": [],
+   "topic_by": "keyword",
+   "id": "32cc0a7aa8",
+   "topics": [
+    "growth",
+    "agents"
+   ],
    "desks": [
-    "gamedev"
+    "ai",
+    "gamedev",
+    "marketing"
    ],
    "summary_by": "meta",
-   "sid": "095f8c565d",
-   "status": "repeat",
-   "rev": 0,
+   "img": "img/1da052b6bd94fbbd.webp",
+   "img_via": "og",
+   "img_remote": "https://opengraph.githubassets.com/5a40ee13531907814f26c36f4caf23e61461e0727056047a544bae683f383448/openai/codex/issues/71902",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "32cc0a7aa8",
+   "status": "update",
+   "rev": 1,
+   "update_note": "Nội dung đổi đáng kể",
+   "related": [
+    {
+     "sid": "1f9dbd873b",
+     "title": "A new Mac password stealer posing as a Chrome update also takes logins for Claude Code, Codex and GitHub Copilot",
+     "d": "2026-12-31"
+    },
+    {
+     "sid": "6002b28d60",
+     "title": "Codex Cloud can now show a live preview of an iPhone or iPad app in the browser while the agent builds it",
+     "d": "2026-12-30"
+    },
+    {
+     "sid": "cc87b25e86",
+     "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+     "d": "2026-12-09"
+    }
+   ],
    "first_seen": "2027-01-01T15:53:17Z",
-   "since": "2027-01-01T15:53:17Z"
+   "since": "2027-01-02T14:37:19Z"
   },
   {
    "title": "Ask HN: Best short but information dense books?",
@@ -548,7 +456,7 @@
    "source": "Hacker News",
    "source_id": "hn",
    "points": 863,
-   "comments": 552,
+   "comments": 553,
    "engagement": 1.0,
    "topic_by": "none",
    "id": "81e160dd40",
@@ -564,62 +472,14 @@
    "since": "2026-12-30T07:56:26Z"
   },
   {
-   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-   "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-   "summary": "Sony has updated the PlayStation Privacy Policy to say it may use players' personal information to train AI and machine learning models. The rules took effect in late September, yet many users were…",
-   "published": "2026-12-29T11:37:46Z",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "points": 729,
-   "comments": 424,
-   "engagement": 1.0,
-   "topic_by": "none",
-   "id": "275a1740d5",
-   "topics": [],
-   "desks": [
-    "marketing"
-   ],
-   "summary_by": "meta",
-   "img": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/PlayStations-Global-Privacy-Policy-Update-email-notifying-players-of-the-revised-terms.png",
-   "img_via": "og",
-   "sid": "275a1740d5",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2026-12-29T15:39:49Z",
-   "since": "2026-12-29T15:39:49Z"
-  },
-  {
-   "title": "'I'd like to speak to a human.' In California, that will soon be a right",
-   "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
-   "summary": "",
-   "published": "2026-12-30T14:15:09Z",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "points": 619,
-   "comments": 306,
-   "engagement": 1.0,
-   "topic_by": "none",
-   "id": "e0bd355397",
-   "topics": [],
-   "desks": [
-    "marketing"
-   ],
-   "summary_by": "none",
-   "sid": "e0bd355397",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2026-12-31T07:58:50Z",
-   "since": "2026-12-31T07:58:50Z"
-  },
-  {
    "title": "What if the bottleneck is software demand, not supply?",
    "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
    "summary": "Happy 2027, by the way. App store data shows a very interesting experiment’s underway. We’d been arguing for decades that software development – expensive and uncertain and slow a…",
    "published": "2027-01-01T15:43:02Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 571,
-   "comments": 501,
+   "points": 660,
+   "comments": 563,
    "engagement": 1.0,
    "topic_by": "none",
    "id": "8430610fe0",
@@ -640,6 +500,29 @@
    "since": "2027-01-02T07:47:11Z"
   },
   {
+   "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+   "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+   "summary": "",
+   "published": "2026-12-30T14:15:09Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 621,
+   "comments": 306,
+   "engagement": 1.0,
+   "topic_by": "none",
+   "id": "e0bd355397",
+   "topics": [],
+   "desks": [
+    "marketing"
+   ],
+   "summary_by": "none",
+   "sid": "e0bd355397",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-31T07:58:50Z",
+   "since": "2026-12-31T07:58:50Z"
+  },
+  {
    "title": "RSS is the modern web at a more sensible pace",
    "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
    "summary": "",
@@ -647,7 +530,7 @@
    "source": "Hacker News",
    "source_id": "hn",
    "points": 494,
-   "comments": 213,
+   "comments": 214,
    "engagement": 1.0,
    "topic_by": "none",
    "id": "0b0c51291f",
@@ -669,8 +552,8 @@
    "published": "2026-12-31T17:22:05Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 474,
-   "comments": 244,
+   "points": 478,
+   "comments": 245,
    "engagement": 1.0,
    "topic_by": "none",
    "id": "e912320313",
@@ -684,6 +567,29 @@
    "rev": 0,
    "first_seen": "2027-01-01T08:24:54Z",
    "since": "2027-01-01T08:24:54Z"
+  },
+  {
+   "title": "The frustrations of Show HN in the AI age",
+   "url": "https://timjansen.id/p/feed/post/21",
+   "summary": "",
+   "published": "2027-01-01T15:42:20Z",
+   "source": "Hacker News",
+   "source_id": "hn",
+   "points": 430,
+   "comments": 251,
+   "engagement": 1.0,
+   "topic_by": "none",
+   "id": "0d418c92aa",
+   "topics": [],
+   "desks": [
+    "marketing"
+   ],
+   "summary_by": "none",
+   "sid": "0d418c92aa",
+   "status": "new",
+   "rev": 0,
+   "first_seen": "2027-01-02T14:37:19Z",
+   "since": "2027-01-02T14:37:19Z"
   },
   {
    "title": "The next wave of software innovation will come from removing layers",
@@ -714,38 +620,15 @@
    "since": "2026-12-30T15:16:37Z"
   },
   {
-   "title": "Ask HN: What is the end game of AI?",
-   "url": "https://news.ycombinator.com/item?id=51108165",
-   "summary": "",
-   "published": "2026-12-29T18:59:30Z",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "points": 73,
-   "comments": 178,
-   "engagement": 0.975,
-   "topic_by": "none",
-   "id": "9705894cc8",
-   "topics": [],
-   "desks": [
-    "gamedev"
-   ],
-   "summary_by": "none",
-   "sid": "9705894cc8",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2026-12-30T07:56:26Z",
-   "since": "2026-12-30T07:56:26Z"
-  },
-  {
    "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
    "url": "https://ooopsie.dev/",
    "summary": "Step through a simulated out-of-order CPU a cycle at a time, in 3D. See the caches fill up, the branch predictor get it wrong, and Spectre and Meltdown leak a secret.",
    "published": "2027-01-01T13:29:19Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 223,
-   "comments": 101,
-   "engagement": 0.974,
+   "points": 267,
+   "comments": 110,
+   "engagement": 0.996,
    "topic_by": "none",
    "id": "73250d03df",
    "topics": [],
@@ -765,217 +648,27 @@
    "since": "2027-01-02T07:47:11Z"
   },
   {
-   "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
-   "url": "https://news.ycombinator.com/item?id=51150910",
+   "title": "Ask HN: What is the end game of AI?",
+   "url": "https://news.ycombinator.com/item?id=51108165",
    "summary": "",
-   "published": "2027-01-01T19:22:16Z",
+   "published": "2026-12-29T18:59:30Z",
    "source": "Hacker News",
    "source_id": "hn",
-   "points": 104,
-   "comments": 74,
-   "engagement": 0.89,
+   "points": 74,
+   "comments": 178,
+   "engagement": 0.976,
    "topic_by": "none",
-   "id": "82a327b1eb",
+   "id": "9705894cc8",
    "topics": [],
    "desks": [
-    "design"
-   ],
-   "summary_by": "none",
-   "sid": "82a327b1eb",
-   "status": "new",
-   "rev": 0,
-   "related": [
-    {
-     "sid": "2dc15ec687",
-     "title": "Cloudflare Will Tell AI Services Which Pages You Have – On By Default From Jan. 15 via @sejournal, @slobodanmanic",
-     "d": "2026-12-15"
-    }
-   ],
-   "first_seen": "2027-01-02T07:47:11Z",
-   "since": "2027-01-02T07:47:11Z"
-  },
-  {
-   "title": "We exposed customer account details on December 30",
-   "url": "https://37signals.com/notice/2026-12-30/post-mortem",
-   "summary": "What was read, how one of our internal keys ended up in public code, what we’ve done about it, and what’s left.",
-   "published": "2027-01-01T15:11:12Z",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "points": 123,
-   "comments": 45,
-   "engagement": 0.863,
-   "topic_by": "none",
-   "id": "f992ad5734",
-   "topics": [],
-   "desks": [
-    "design"
-   ],
-   "summary_by": "meta",
-   "img_bad": [
-    "https://37signals.com/assets/images/opengraph.png"
-   ],
-   "sid": "f992ad5734",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2027-01-01T15:53:17Z",
-   "since": "2027-01-01T15:53:17Z"
-  },
-  {
-   "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-   "url": "https://pathguided.com/reports/workhorses",
-   "summary": "In the Workhorses preprint, runtime guidance raised coding pass rates by 18.5 percentage points on average without weight training. The leads over unprofiled Opus were not statistically significant.",
-   "published": "2027-01-01T02:27:19Z",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "points": 66,
-   "comments": 10,
-   "engagement": 0.718,
-   "topic_by": "keyword",
-   "id": "7096ae37df",
-   "topics": [
-    "llm"
-   ],
-   "desks": [
-    "ai",
-    "design"
-   ],
-   "summary_by": "meta",
-   "img": "img/0038c1994c5101e4.webp",
-   "img_via": "og",
-   "img_remote": "https://pathguided.com/images/marketing/pages-og/report-workhorses.png?v=9addef455aff389f",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "7096ae37df",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2027-01-01T08:24:54Z",
-   "since": "2027-01-01T08:24:54Z"
-  },
-  {
-   "title": "Gucci battles PR disaster after boss says top customers 'milked like cows'",
-   "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
-   "summary": "Luca de Meo describes high spenders as ‘crazies’ in leaked video comments that send shares of owner Kering sliding",
-   "published": "2026-12-31T00:06:24Z",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "points": 42,
-   "comments": 15,
-   "engagement": 0.69,
-   "topic_by": "none",
-   "id": "df8d9d943f",
-   "topics": [],
-   "desks": [
-    "design"
-   ],
-   "summary_by": "meta",
-   "img": "img/79dbfa203c617477.webp",
-   "img_via": "og",
-   "img_remote": "https://i.guim.co.uk/img/media/996ee08eec825af13c7df0eb32669c09998a7846/411_0_7200_5760/master/7200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2cacbe60d7e43eb53b1a7352b364f771",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "df8d9d943f",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2026-12-31T07:58:50Z",
-   "since": "2026-12-31T07:58:50Z"
-  },
-  {
-   "title": "Fil-C's Legacy Capability Models",
-   "url": "https://fil-c.org/legacy_capability_models",
-   "summary": "Fil-C is now on its fourth capability model, called InvisiCaps. The last three capability models were quite innovative, but did not meet Fil-C's goals of fanatical compatibility. They also performed…",
-   "published": "2027-01-01T20:03:12Z",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "points": 62,
-   "comments": 2,
-   "engagement": 0.676,
-   "topic_by": "none",
-   "id": "62847ff438",
-   "topics": [],
-   "desks": [
-    "design"
-   ],
-   "summary_by": "meta",
-   "img_bad": [
-    "https://fil-c.org/fil-c-card.png"
-   ],
-   "sid": "62847ff438",
-   "status": "new",
-   "rev": 0,
-   "first_seen": "2027-01-02T07:47:11Z",
-   "since": "2027-01-02T07:47:11Z"
-  },
-  {
-   "title": "Gucci faces backlash after bosses tell staff to 'milk' top customers 'like cows'",
-   "url": "https://www.abc.net.au/news/2026-12-31/gucci-milking-customers-backlash/107546566",
-   "summary": "The company's chief executive tells staff people who buy the brand's luxury bags are \"crazy\", prompting backlash from consumers.",
-   "published": "2026-12-30T17:36:20Z",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "points": 37,
-   "comments": 13,
-   "engagement": 0.669,
-   "topic_by": "none",
-   "id": "bf8549c1cb",
-   "topics": [],
-   "desks": [
-    "design"
-   ],
-   "summary_by": "meta",
-   "img": "img/66eaff0ee91ac67e.webp",
-   "img_via": "og",
-   "img_remote": "https://live-production.wcms.abc-cdn.net.au/60d281ef47f4ccbf39dc11d43d1559dd?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485&imformat=generic",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "bf8549c1cb",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2026-12-31T07:58:50Z",
-   "since": "2026-12-31T07:58:50Z"
-  },
-  {
-   "title": "Ask HN: Help Me Switch from Claude",
-   "url": "https://news.ycombinator.com/item?id=51101377",
-   "summary": "",
-   "published": "2026-12-29T09:49:57Z",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "points": 16,
-   "comments": 22,
-   "engagement": 0.661,
-   "topic_by": "keyword",
-   "id": "66ed47b0dc",
-   "topics": [
-    "llm"
-   ],
-   "desks": [
-    "ai",
-    "design",
     "gamedev"
    ],
    "summary_by": "none",
-   "sid": "66ed47b0dc",
-   "status": "new",
+   "sid": "9705894cc8",
+   "status": "repeat",
    "rev": 0,
-   "related": [
-    {
-     "sid": "7096ae37df",
-     "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-     "d": "2027-01-01"
-    },
-    {
-     "sid": "c5195e41b2",
-     "title": "Anthropic's hidden tracking tool in Claude",
-     "d": "2026-12-30"
-    },
-    {
-     "sid": "d608a5b048",
-     "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-     "d": "2026-12-22"
-    }
-   ],
-   "first_seen": "2027-01-02T07:47:11Z",
-   "since": "2027-01-02T07:47:11Z"
+   "first_seen": "2026-12-30T07:56:26Z",
+   "since": "2026-12-30T07:56:26Z"
   },
   {
    "title": "Ask HN: Would you buy your own slop?",
@@ -985,8 +678,8 @@
    "source": "Hacker News",
    "source_id": "hn",
    "points": 25,
-   "comments": 15,
-   "engagement": 0.648,
+   "comments": 16,
+   "engagement": 0.653,
    "topic_by": "none",
    "id": "5c5a839869",
    "topics": [],
@@ -1001,32 +694,26 @@
    "since": "2027-01-02T07:47:11Z"
   },
   {
-   "title": "Greek PM bans ministers from testifying in spyware case",
-   "url": "https://www.politico.eu/article/greek-pm-kyriakos-mitsotakis-bans-his-ministers-from-testifying-in-spyware-trial/",
-   "summary": "Kyriakos Mitsotakis says he won’t allow members of the government to appear as witnesses in the Predatorgate case.",
-   "published": "2026-12-30T16:59:31Z",
-   "source": "Hacker News",
-   "source_id": "hn",
-   "points": 20,
-   "comments": 2,
-   "engagement": 0.518,
+   "title": "No more trivial problems",
+   "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+   "summary": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well…",
+   "published": "2027-01-02T09:01:52Z",
+   "source": "Simon Willison",
+   "source_id": "simonw",
+   "img": "",
+   "engagement": 0.0,
    "topic_by": "none",
-   "id": "ab6d3ae85e",
+   "id": "b7d6206bf5",
    "topics": [],
    "desks": [
-    "design"
+    "ai"
    ],
-   "summary_by": "meta",
-   "img": "img/6635d138fa45d053.webp",
-   "img_via": "og",
-   "img_remote": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/30/GettyImages-2309552538-scaled.jpg",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "ab6d3ae85e",
-   "status": "repeat",
+   "summary_by": "excerpt",
+   "sid": "b7d6206bf5",
+   "status": "new",
    "rev": 0,
-   "first_seen": "2026-12-31T07:58:50Z",
-   "since": "2026-12-31T07:58:50Z"
+   "first_seen": "2027-01-02T14:37:19Z",
+   "since": "2027-01-02T14:37:19Z"
   },
   {
    "title": "2026 in LLMs: The year of tools in a loop",
@@ -1113,31 +800,6 @@
    ],
    "summary_by": "excerpt",
    "sid": "34469059a7",
-   "status": "repeat",
-   "rev": 0,
-   "first_seen": "2027-01-01T08:24:54Z",
-   "since": "2027-01-01T08:24:54Z"
-  },
-  {
-   "title": "Grok 5 and River-1-Base",
-   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-   "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name…",
-   "published": "2026-12-31T23:33:36Z",
-   "source": "Simon Willison",
-   "source_id": "simonw",
-   "img": "img/1b59d6725c702c83.webp",
-   "engagement": 0.0,
-   "topic_by": "none",
-   "id": "8b75178096",
-   "topics": [],
-   "desks": [
-    "ai"
-   ],
-   "summary_by": "excerpt",
-   "img_remote": "https://static.simonwillison.net/static/2026/grok-5-pelican.webp",
-   "img_w": 640,
-   "img_h": 360,
-   "sid": "8b75178096",
    "status": "repeat",
    "rev": 0,
    "first_seen": "2027-01-01T08:24:54Z",
@@ -1251,11 +913,11 @@
   {
    "title": "Doing more with less in the age of AI",
    "url": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/",
-   "summary": "Some personal reflections on software craftsmanship, the joy of computing with limited resources, and why I hope the values of free software will shape the future of AI.",
+   "summary": "",
    "published": "2027-01-01T18:20:05Z",
    "source": "Lobsters · ai",
    "source_id": "lobsters-ai",
-   "img": "img/36fa4cbd35f5d911.webp",
+   "img": "",
    "engagement": 0.0,
    "topic_by": "none",
    "id": "bc7e061868",
@@ -1263,11 +925,7 @@
    "desks": [
     "ai"
    ],
-   "summary_by": "meta",
-   "img_via": "og",
-   "img_remote": "https://www.paulox.net/images/PXL_20261216_142911771.webp",
-   "img_w": 640,
-   "img_h": 360,
+   "summary_by": "none",
    "sid": "bc7e061868",
    "status": "new",
    "rev": 0,
@@ -1587,7 +1245,7 @@
   {
    "title": "Dedicated cryptanalysis safeguards for Gemini",
    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-   "summary": "Preventing the use of Gemini for breaking widely used cryptographic schemes",
+   "summary": "",
    "published": "2026-12-27T14:50:31Z",
    "source": "Google DeepMind",
    "source_id": "deepmind",
@@ -1600,7 +1258,7 @@
    "desks": [
     "ai"
    ],
-   "summary_by": "meta",
+   "summary_by": "none",
    "img_bad": [
     "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo"
    ],
@@ -4300,6 +3958,106 @@
    "since": "2027-01-01T08:24:54Z"
   },
   {
+   "title": "What Wordle and Connections Taught the NYT About Making Crossplay",
+   "url": "https://www.youtube.com/watch?v=G2BCVz9ERK8",
+   "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+   "published": "2026-12-28T17:00:04Z",
+   "source": "GDC",
+   "source_id": "gdc-vault",
+   "img": "img/980f992c1b7450ba.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "1fef8a48fa",
+   "topics": [],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "meta",
+   "img_remote": "https://i4.ytimg.com/vi/G2BCVz9ERK8/hqdefault.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "f700b6cfac",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-25T06:26:10Z",
+   "since": "2026-12-25T06:26:10Z"
+  },
+  {
+   "title": "Why Self-Publishing Matters More Than Ever (A Fund's Perspective)",
+   "url": "https://www.youtube.com/watch?v=xsOHDYdvl1Y",
+   "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+   "published": "2026-12-21T17:05:23Z",
+   "source": "GDC",
+   "source_id": "gdc-vault",
+   "img": "img/811ed3fda1528ba2.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "8589afae17",
+   "topics": [],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "meta",
+   "img_remote": "https://i1.ytimg.com/vi/xsOHDYdvl1Y/hqdefault.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "8589afae17",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-25T06:53:15Z",
+   "since": "2026-12-25T06:53:15Z"
+  },
+  {
+   "title": "2002 GDC Choice Awards",
+   "url": "https://www.youtube.com/watch?v=d9OP7vnhbMM",
+   "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+   "published": "2026-12-14T20:00:04Z",
+   "source": "GDC",
+   "source_id": "gdc-vault",
+   "img": "img/a8c311c02c367424.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "711cedf120",
+   "topics": [],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "meta",
+   "img_remote": "https://i1.ytimg.com/vi/d9OP7vnhbMM/hqdefault.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "711cedf120",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-25T06:53:15Z",
+   "since": "2026-12-25T06:53:15Z"
+  },
+  {
+   "title": "Game Preservation: How Today's Choices Become Tomorrow's History",
+   "url": "https://www.youtube.com/watch?v=NREc7dNlUs0",
+   "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+   "published": "2026-12-14T17:06:12Z",
+   "source": "GDC",
+   "source_id": "gdc-vault",
+   "img": "img/8b0bcee18e5df799.webp",
+   "engagement": 0.0,
+   "topic_by": "none",
+   "id": "a671f8f701",
+   "topics": [],
+   "desks": [
+    "gamedev"
+   ],
+   "summary_by": "meta",
+   "img_remote": "https://i3.ytimg.com/vi/NREc7dNlUs0/hqdefault.jpg",
+   "img_w": 640,
+   "img_h": 360,
+   "sid": "a671f8f701",
+   "status": "repeat",
+   "rev": 0,
+   "first_seen": "2026-12-25T06:53:15Z",
+   "since": "2026-12-25T06:53:15Z"
+  },
+  {
    "title": "5 SEO Highlights & 5 Lowlights To Remember From 2026 via @sejournal, @MattGSouthern",
    "url": "https://www.searchenginejournal.com/seo-highlights-and-lowlights-2026/602276/",
    "summary": "From AI citations for instruction manuals to a steakhouse in a rank tracker, here are our five SEO highlights and five lowlights of 2026. The post 5 SEO Highlights & 5 Lowlights To Remember From 2026…",
@@ -5076,21 +4834,21 @@
   "ai": [
    {
     "topic": "llm",
-    "heat": 8.72,
+    "heat": 8.73,
     "count": 9,
     "url": "https://github.com/walidboulanouar/freefall",
     "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with…",
     "source": "GitHub",
-    "blurb": "9 cuộc thảo luận về Mô hình ngôn ngữ trong 30 ngày; sôi nhất trên GitHub (48894 điểm, 0 bình luận)."
+    "blurb": "9 cuộc thảo luận về Mô hình ngôn ngữ trong 30 ngày; sôi nhất trên GitHub (49154 điểm, 0 bình luận)."
    },
    {
     "topic": "agents",
-    "heat": 5.66,
-    "count": 6,
+    "heat": 6.63,
+    "count": 7,
     "url": "https://github.com/future-agi/omega",
     "title": "future-agi/omega: Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "source": "GitHub",
-    "blurb": "6 cuộc thảo luận về Agent & công cụ trong 30 ngày; sôi nhất trên GitHub (8681 điểm, 0 bình luận)."
+    "blurb": "7 cuộc thảo luận về Agent & công cụ trong 30 ngày; sôi nhất trên GitHub (8815 điểm, 0 bình luận)."
    }
   ],
   "design": [
@@ -5101,7 +4859,7 @@
     "url": "https://news.ycombinator.com/item?id=51046184",
     "title": "A proposal for a new KDE design system",
     "source": "Hacker News",
-    "blurb": "4 cuộc thảo luận về Hệ thiết kế trong 30 ngày; sôi nhất trên Hacker News (383 điểm, 193 bình luận)."
+    "blurb": "4 cuộc thảo luận về Hệ thiết kế trong 30 ngày; sôi nhất trên Hacker News (384 điểm, 193 bình luận)."
    },
    {
     "topic": "typography",
@@ -5113,17 +4871,8 @@
     "blurb": "3 cuộc thảo luận về Chữ & bố cục trong 30 ngày; sôi nhất trên Hacker News (215 điểm, 36 bình luận)."
    },
    {
-    "topic": "llm",
-    "heat": 2.33,
-    "count": 3,
-    "url": "https://github.com/Cli-red/autogen",
-    "title": "Cli-red/autogen: Autogen is a code generation tool for multi-agent LLM workflows on Windows. Supports agent conversation frameworks…",
-    "source": "GitHub",
-    "blurb": "3 cuộc thảo luận về Mô hình ngôn ngữ trong 30 ngày; sôi nhất trên GitHub (700 điểm, 0 bình luận)."
-   },
-   {
     "topic": "ux-design",
-    "heat": 2.21,
+    "heat": 2.22,
     "count": 3,
     "url": "https://news.ycombinator.com/item?id=50752861",
     "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
@@ -5132,12 +4881,21 @@
    },
    {
     "topic": "ui-design",
-    "heat": 2.02,
+    "heat": 2.03,
     "count": 3,
     "url": "https://news.ycombinator.com/item?id=50842243",
     "title": "CSS Wrapped 2026",
     "source": "Hacker News",
     "blurb": "3 cuộc thảo luận về UI & giao diện trong 30 ngày; sôi nhất trên Hacker News (100 điểm, 59 bình luận)."
+   },
+   {
+    "topic": "graphics",
+    "heat": 2.0,
+    "count": 3,
+    "url": "https://github.com/Geevo/CushtyUI",
+    "title": "Geevo/CushtyUI: High performance, cross-platform UI framework for C# and .NET. Declarative, no XAML, drawn on the GPU, built for NativeAOT…",
+    "source": "GitHub",
+    "blurb": "3 cuộc thảo luận về Đồ hoạ & shader trong 30 ngày; sôi nhất trên GitHub (345 điểm, 0 bình luận)."
    }
   ],
   "finance": [],
@@ -5149,7 +4907,7 @@
     "url": "https://github.com/DeadInternetStudios/wet-pixels",
     "title": "DeadInternetStudios/wet-pixels: Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with…",
     "source": "GitHub",
-    "blurb": "9 cuộc thảo luận về Đồ hoạ & shader trong 30 ngày; sôi nhất trên GitHub (5570 điểm, 0 bình luận)."
+    "blurb": "9 cuộc thảo luận về Đồ hoạ & shader trong 30 ngày; sôi nhất trên GitHub (5890 điểm, 0 bình luận)."
    },
    {
     "topic": "unity",
@@ -5158,7 +4916,7 @@
     "url": "https://github.com/csdjk/LcL-SilkAndShade",
     "title": "csdjk/LcL-SilkAndShade: 丝与影 · Unity URP 风格化角色渲染与实时织物交互。包含卡通光照、拉伸与撕裂、飘带模拟和独立织物预览工具。",
     "source": "GitHub",
-    "blurb": "5 cuộc thảo luận về Unity trong 30 ngày; sôi nhất trên GitHub (308 điểm, 0 bình luận)."
+    "blurb": "5 cuộc thảo luận về Unity trong 30 ngày; sôi nhất trên GitHub (310 điểm, 0 bình luận)."
    },
    {
     "topic": "llm",
@@ -5167,7 +4925,7 @@
     "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
     "title": "flowith-ai/awesome-gpt-6.3-astra: 2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46…",
     "source": "GitHub",
-    "blurb": "3 cuộc thảo luận về Mô hình ngôn ngữ trong 30 ngày; sôi nhất trên GitHub (1218 điểm, 0 bình luận)."
+    "blurb": "3 cuộc thảo luận về Mô hình ngôn ngữ trong 30 ngày; sôi nhất trên GitHub (1224 điểm, 0 bình luận)."
    },
    {
     "topic": "indie-games",
@@ -5179,25 +4937,33 @@
     "blurb": "2 cuộc thảo luận về Game indie trong 30 ngày; sôi nhất trên Hacker News (58 điểm, 101 bình luận)."
    },
    {
-    "topic": "godot",
-    "heat": 1.34,
+    "topic": "game-engines",
+    "heat": 1.56,
     "count": 2,
-    "url": "https://github.com/ShortServer1985/godot-engine-mono-3-5",
-    "title": "ShortServer1985/godot-engine-mono-3-5: Godot Engine Mono 3 5 is a C# scripting build of the open source Godot game engine. Includes C# 7…",
-    "source": "GitHub",
-    "blurb": "2 cuộc thảo luận về Godot trong 30 ngày; sôi nhất trên GitHub (267 điểm, 0 bình luận)."
+    "url": "https://news.ycombinator.com/item?id=50999149",
+    "title": "An Update from the GameMaker Team",
+    "source": "Hacker News",
+    "blurb": "2 cuộc thảo luận về Engine game trong 30 ngày; sôi nhất trên Hacker News (58 điểm, 58 bình luận)."
    }
   ],
-  "marketing": []
+  "marketing": [
+   {
+    "topic": "llm",
+    "heat": 2.0,
+    "count": 2,
+    "url": "https://news.ycombinator.com/item?id=51019938",
+    "title": "Tell HN: Claude is stopping my everything",
+    "source": "Hacker News",
+    "blurb": "2 cuộc thảo luận về Mô hình ngôn ngữ trong 30 ngày; sôi nhất trên Hacker News (1652 điểm, 750 bình luận)."
+   }
+  ]
  },
- "errors": [
-  "gamedev/gdc-vault: HTTPError: HTTP Error 503: Service Unavailable"
- ],
- "blocked_injection": 0,
+ "errors": [],
+ "blocked_injection": 1,
  "dedup": {
-  "n": 184,
-  "new": 16,
-  "update": 0,
-  "repeat": 168
+  "n": 174,
+  "new": 24,
+  "update": 1,
+  "repeat": 149
  }
 }
