@@ -1,6 +1,6 @@
 {
 "https://80.lv/feed/": {
-"etag": "W/\"2aa5-bSsLqxqfz1ArX/WDRp1zGz9X9Vk\"",
+"etag": "W/\"2aed-bIoF3jXv0sL13W6i5xQtx2v5cUE\"",
 "lm": ""
 },
 "https://ahrefs.com/blog/feed/": {
@@ -9,30 +9,30 @@
 },
 "https://alistapart.com/main/feed/": {
 "etag": "",
-"lm": "Fri, 01 Jan 2027 15:45:58 GMT"
+"lm": "Sat, 02 Jan 2027 07:41:44 GMT"
 },
 "https://awealthofcommonsense.com/feed/": {
-"etag": "\"d170128d9a162c7c40c19817b00fc5c1\"",
-"lm": "Wed, 30 Dec 2026 13:00:37 GMT"
+"etag": "\"f969c92d21034d884e4e33ea60ae4917\"",
+"lm": "Fri, 01 Jan 2027 20:22:18 GMT"
 },
 "https://backlinko.com/feed": {
-"etag": "W/\"d1f3f-1a2d1ecabb1\"",
-"lm": "Fri, 01 Jan 2027 15:44:38 GMT"
+"etag": "W/\"d1f3f-1a2d55d4287\"",
+"lm": "Sat, 02 Jan 2027 07:46:28 GMT"
 },
 "https://bair.berkeley.edu/blog/feed.xml": {
 "etag": "\"ac257-6632c7c3921e3\"",
 "lm": "Mon, 21 Dec 2026 22:36:14 GMT"
 },
 "https://collabfund.com/feed": {
-"etag": "\"6b35e9ef-1a6bd\"",
-"lm": "Thu, 31 Dec 2026 05:36:47 GMT"
+"etag": "\"6b35e9e7-1a6bd\"",
+"lm": "Thu, 31 Dec 2026 05:36:39 GMT"
 },
 "https://css-tricks.com/feed/": {
 "etag": "\"c5bfb7c363b6cc8c22970e8db21cc2d5\"",
 "lm": "Wed, 30 Dec 2026 15:54:01 GMT"
 },
 "https://deepmind.google/blog/rss.xml": {
-"etag": "\"xnvwag\"",
+"etag": "\"mv_ldg\"",
 "lm": ""
 },
 "https://gamefromscratch.com/feed/": {
@@ -48,20 +48,20 @@
 "lm": "Wed, 23 Dec 2026 17:00:08 GMT"
 },
 "https://huggingface.co/blog/feed.xml": {
-"etag": "W/\"7ad8-1qoV/hgOZ6/+GXrBOdYAhPbKTJY\"",
+"etag": "W/\"7ad8-JGR7aizZWMpFYv0mc1qzmqWLgJA\"",
 "lm": ""
 },
 "https://lobste.rs/t/ai.rss": {
-"etag": "\"dnzvzy3dc0l2-dm6\"",
-"lm": "Fri, 01 Jan 2027 15:51:03 GMT"
+"etag": "\"do0g8znls7qj-dmr\"",
+"lm": "Sat, 02 Jan 2027 07:43:14 GMT"
 },
 "https://lobste.rs/t/design.rss": {
-"etag": "\"dnzvyojsalf0-cwd\"",
-"lm": "Fri, 01 Jan 2027 15:49:24 GMT"
+"etag": "W/\"2c5d56ddb8f228a411cd00d4c613cbe9\"",
+"lm": ""
 },
 "https://lobste.rs/t/games.rss": {
-"etag": "W/\"15eb9f07384e4d54d0de61aec9dfc0fd\"",
-"lm": ""
+"etag": "\"do0gb00lpvzh-d2p\"",
+"lm": "Sat, 02 Jan 2027 07:45:52 GMT"
 },
 "https://mobilegamer.biz/feed/": {
 "etag": "\"563ca5dfd03005186bb48542b901322a\"",
@@ -77,11 +77,11 @@
 },
 "https://simonwillison.net/atom/everything/": {
 "etag": "",
-"lm": "Fri, 01 Jan 2027 01:39:12 GMT"
+"lm": "Fri, 01 Jan 2027 23:58:18 GMT"
 },
 "https://talkingfingers.net/news.xml": {
-"etag": "W/\"6b3789e3-5e07d\"",
-"lm": "Fri, 01 Jan 2027 11:11:31 GMT"
+"etag": "W/\"6b384622-5e07d\"",
+"lm": "Sat, 02 Jan 2027 00:34:42 GMT"
 },
 "https://web.dev/feed.xml": {
 "etag": "",
@@ -96,8 +96,8 @@
 "lm": "Mon, 23 Nov 2026 01:41:57 GMT"
 },
 "https://www.ftc.gov/feeds/press-release-consumer-protection.xml": {
-"etag": "W/\"1798818622\"",
-"lm": "Fri, 01 Jan 2027 15:50:22 GMT"
+"etag": "W/\"1798875901\"",
+"lm": "Sat, 02 Jan 2027 07:45:01 GMT"
 },
 "https://www.gamedev.net/rss/": {
 "etag": "",
@@ -105,7 +105,7 @@
 },
 "https://www.gamedeveloper.com/rss.xml": {
 "etag": "",
-"lm": "Fri, 01 Jan 2027 15:52:45 GMT"
+"lm": "Sat, 02 Jan 2027 07:46:37 GMT"
 },
 "https://www.gamesindustry.biz/feed": {
 "etag": "",
@@ -117,11 +117,11 @@
 },
 "https://www.nngroup.com/feed/rss/": {
 "etag": "",
-"lm": "Fri, 25 Dec 2026 18:00:00 GMT"
+"lm": "Fri, 01 Jan 2027 18:00:00 GMT"
 },
 "https://www.pocketgamer.biz/index.rss": {
 "etag": "",
-"lm": "Fri, 01 Jan 2027 11:49:07 GMT"
+"lm": "Fri, 01 Jan 2027 23:23:13 GMT"
 },
 "https://www.pocketgamer.biz/rss/": {
 "etag": "",
@@ -129,18 +129,18 @@
 },
 "https://www.searchenginejournal.com/feed/": {
 "etag": "W/\"d1ee21438534a0c63e3799ef7f0bb560c2911c6e\"",
-"lm": "Fri, 01 Jan 2027 15:42:55 GMT"
+"lm": "Sat, 02 Jan 2027 03:42:56 GMT"
 },
 "https://www.sec.gov/news/pressreleases.rss": {
-"etag": "\"1798817685\"",
-"lm": "Fri, 01 Jan 2027 15:34:45 GMT"
+"etag": "\"1798875199\"",
+"lm": "Sat, 02 Jan 2027 07:33:19 GMT"
 },
 "https://www.smashingmagazine.com/feed/": {
-"etag": "\"83c8accab9d30d2fa19ebeecc5d61813-ssl\"",
+"etag": "\"c5135b6f038204bf2adaa1b892397448-ssl\"",
 "lm": ""
 },
 "https://www.whitecoatinvestor.com/feed/": {
-"etag": "\"ad6cc51e2d8c01b398cb938fc1c86cad\"",
-"lm": "Fri, 01 Jan 2027 07:30:33 GMT"
+"etag": "\"cbf339ae94b5af8518c3e346030463b1\"",
+"lm": "Sat, 02 Jan 2027 07:30:52 GMT"
 }
 }
